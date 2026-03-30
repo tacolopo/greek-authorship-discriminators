@@ -1,0 +1,86 @@
+{
+  "pranaydeeps_Ancient-Greek-BERT": {
+    "model_name": "pranaydeeps/Ancient-Greek-BERT",
+    "model_type": "feature-extraction",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  },
+  "bowphs_GreBerta": {
+    "model_name": "bowphs/GreBerta",
+    "model_type": "fill-mask",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  },
+  "cltk_odycy": {
+    "model_name": "cltk_odycy",
+    "model_type": "cltk-odycy",
+    "authors_analyzed": 32,
+    "accurate_features_count": 0,
+    "perfect_combinations_count": 0
+  },
+  "stanza_grc_proiel": {
+    "model_name": "stanza_grc_proiel",
+    "model_type": "stanza",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  },
+  "lgessler_microbert-ancient-greek-m": {
+    "model_name": "lgessler/microbert-ancient-greek-m",
+    "model_type": "feature-extraction",
+    "authors_analyzed": 32,
+    "accurate_features_count": 2,
+    "perfect_combinations_count": 0
+  },
+  "bowphs_PhilBerta": {
+    "model_name": "bowphs/PhilBerta",
+    "model_type": "fill-mask",
+    "authors_analyzed": 32,
+    "accurate_features_count": 2,
+    "perfect_combinations_count": 0
+  },
+  "wantuta_roberta_classifier_menander2": {
+    "model_name": "wantuta/roberta_classifier_menander2",
+    "model_type": "text-classification",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  },
+  "nlpaueb_bert-base-greek-uncased-v1": {
+    "model_name": "nlpaueb/bert-base-greek-uncased-v1",
+    "model_type": "fill-mask",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  },
+  "lgessler_microbert-ancient-greek-mx": {
+    "model_name": "lgessler/microbert-ancient-greek-mx",
+    "model_type": "feature-extraction",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  },
+  "bowphs_SPhilBerta": {
+    "model_name": "bowphs/SPhilBerta",
+    "model_type": "sentence-similarity",
+    "authors_analyzed": 32,
+    "accurate_features_count": 2,
+    "perfect_combinations_count": 0
+  },
+  "lgessler_greek_mpt": {
+    "model_name": "lgessler/greek_mpt",
+    "model_type": "feature-extraction",
+    "authors_analyzed": 32,
+    "accurate_features_count": 2,
+    "perfect_combinations_count": 0
+  },
+  "lgessler_microbert-ancient-greek-mxp": {
+    "model_name": "lgessler/microbert-ancient-greek-mxp",
+    "model_type": "feature-extraction",
+    "authors_analyzed": 32,
+    "accurate_features_count": 1,
+    "perfect_combinations_count": 0
+  }
+}

@@ -1,0 +1,1858 @@
+{
+  "total_features": 231,
+  "separated_count": 159,
+  "overlapping_count": 72,
+  "separation_rate_percent": 68.83116883116884,
+  "separated_features": [
+    {
+      "feature": "μεν",
+      "feature_type": "char_3grams",
+      "paul_value": 4.845107955061624e-05,
+      "plato_value": 0.0015647435073719732,
+      "absolute_diff": 0.001516292427821357,
+      "relative_diff_percent": 96.90357689152576
+    },
+    {
+      "feature": "ῖσ",
+      "feature_type": "char_2grams",
+      "paul_value": 1.816904479275176e-05,
+      "plato_value": 0.00031486409962635327,
+      "absolute_diff": 0.0002966950548336015,
+      "relative_diff_percent": 94.2295597324964
+    },
+    {
+      "feature": "ίος",
+      "feature_type": "char_3grams",
+      "paul_value": 4.845107955061624e-05,
+      "plato_value": 0.0005750562086516229,
+      "absolute_diff": 0.0005266051291010067,
+      "relative_diff_percent": 91.5745489185791
+    },
+    {
+      "feature": "particle_αν_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.0010198330694291618,
+      "plato_value": 0.011102852041861903,
+      "absolute_diff": 0.010083018972432741,
+      "relative_diff_percent": 90.81467477379677
+    },
+    {
+      "feature": "ἄν",
+      "feature_type": "word_frequencies",
+      "paul_value": 0.0010198330694291618,
+      "plato_value": 0.011061170757800479,
+      "absolute_diff": 0.010041337688371317,
+      "relative_diff_percent": 90.7800621492986
+    },
+    {
+      "feature": "ῦς",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0013869037525133846,
+      "plato_value": 0.00013129314166929052,
+      "absolute_diff": 0.0012556106108440942,
+      "relative_diff_percent": 90.5333631528967
+    },
+    {
+      "feature": "ομέν",
+      "feature_type": "char_4grams",
+      "paul_value": 6.0564216238477656e-05,
+      "plato_value": 0.00040106295650841375,
+      "absolute_diff": 0.0003404987402699361,
+      "relative_diff_percent": 84.89907500664249
+    },
+    {
+      "feature": "νἄ",
+      "feature_type": "char_2grams",
+      "paul_value": 8.478887569950823e-05,
+      "plato_value": 0.0005207828263781889,
+      "absolute_diff": 0.00043599395067868066,
+      "relative_diff_percent": 83.7189570383538
+    },
+    {
+      "feature": "particle_μεν_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.002120179275918521,
+      "plato_value": 0.012198722468643517,
+      "absolute_diff": 0.010078543192724996,
+      "relative_diff_percent": 82.61966135086371
+    },
+    {
+      "feature": "μέν",
+      "feature_type": "word_frequencies",
+      "paul_value": 0.002120179275918521,
+      "plato_value": 0.011811433870906116,
+      "absolute_diff": 0.009691254594987595,
+      "relative_diff_percent": 82.04977228767339
+    },
+    {
+      "feature": "ύλ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00012112696528501175,
+      "plato_value": 0.0006588601121458927,
+      "absolute_diff": 0.000537733146860881,
+      "relative_diff_percent": 81.61567788790494
+    },
+    {
+      "feature": "ωἐν",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0014777579262937953,
+      "plato_value": 0.000282938828545455,
+      "absolute_diff": 0.0011948190977483402,
+      "relative_diff_percent": 80.8535062806218
+    },
+    {
+      "feature": "ὁὑπ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00033310117191048664,
+      "plato_value": 6.82405355166048e-05,
+      "absolute_diff": 0.00026486063639388183,
+      "relative_diff_percent": 79.51357086941054
+    },
+    {
+      "feature": "ροςμ",
+      "feature_type": "char_4grams",
+      "paul_value": 2.4225686495391064e-05,
+      "plato_value": 0.00010854639220924232,
+      "absolute_diff": 8.432070571385127e-05,
+      "relative_diff_percent": 77.68172114952307
+    },
+    {
+      "feature": "ςδιά",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0006843756434947976,
+      "plato_value": 0.00015364103309028785,
+      "absolute_diff": 0.0005307346104045098,
+      "relative_diff_percent": 77.55018978967276
+    },
+    {
+      "feature": "ξε",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00015746505487051527,
+      "plato_value": 0.0006955743037373052,
+      "absolute_diff": 0.00053810924886679,
+      "relative_diff_percent": 77.3618642861792
+    },
+    {
+      "feature": "οςτ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00035127032674196773,
+      "plato_value": 0.0015471845391688702,
+      "absolute_diff": 0.0011959142124269024,
+      "relative_diff_percent": 77.29615841878396
+    },
+    {
+      "feature": "ρι",
+      "feature_type": "char_2grams",
+      "paul_value": 0.007382688534121466,
+      "plato_value": 0.0018373058487702542,
+      "absolute_diff": 0.005545382685351211,
+      "relative_diff_percent": 75.11332300856856
+    },
+    {
+      "feature": "ίαὁ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.001017472670562941,
+      "plato_value": 0.0002569994436999619,
+      "absolute_diff": 0.0007604732268629791,
+      "relative_diff_percent": 74.74139098421476
+    },
+    {
+      "feature": "ήσ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0002967610649482788,
+      "plato_value": 0.0011620839773281886,
+      "absolute_diff": 0.0008653229123799099,
+      "relative_diff_percent": 74.46302756616794
+    },
+    {
+      "feature": "τερο",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0004421187785408869,
+      "plato_value": 0.0016417641821647902,
+      "absolute_diff": 0.0011996454036239032,
+      "relative_diff_percent": 73.07050651099478
+    },
+    {
+      "feature": "άτ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00036338089585503524,
+      "plato_value": 0.0012973677919965456,
+      "absolute_diff": 0.0009339868961415103,
+      "relative_diff_percent": 71.990911282311
+    },
+    {
+      "feature": "μεθ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00012112769887654059,
+      "plato_value": 0.0004321900582718304,
+      "absolute_diff": 0.0003110623593952898,
+      "relative_diff_percent": 71.97351106110912
+    },
+    {
+      "feature": "εἰςὁ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0010840994706687501,
+      "plato_value": 0.0003084792690358247,
+      "absolute_diff": 0.0007756202016329254,
+      "relative_diff_percent": 71.54511395107198
+    },
+    {
+      "feature": "ἰςὁ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0010840929049450382,
+      "plato_value": 0.0003084791459317866,
+      "absolute_diff": 0.0007756137590132516,
+      "relative_diff_percent": 71.54495297177266
+    },
+    {
+      "feature": "εθ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00018774679619176822,
+      "plato_value": 0.0006397048817503731,
+      "absolute_diff": 0.0004519580855586048,
+      "relative_diff_percent": 70.65102963134316
+    },
+    {
+      "feature": "ωμέ",
+      "feature_type": "char_3grams",
+      "paul_value": 9.690215910123248e-05,
+      "plato_value": 0.0003212493046249524,
+      "absolute_diff": 0.00022434714552371993,
+      "relative_diff_percent": 69.83583848862726
+    },
+    {
+      "feature": "τοι",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00041789056112406504,
+      "plato_value": 0.001382369678535199,
+      "absolute_diff": 0.000964479117411134,
+      "relative_diff_percent": 69.76998500380343
+    },
+    {
+      "feature": "ται",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00016957877842715683,
+      "plato_value": 0.0005547037682343899,
+      "absolute_diff": 0.00038512498980723306,
+      "relative_diff_percent": 69.42894782075803
+    },
+    {
+      "feature": "ιστ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0035914362716894287,
+      "plato_value": 0.0011046187269588427,
+      "absolute_diff": 0.002486817544730586,
+      "relative_diff_percent": 69.24298126445036
+    },
+    {
+      "feature": "στι",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0013929685370802167,
+      "plato_value": 0.0004289975185985389,
+      "absolute_diff": 0.0009639710184816779,
+      "relative_diff_percent": 69.20264118113141
+    },
+    {
+      "feature": "ύςδ",
+      "feature_type": "char_3grams",
+      "paul_value": 4.239469460678921e-05,
+      "plato_value": 0.00013368759881907956,
+      "absolute_diff": 9.129290421229036e-05,
+      "relative_diff_percent": 68.2882369185475
+    },
+    {
+      "feature": "χομ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0012536716833721952,
+      "plato_value": 0.000405053471048853,
+      "absolute_diff": 0.0008486182123233423,
+      "relative_diff_percent": 67.69062614868051
+    },
+    {
+      "feature": "ντ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0014353545386273892,
+      "plato_value": 0.004395726308471839,
+      "absolute_diff": 0.00296037176984445,
+      "relative_diff_percent": 67.34658989434705
+    },
+    {
+      "feature": "λομ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00013324046876419466,
+      "plato_value": 0.000399466526620593,
+      "absolute_diff": 0.0002662260578563983,
+      "relative_diff_percent": 66.64539832877051
+    },
+    {
+      "feature": "accusative_sg_fem_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.0011271839188427579,
+      "plato_value": 0.0032893480005140694,
+      "absolute_diff": 0.0021621640816713115,
+      "relative_diff_percent": 65.73229957223748
+    },
+    {
+      "feature": "ςμέ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0004239469460678921,
+      "plato_value": 0.0012023902544533933,
+      "absolute_diff": 0.0007784433083855011,
+      "relative_diff_percent": 64.7413188440538
+    },
+    {
+      "feature": "ρτ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0015504251556481504,
+      "plato_value": 0.0005467222008721217,
+      "absolute_diff": 0.0010037029547760286,
+      "relative_diff_percent": 64.737272297187
+    },
+    {
+      "feature": "ωὁἀ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00033310117191048664,
+      "plato_value": 0.00011812396791178374,
+      "absolute_diff": 0.0002149772039987029,
+      "relative_diff_percent": 64.53811097862878
+    },
+    {
+      "feature": "ςλέ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.000405777791236411,
+      "plato_value": 0.0011409338657425328,
+      "absolute_diff": 0.0007351560745061218,
+      "relative_diff_percent": 64.43459139743159
+    },
+    {
+      "feature": "σσ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.001423241842098888,
+      "plato_value": 0.0005076136054812691,
+      "absolute_diff": 0.0009156282366176189,
+      "relative_diff_percent": 64.3339880499382
+    },
+    {
+      "feature": "ςλέγ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0004057802487978003,
+      "plato_value": 0.0011305585629734689,
+      "absolute_diff": 0.0007247783141756686,
+      "relative_diff_percent": 64.10798501843527
+    },
+    {
+      "feature": "τεμ",
+      "feature_type": "char_3grams",
+      "paul_value": 7.873300426975139e-05,
+      "plato_value": 0.0002162945628654959,
+      "absolute_diff": 0.0001375615585957445,
+      "relative_diff_percent": 63.59917548241284
+    },
+    {
+      "feature": "νιο",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00033310117191048664,
+      "plato_value": 0.00012490811471752808,
+      "absolute_diff": 0.00020819305719295856,
+      "relative_diff_percent": 62.50144843348245
+    },
+    {
+      "feature": "ωνκ",
+      "feature_type": "char_3grams",
+      "paul_value": 8.478938921357842e-05,
+      "plato_value": 0.0002186889676204645,
+      "absolute_diff": 0.00013389957840688607,
+      "relative_diff_percent": 61.22831886026792
+    },
+    {
+      "feature": "ήμ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00031493010974103055,
+      "plato_value": 0.0008117028880101427,
+      "absolute_diff": 0.0004967727782691122,
+      "relative_diff_percent": 61.201307227935445
+    },
+    {
+      "feature": "θι",
+      "feature_type": "char_2grams",
+      "paul_value": 6.661983090675647e-05,
+      "plato_value": 0.00016960360246032972,
+      "absolute_diff": 0.00010298377155357326,
+      "relative_diff_percent": 60.72027366144016
+    },
+    {
+      "feature": "ζω",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0029433852564257853,
+      "plato_value": 0.0011576942370292154,
+      "absolute_diff": 0.00178569101939657,
+      "relative_diff_percent": 60.66793381865927
+    },
+    {
+      "feature": "ὁμέ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.000411834176180238,
+      "plato_value": 0.0010459558104621122,
+      "absolute_diff": 0.0006341216342818743,
+      "relative_diff_percent": 60.62604442167723
+    },
+    {
+      "feature": "ςὁπα",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00025436970820160614,
+      "plato_value": 0.00010096410745933202,
+      "absolute_diff": 0.00015340560074227414,
+      "relative_diff_percent": 60.30812466895203
+    },
+    {
+      "feature": "καθ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0011688822941586167,
+      "plato_value": 0.00046810612959635923,
+      "absolute_diff": 0.0007007761645622574,
+      "relative_diff_percent": 59.95267171590525
+    },
+    {
+      "feature": "ερί",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006359204191018381,
+      "plato_value": 0.0015846968803300448,
+      "absolute_diff": 0.0009487764612282067,
+      "relative_diff_percent": 59.87116356476988
+    },
+    {
+      "feature": "λέγω",
+      "feature_type": "char_4grams",
+      "paul_value": 0.001187058638274162,
+      "plato_value": 0.0029016206535051508,
+      "absolute_diff": 0.0017145620152309888,
+      "relative_diff_percent": 59.08980600754279
+    },
+    {
+      "feature": "ἀδ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0012233823493786188,
+      "plato_value": 0.0005028247978823893,
+      "absolute_diff": 0.0007205575514962295,
+      "relative_diff_percent": 58.89880231329278
+    },
+    {
+      "feature": "έγω",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0012294461435968871,
+      "plato_value": 0.0029315495549998762,
+      "absolute_diff": 0.001702103411402989,
+      "relative_diff_percent": 58.061560259146326
+    },
+    {
+      "feature": "aorist_3sg_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.03126593489170983,
+      "plato_value": 0.07435593732524254,
+      "absolute_diff": 0.043090002433532705,
+      "relative_diff_percent": 57.95099084697357
+    },
+    {
+      "feature": "ής",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0005935221298965576,
+      "plato_value": 0.0013963364823733968,
+      "absolute_diff": 0.0008028143524768393,
+      "relative_diff_percent": 57.494333393930276
+    },
+    {
+      "feature": "ατα",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0011628259092147898,
+      "plato_value": 0.0004956417842784981,
+      "absolute_diff": 0.0006671841249362917,
+      "relative_diff_percent": 57.37609728586239
+    },
+    {
+      "feature": "ωἐ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00299183604253979,
+      "plato_value": 0.001278212561601026,
+      "absolute_diff": 0.0017136234809387641,
+      "relative_diff_percent": 57.27665074467308
+    },
+    {
+      "feature": "σω",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0013687347077206327,
+      "plato_value": 0.003159814880660919,
+      "absolute_diff": 0.0017910801729402865,
+      "relative_diff_percent": 56.68307291994451
+    },
+    {
+      "feature": "βάλ",
+      "feature_type": "char_3grams",
+      "paul_value": 6.0563849438270295e-05,
+      "plato_value": 0.0001364810710332096,
+      "absolute_diff": 7.591722159493931e-05,
+      "relative_diff_percent": 55.62472584675612
+    },
+    {
+      "feature": "σκω",
+      "feature_type": "char_3grams",
+      "paul_value": 0.001211276988765406,
+      "plato_value": 0.0005531074983977441,
+      "absolute_diff": 0.0006581694903676618,
+      "relative_diff_percent": 54.33682770102825
+    },
+    {
+      "feature": "ωδι",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005935257244950489,
+      "plato_value": 0.00027136587222977346,
+      "absolute_diff": 0.0003221598522652755,
+      "relative_diff_percent": 54.279004088552
+    },
+    {
+      "feature": "οὗ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0018532425688606799,
+      "plato_value": 0.004044148017254074,
+      "absolute_diff": 0.0021909054483933944,
+      "relative_diff_percent": 54.17470970513566
+    },
+    {
+      "feature": "ῖο",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0004723951646115458,
+      "plato_value": 0.001015626278262445,
+      "absolute_diff": 0.0005432311136508992,
+      "relative_diff_percent": 53.48730387128921
+    },
+    {
+      "feature": "ήτ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0004118316819690399,
+      "plato_value": 0.0008775489924947413,
+      "absolute_diff": 0.00046571731052570133,
+      "relative_diff_percent": 53.07023476851547
+    },
+    {
+      "feature": "ἰμίκ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00032704676768777934,
+      "plato_value": 0.0006959739265180832,
+      "absolute_diff": 0.00036892715883030385,
+      "relative_diff_percent": 53.00876150289492
+    },
+    {
+      "feature": "θος",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0001816915483148109,
+      "plato_value": 0.00038589823300910433,
+      "absolute_diff": 0.00020420668469429344,
+      "relative_diff_percent": 52.91723755819211
+    },
+    {
+      "feature": "ὐδ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0008902831948448364,
+      "plato_value": 0.0018245356951732412,
+      "absolute_diff": 0.0009342525003284048,
+      "relative_diff_percent": 51.204945060814325
+    },
+    {
+      "feature": "δυ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0002422539305700235,
+      "plato_value": 0.0004964397210838827,
+      "absolute_diff": 0.0002541857905138592,
+      "relative_diff_percent": 51.20174307545181
+    },
+    {
+      "feature": "ίνο",
+      "feature_type": "char_3grams",
+      "paul_value": 7.267661932592436e-05,
+      "plato_value": 0.00014885216226721398,
+      "absolute_diff": 7.617554294128962e-05,
+      "relative_diff_percent": 51.17530157509036
+    },
+    {
+      "feature": "εγ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00021197218924877057,
+      "plato_value": 0.0004301945492993775,
+      "absolute_diff": 0.0002182223600506069,
+      "relative_diff_percent": 50.72643537813478
+    },
+    {
+      "feature": "άρ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.005311417427747765,
+      "plato_value": 0.0026410273907822635,
+      "absolute_diff": 0.0026703900369655013,
+      "relative_diff_percent": 50.27641064351148
+    },
+    {
+      "feature": "ανο",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00014535323865184872,
+      "plato_value": 0.0002893239078920379,
+      "absolute_diff": 0.00014397066924018916,
+      "relative_diff_percent": 49.761068931058496
+    },
+    {
+      "feature": "ωὁπ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006359204191018381,
+      "plato_value": 0.00032204743954327526,
+      "absolute_diff": 0.0003138729795585628,
+      "relative_diff_percent": 49.357273352202
+    },
+    {
+      "feature": "πᾶς",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0031372074009024015,
+      "plato_value": 0.0015962698366457262,
+      "absolute_diff": 0.0015409375642566753,
+      "relative_diff_percent": 49.11812855641717
+    },
+    {
+      "feature": "ίακα",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0006116985840086244,
+      "plato_value": 0.000318455959496233,
+      "absolute_diff": 0.0002932426245123914,
+      "relative_diff_percent": 47.939071983899986
+    },
+    {
+      "feature": "ςὁσ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0004300033310117191,
+      "plato_value": 0.00022467497950788597,
+      "absolute_diff": 0.00020532835150383313,
+      "relative_diff_percent": 47.75040951909212
+    },
+    {
+      "feature": "ωὁμ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00011507131393271356,
+      "plato_value": 0.00021948710253878736,
+      "absolute_diff": 0.0001044157886060738,
+      "relative_diff_percent": 47.572630645858396
+    },
+    {
+      "feature": "μαιἐ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0005208522596509079,
+      "plato_value": 0.00027415945385202015,
+      "absolute_diff": 0.00024669280579888775,
+      "relative_diff_percent": 47.363297600787845
+    },
+    {
+      "feature": "ετ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0011507061702076117,
+      "plato_value": 0.002162146630894274,
+      "absolute_diff": 0.0010114404606866624,
+      "relative_diff_percent": 46.779457333489255
+    },
+    {
+      "feature": "κατ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.002870726463374012,
+      "plato_value": 0.0015316209082615743,
+      "absolute_diff": 0.0013391055551124377,
+      "relative_diff_percent": 46.64692272835235
+    },
+    {
+      "feature": "ομέ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0002240862429216001,
+      "plato_value": 0.0004186217646603417,
+      "absolute_diff": 0.0001945355217387416,
+      "relative_diff_percent": 46.47047482029092
+    },
+    {
+      "feature": "ςμε",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00061169487932653,
+      "plato_value": 0.00032962972126734247,
+      "absolute_diff": 0.0002820651580591875,
+      "relative_diff_percent": 46.11206789400272
+    },
+    {
+      "feature": "μά",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0006359165677463117,
+      "plato_value": 0.0011772485347246416,
+      "absolute_diff": 0.0005413319669783299,
+      "relative_diff_percent": 45.982810851826414
+    },
+    {
+      "feature": "ωὁ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.004663388163472952,
+      "plato_value": 0.0025284904122085863,
+      "absolute_diff": 0.002134897751264366,
+      "relative_diff_percent": 45.77997105165806
+    },
+    {
+      "feature": "ωκατ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0002664825514493017,
+      "plato_value": 0.00014565968072196122,
+      "absolute_diff": 0.00012082287072734049,
+      "relative_diff_percent": 45.3398806301684
+    },
+    {
+      "feature": "αμβ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005995821094388759,
+      "plato_value": 0.00032803345143069673,
+      "absolute_diff": 0.0002715486580081792,
+      "relative_diff_percent": 45.289653199010615
+    },
+    {
+      "feature": "ωἐκ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0002664809375283893,
+      "plato_value": 0.00014605869005308395,
+      "absolute_diff": 0.00012042224747530538,
+      "relative_diff_percent": 45.18981679973874
+    },
+    {
+      "feature": "βάν",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005814129546073949,
+      "plato_value": 0.000320850237165791,
+      "absolute_diff": 0.0002605627174416039,
+      "relative_diff_percent": 44.81543030246919
+    },
+    {
+      "feature": "λαμβ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0005814164758893855,
+      "plato_value": 0.00032164850044356366,
+      "absolute_diff": 0.0002597679754458218,
+      "relative_diff_percent": 44.67846822683482
+    },
+    {
+      "feature": "έρ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0023256377334722254,
+      "plato_value": 0.0012941752535972923,
+      "absolute_diff": 0.0010314624798749331,
+      "relative_diff_percent": 44.35181219453892
+    },
+    {
+      "feature": "ένε",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0001392968537080217,
+      "plato_value": 0.00024981622943505617,
+      "absolute_diff": 0.00011051937572703448,
+      "relative_diff_percent": 44.24027052884721
+    },
+    {
+      "feature": "είς",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005753565696635678,
+      "plato_value": 0.001020016425616619,
+      "absolute_diff": 0.0004446598559530513,
+      "relative_diff_percent": 43.5934015164752
+    },
+    {
+      "feature": "δέἐ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00038155225146110287,
+      "plato_value": 0.00021828990016130306,
+      "absolute_diff": 0.0001632623512997998,
+      "relative_diff_percent": 42.78898910296261
+    },
+    {
+      "feature": "λύς",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00061169487932653,
+      "plato_value": 0.0010679045207159909,
+      "absolute_diff": 0.0004562096413894609,
+      "relative_diff_percent": 42.72007773537555
+    },
+    {
+      "feature": "γά",
+      "feature_type": "char_2grams",
+      "paul_value": 0.004166767605804404,
+      "plato_value": 0.002391211261040696,
+      "absolute_diff": 0.0017755563447637082,
+      "relative_diff_percent": 42.61231997412855
+    },
+    {
+      "feature": "όγ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0006843673538603163,
+      "plato_value": 0.0011840326788230549,
+      "absolute_diff": 0.0004996653249627385,
+      "relative_diff_percent": 42.20029851367049
+    },
+    {
+      "feature": "ημι",
+      "feature_type": "char_3grams",
+      "paul_value": 0.000993247130787633,
+      "plato_value": 0.0005862300975081429,
+      "absolute_diff": 0.00040701703327949,
+      "relative_diff_percent": 40.97842527435549
+    },
+    {
+      "feature": "έἐ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.000381549940647787,
+      "plato_value": 0.000234651572345115,
+      "absolute_diff": 0.000146898368302672,
+      "relative_diff_percent": 38.50043012803808
+    },
+    {
+      "feature": "πολύ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0006662063786232542,
+      "plato_value": 0.001074290028776766,
+      "absolute_diff": 0.0004080836501535118,
+      "relative_diff_percent": 37.98635742883827
+    },
+    {
+      "feature": "ολύ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006722587287648003,
+      "plato_value": 0.0010778812071950267,
+      "absolute_diff": 0.00040562247843022644,
+      "relative_diff_percent": 37.63146399831749
+    },
+    {
+      "feature": "μμ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00023014123404152233,
+      "plato_value": 0.00036394937751487225,
+      "absolute_diff": 0.00013380814347334992,
+      "relative_diff_percent": 36.76559206860631
+    },
+    {
+      "feature": "ογ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0008721141500520846,
+      "plato_value": 0.0005539054122704416,
+      "absolute_diff": 0.000318208737781643,
+      "relative_diff_percent": 36.487051352467894
+    },
+    {
+      "feature": "οςδ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0011264875995518275,
+      "plato_value": 0.0017658735067893347,
+      "absolute_diff": 0.0006393859072375073,
+      "relative_diff_percent": 36.20791097319434
+    },
+    {
+      "feature": "υρ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0008176070156738293,
+      "plato_value": 0.0005267688358767887,
+      "absolute_diff": 0.0002908381797970406,
+      "relative_diff_percent": 35.57187918175419
+    },
+    {
+      "feature": "length_13_freq",
+      "feature_type": "word_lengths",
+      "paul_value": 0.0022812055500389147,
+      "plato_value": 0.003539435704882615,
+      "absolute_diff": 0.0012582301548437003,
+      "relative_diff_percent": 35.5488913983657
+    },
+    {
+      "feature": "ςἐπε",
+      "feature_type": "char_4grams",
+      "paul_value": 9.084632435771648e-05,
+      "plato_value": 0.00014047180168254888,
+      "absolute_diff": 4.96254773248324e-05,
+      "relative_diff_percent": 35.32771469464072
+    },
+    {
+      "feature": "ύο",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00026647932362702586,
+      "plato_value": 0.0004110393189038579,
+      "absolute_diff": 0.00014455999527683203,
+      "relative_diff_percent": 35.16938371305656
+    },
+    {
+      "feature": "ωπαρ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00016352338384388967,
+      "plato_value": 0.00010655105411716067,
+      "absolute_diff": 5.6972329726729e-05,
+      "relative_diff_percent": 34.84047870555235
+    },
+    {
+      "feature": "αίπα",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0002785953946969972,
+      "plato_value": 0.0001815757663794311,
+      "absolute_diff": 9.701962831756614e-05,
+      "relative_diff_percent": 34.824562847883946
+    },
+    {
+      "feature": "ίπρ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0002604245525845623,
+      "plato_value": 0.00039866839170227015,
+      "absolute_diff": 0.00013824383911770785,
+      "relative_diff_percent": 34.676398228467995
+    },
+    {
+      "feature": "εσ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0007812689260883258,
+      "plato_value": 0.0011908168229214679,
+      "absolute_diff": 0.00040954789683314205,
+      "relative_diff_percent": 34.39218265563174
+    },
+    {
+      "feature": "ἐπί",
+      "feature_type": "word_frequencies",
+      "paul_value": 0.0031131746329942835,
+      "plato_value": 0.0020493297996866957,
+      "absolute_diff": 0.0010638448333075879,
+      "relative_diff_percent": 34.17234683954658
+    },
+    {
+      "feature": "ός",
+      "feature_type": "char_2grams",
+      "paul_value": 0.018223551927130016,
+      "plato_value": 0.01199875650629349,
+      "absolute_diff": 0.006224795420836525,
+      "relative_diff_percent": 34.1579701132218
+    },
+    {
+      "feature": "cluster_χθ_freq",
+      "feature_type": "phonetic",
+      "paul_value": 0.00014535147804284234,
+      "plato_value": 0.00022068412878056257,
+      "absolute_diff": 7.533265073772022e-05,
+      "relative_diff_percent": 34.135962179965965
+    },
+    {
+      "feature": "χθ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0001453523583420141,
+      "plato_value": 0.00022068421684838196,
+      "absolute_diff": 7.533185850636787e-05,
+      "relative_diff_percent": 34.135589568747264
+    },
+    {
+      "feature": "γο",
+      "feature_type": "char_2grams",
+      "paul_value": 0.001392960100777635,
+      "plato_value": 0.002104680939707715,
+      "absolute_diff": 0.00071172083893008,
+      "relative_diff_percent": 33.816091812420716
+    },
+    {
+      "feature": "μακ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006359204191018381,
+      "plato_value": 0.0004238096416294403,
+      "absolute_diff": 0.00021211077747239777,
+      "relative_diff_percent": 33.3549247831952
+    },
+    {
+      "feature": "cluster_σκ_freq",
+      "feature_type": "phonetic",
+      "paul_value": 0.0021681595474723984,
+      "plato_value": 0.001449012787707455,
+      "absolute_diff": 0.0007191467597649434,
+      "relative_diff_percent": 33.16853506483468
+    },
+    {
+      "feature": "έτ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.000587465781632307,
+      "plato_value": 0.000873159252195768,
+      "absolute_diff": 0.0002856934705634611,
+      "relative_diff_percent": 32.719514778663395
+    },
+    {
+      "feature": "έω",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0065711378667118875,
+      "plato_value": 0.004422463817565585,
+      "absolute_diff": 0.002148674049146302,
+      "relative_diff_percent": 32.69866030404063
+    },
+    {
+      "feature": "ωγ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0008236633639380798,
+      "plato_value": 0.0005551026141701615,
+      "absolute_diff": 0.00026856074976791837,
+      "relative_diff_percent": 32.60564467549971
+    },
+    {
+      "feature": "ίδέ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00024831178269690824,
+      "plato_value": 0.00016840646776612413,
+      "absolute_diff": 7.99053149307841e-05,
+      "relative_diff_percent": 32.17942945072297
+    },
+    {
+      "feature": "όνο",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0004723980256185083,
+      "plato_value": 0.0006955745813183752,
+      "absolute_diff": 0.00022317655569986688,
+      "relative_diff_percent": 32.08520864532793
+    },
+    {
+      "feature": "ωθ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0002361975823057729,
+      "plato_value": 0.0003475876182186993,
+      "absolute_diff": 0.00011139003591292636,
+      "relative_diff_percent": 32.0466064020844
+    },
+    {
+      "feature": "τοςἀ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00026042612982545395,
+      "plato_value": 0.0003799123727323481,
+      "absolute_diff": 0.00011948624290689417,
+      "relative_diff_percent": 31.451000673535145
+    },
+    {
+      "feature": "ιτ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0009750720705443446,
+      "plato_value": 0.0014202805203677965,
+      "absolute_diff": 0.0004452084498234519,
+      "relative_diff_percent": 31.346515243915373
+    },
+    {
+      "feature": "ωαὐ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005571874148320868,
+      "plato_value": 0.00038549916554994287,
+      "absolute_diff": 0.0001716882492821439,
+      "relative_diff_percent": 30.81337530458825
+    },
+    {
+      "feature": "ὡς",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0010840863393008552,
+      "plato_value": 0.001557559671535687,
+      "absolute_diff": 0.00047347333223483174,
+      "relative_diff_percent": 30.398407257681974
+    },
+    {
+      "feature": "ςἀνα",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00025436970820160614,
+      "plato_value": 0.00017718602257685143,
+      "absolute_diff": 7.718368562475471e-05,
+      "relative_diff_percent": 30.343112067251788
+    },
+    {
+      "feature": "ωε",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0015322561108553987,
+      "plato_value": 0.0010706975656495639,
+      "absolute_diff": 0.00046155854520583484,
+      "relative_diff_percent": 30.12280662063503
+    },
+    {
+      "feature": "θη",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0005450713437825528,
+      "plato_value": 0.0007745896291188234,
+      "absolute_diff": 0.00022951828533627062,
+      "relative_diff_percent": 29.630952533843196
+    },
+    {
+      "feature": "ωχ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0002361975823057729,
+      "plato_value": 0.00016720919866088977,
+      "absolute_diff": 6.898838364488314e-05,
+      "relative_diff_percent": 29.207912702329548
+    },
+    {
+      "feature": "οςὅ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005632437997759137,
+      "plato_value": 0.0007933461088129259,
+      "absolute_diff": 0.00023010230903701217,
+      "relative_diff_percent": 29.004025668104866
+    },
+    {
+      "feature": "ὁπε",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00023014262786542712,
+      "plato_value": 0.0003228455744615981,
+      "absolute_diff": 9.2702946596171e-05,
+      "relative_diff_percent": 28.714330915258635
+    },
+    {
+      "feature": "δι",
+      "feature_type": "char_2grams",
+      "paul_value": 0.005353811865597519,
+      "plato_value": 0.0038797322896925307,
+      "absolute_diff": 0.0014740795759049883,
+      "relative_diff_percent": 27.53327186143983
+    },
+    {
+      "feature": "μα",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0108105816516873,
+      "plato_value": 0.007863222077360793,
+      "absolute_diff": 0.0029473595743265066,
+      "relative_diff_percent": 27.26365397616221
+    },
+    {
+      "feature": "ωπο",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0011386003694394816,
+      "plato_value": 0.0008300603150557777,
+      "absolute_diff": 0.00030854005438370397,
+      "relative_diff_percent": 27.098186744449613
+    },
+    {
+      "feature": "τή",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0010901426875651057,
+      "plato_value": 0.0014877228940520216,
+      "absolute_diff": 0.0003975802064869159,
+      "relative_diff_percent": 26.724076646024486
+    },
+    {
+      "feature": "ςἐπί",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0002483132865777584,
+      "plato_value": 0.00018277296923468008,
+      "absolute_diff": 6.55403173430783e-05,
+      "relative_diff_percent": 26.394204775085445
+    },
+    {
+      "feature": "ακαί",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0011325508436595322,
+      "plato_value": 0.0008360466605822157,
+      "absolute_diff": 0.0002965041830773165,
+      "relative_diff_percent": 26.180209457020343
+    },
+    {
+      "feature": "λά",
+      "feature_type": "char_2grams",
+      "paul_value": 0.002071271106373701,
+      "plato_value": 0.0015823018441298996,
+      "absolute_diff": 0.0004889692622438014,
+      "relative_diff_percent": 23.607207223581145
+    },
+    {
+      "feature": "ςπά",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00024225539775308118,
+      "plato_value": 0.00031685956257417665,
+      "absolute_diff": 7.460416482109547e-05,
+      "relative_diff_percent": 23.544867705746036
+    },
+    {
+      "feature": "βλ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0003573245475907847,
+      "plato_value": 0.00027336110043606085,
+      "absolute_diff": 8.396344715472383e-05,
+      "relative_diff_percent": 23.497811085422676
+    },
+    {
+      "feature": "λε",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0016109886382906563,
+      "plato_value": 0.0021030846705080886,
+      "absolute_diff": 0.0004920960322174323,
+      "relative_diff_percent": 23.39877414914283
+    },
+    {
+      "feature": "ειμ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0002604245525845623,
+      "plato_value": 0.0003388082728280554,
+      "absolute_diff": 7.838372024349311e-05,
+      "relative_diff_percent": 23.13512583067082
+    },
+    {
+      "feature": "ει",
+      "feature_type": "char_2grams",
+      "paul_value": 0.002034933016788197,
+      "plato_value": 0.0026410273907822635,
+      "absolute_diff": 0.0006060943739940663,
+      "relative_diff_percent": 22.949189247694367
+    },
+    {
+      "feature": "έρω",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0003452139417981407,
+      "plato_value": 0.0004473546217199648,
+      "absolute_diff": 0.0001021406799218241,
+      "relative_diff_percent": 22.832150370799603
+    },
+    {
+      "feature": "ηκ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00039366263717628816,
+      "plato_value": 0.0005068154708814559,
+      "absolute_diff": 0.00011315283370516772,
+      "relative_diff_percent": 22.326239076398313
+    },
+    {
+      "feature": "όςφ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00019380431820246495,
+      "plato_value": 0.00024742182468008757,
+      "absolute_diff": 5.361750647762262e-05,
+      "relative_diff_percent": 21.670483817241745
+    },
+    {
+      "feature": "ιλ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0008054943191453281,
+      "plato_value": 0.001026002028060018,
+      "absolute_diff": 0.00022050770891468997,
+      "relative_diff_percent": 21.491936943987298
+    },
+    {
+      "feature": "μαιο",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0002119747568346718,
+      "plato_value": 0.00026976971004944047,
+      "absolute_diff": 5.7794953214768656e-05,
+      "relative_diff_percent": 21.423811147729158
+    },
+    {
+      "feature": "νός",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00061169487932653,
+      "plato_value": 0.0007781815453647916,
+      "absolute_diff": 0.00016648666603826163,
+      "relative_diff_percent": 21.39432206146921
+    },
+    {
+      "feature": "ὁγ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0009750720705443446,
+      "plato_value": 0.0007690026869201302,
+      "absolute_diff": 0.00020606938362421434,
+      "relative_diff_percent": 21.133759221425947
+    },
+    {
+      "feature": "εία",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006662023438209733,
+      "plato_value": 0.0005263699786339283,
+      "absolute_diff": 0.000139832365187045,
+      "relative_diff_percent": 20.989473616235394
+    },
+    {
+      "feature": "ςὡ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0004118316819690399,
+      "plato_value": 0.0005203837590782822,
+      "absolute_diff": 0.00010855207710924232,
+      "relative_diff_percent": 20.86000479751956
+    },
+    {
+      "feature": "φή",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0002907047166840282,
+      "plato_value": 0.00036634378131431217,
+      "absolute_diff": 7.563906463028399e-05,
+      "relative_diff_percent": 20.647017497858904
+    },
+    {
+      "feature": "ίχ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00016957775139901646,
+      "plato_value": 0.00021230380355034213,
+      "absolute_diff": 4.272605215132567e-05,
+      "relative_diff_percent": 20.12495840245007
+    }
+  ],
+  "overlapping_features": [
+    {
+      "feature": "οςὁ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0022893135087666172,
+      "plato_value": 0.0022798723941892586,
+      "absolute_diff": 9.441114577358675e-06,
+      "relative_diff_percent": 0.4123993739260787
+    },
+    {
+      "feature": "vowel_ratio",
+      "feature_type": "phonetic",
+      "paul_value": 0.5428635452436757,
+      "plato_value": 0.5372058276572683,
+      "absolute_diff": 0.005657717586407429,
+      "relative_diff_percent": 1.0421988427806186
+    },
+    {
+      "feature": "αιο",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0008660630469672653,
+      "plato_value": 0.0008763521403185037,
+      "absolute_diff": 1.0289093351238438e-05,
+      "relative_diff_percent": 1.1740820701937171
+    },
+    {
+      "feature": "ίδ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0018653552653891809,
+      "plato_value": 0.0018959687418565328,
+      "absolute_diff": 3.061347646735198e-05,
+      "relative_diff_percent": 1.6146614546701472
+    },
+    {
+      "feature": "έχ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0008236633639380798,
+      "plato_value": 0.0008392385317037021,
+      "absolute_diff": 1.5575167765622235e-05,
+      "relative_diff_percent": 1.8558690023447515
+    },
+    {
+      "feature": "πεί",
+      "feature_type": "char_3grams",
+      "paul_value": 0.000411834176180238,
+      "plato_value": 0.00040385626867136875,
+      "absolute_diff": 7.977907508869262e-06,
+      "relative_diff_percent": 1.93716499753963
+    },
+    {
+      "feature": "ἔχω",
+      "feature_type": "char_3grams",
+      "paul_value": 0.001211276988765406,
+      "plato_value": 0.0012355128535637922,
+      "absolute_diff": 2.423586479838617e-05,
+      "relative_diff_percent": 1.961603614926279
+    },
+    {
+      "feature": "νπ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0013687347077206327,
+      "plato_value": 0.0014059140975711567,
+      "absolute_diff": 3.717938985052407e-05,
+      "relative_diff_percent": 2.644499398274391
+    },
+    {
+      "feature": "ἔχ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0012354950459071198,
+      "plato_value": 0.0012714284175026128,
+      "absolute_diff": 3.593337159549302e-05,
+      "relative_diff_percent": 2.8262205800051796
+    },
+    {
+      "feature": "αίπ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0013445174575296005,
+      "plato_value": 0.0013013589843254283,
+      "absolute_diff": 4.31584732041722e-05,
+      "relative_diff_percent": 3.2099600464445466
+    },
+    {
+      "feature": "αίὁ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0019562123368561304,
+      "plato_value": 0.0018831993397827955,
+      "absolute_diff": 7.301299707333482e-05,
+      "relative_diff_percent": 3.7323656383169292
+    },
+    {
+      "feature": "καλ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0013445174575296005,
+      "plato_value": 0.0012929785676830383,
+      "absolute_diff": 5.1538889846562165e-05,
+      "relative_diff_percent": 3.8332629716284288
+    },
+    {
+      "feature": "νπα",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00015746600853950278,
+      "plato_value": 0.00016401672571534837,
+      "absolute_diff": 6.5507171758455896e-06,
+      "relative_diff_percent": 3.9939324159015244
+    },
+    {
+      "feature": "αίκ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005390182600006056,
+      "plato_value": 0.0005163932921548925,
+      "absolute_diff": 2.262496784571314e-05,
+      "relative_diff_percent": 4.197439961623512
+    },
+    {
+      "feature": "δέ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.005063107148913491,
+      "plato_value": 0.005293627733261821,
+      "absolute_diff": 0.00023052058434832982,
+      "relative_diff_percent": 4.354680683340911
+    },
+    {
+      "feature": "length_5_freq",
+      "feature_type": "word_lengths",
+      "paul_value": 0.14884195271195083,
+      "plato_value": 0.14205676296201097,
+      "absolute_diff": 0.006785189749939857,
+      "relative_diff_percent": 4.558654079922629
+    },
+    {
+      "feature": "καίὁ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0019562241845028283,
+      "plato_value": 0.0018656411160963525,
+      "absolute_diff": 9.058306840647578e-05,
+      "relative_diff_percent": 4.630505497481995
+    },
+    {
+      "feature": "οῦ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0031735264904673077,
+      "plato_value": 0.0033362026272196624,
+      "absolute_diff": 0.00016267613675235472,
+      "relative_diff_percent": 4.876086824736014
+    },
+    {
+      "feature": "αι",
+      "feature_type": "char_2grams",
+      "paul_value": 0.006982969548680927,
+      "plato_value": 0.007365186087077283,
+      "absolute_diff": 0.0003822165383963556,
+      "relative_diff_percent": 5.189502802474745
+    },
+    {
+      "feature": "accusative_pl_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.007541397171305118,
+      "plato_value": 0.0070858182904421346,
+      "absolute_diff": 0.00045557888086298313,
+      "relative_diff_percent": 6.041040811329401
+    },
+    {
+      "feature": "ραν",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00021197347303394604,
+      "plato_value": 0.00022706938426285457,
+      "absolute_diff": 1.5095911228908535e-05,
+      "relative_diff_percent": 6.64814910117234
+    },
+    {
+      "feature": "αμα",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00043605971595554613,
+      "plato_value": 0.0004026590662938844,
+      "absolute_diff": 3.3400649661661705e-05,
+      "relative_diff_percent": 7.659650373451768
+    },
+    {
+      "feature": "φε",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0004300007267617917,
+      "plato_value": 0.00046611060629097673,
+      "absolute_diff": 3.610987952918504e-05,
+      "relative_diff_percent": 7.7470624014599005
+    },
+    {
+      "feature": "ηκα",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00029070647730369744,
+      "plato_value": 0.0002677742650973206,
+      "absolute_diff": 2.293221220637685e-05,
+      "relative_diff_percent": 7.888442121783153
+    },
+    {
+      "feature": "ἀνα",
+      "feature_type": "char_3grams",
+      "paul_value": 0.000623807649214184,
+      "plato_value": 0.0005742580737333,
+      "absolute_diff": 4.954957548088405e-05,
+      "relative_diff_percent": 7.9430855878894855
+    },
+    {
+      "feature": "κρ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.001774510041425422,
+      "plato_value": 0.0019278941258490656,
+      "absolute_diff": 0.00015338408442364354,
+      "relative_diff_percent": 7.95604293654308
+    },
+    {
+      "feature": "τι",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0046573318152087016,
+      "plato_value": 0.004264832234102456,
+      "absolute_diff": 0.00039249958110624573,
+      "relative_diff_percent": 8.427563177365263
+    },
+    {
+      "feature": "ωκ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.002701131325855762,
+      "plato_value": 0.0024694284518224007,
+      "absolute_diff": 0.00023170287403336117,
+      "relative_diff_percent": 8.577993665670956
+    },
+    {
+      "feature": "ὁπρ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.000605638494382703,
+      "plato_value": 0.0005535065658569055,
+      "absolute_diff": 5.213192852579745e-05,
+      "relative_diff_percent": 8.607763378537046
+    },
+    {
+      "feature": "έωπ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0003209884020228326,
+      "plato_value": 0.00029291551502449076,
+      "absolute_diff": 2.8072886998341826e-05,
+      "relative_diff_percent": 8.745763654209831
+    },
+    {
+      "feature": "vowel_α_freq",
+      "feature_type": "phonetic",
+      "paul_value": 0.11110909234058274,
+      "plato_value": 0.10121619701785108,
+      "absolute_diff": 0.00989289532273166,
+      "relative_diff_percent": 8.903767562430412
+    },
+    {
+      "feature": "πλ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0011083117323578576,
+      "plato_value": 0.0010084430668641253,
+      "absolute_diff": 9.98686654937323e-05,
+      "relative_diff_percent": 9.010882279597324
+    },
+    {
+      "feature": "infinitive_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.022543678376855156,
+      "plato_value": 0.02483509841993199,
+      "absolute_diff": 0.0022914200430768326,
+      "relative_diff_percent": 9.226539006738141
+    },
+    {
+      "feature": "πά",
+      "feature_type": "char_2grams",
+      "paul_value": 0.001423241842098888,
+      "plato_value": 0.00156913262323298,
+      "absolute_diff": 0.00014589078113409195,
+      "relative_diff_percent": 9.297543048560437
+    },
+    {
+      "feature": "νά",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0006359165677463117,
+      "plato_value": 0.0005766522483651211,
+      "absolute_diff": 5.926431938119061e-05,
+      "relative_diff_percent": 9.319511770423494
+    },
+    {
+      "feature": "καί",
+      "feature_type": "word_frequencies",
+      "paul_value": 0.04774429027669681,
+      "plato_value": 0.0529161268361474,
+      "absolute_diff": 0.005171836559450589,
+      "relative_diff_percent": 9.77364910977889
+    },
+    {
+      "feature": "τη",
+      "feature_type": "char_2grams",
+      "paul_value": 0.001938031444560188,
+      "plato_value": 0.0017471166389913494,
+      "absolute_diff": 0.00019091480556883856,
+      "relative_diff_percent": 9.85096532384511
+    },
+    {
+      "feature": "ὐτ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.004184936650597156,
+      "plato_value": 0.0037616083689201597,
+      "absolute_diff": 0.00042332828167699656,
+      "relative_diff_percent": 10.115524248535305
+    },
+    {
+      "feature": "ἀλλ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.002313539048541925,
+      "plato_value": 0.002078742394771897,
+      "absolute_diff": 0.00023479665377002792,
+      "relative_diff_percent": 10.148808766292714
+    },
+    {
+      "feature": "mattr_200",
+      "feature_type": "vocabulary",
+      "paul_value": 0.4944756084399115,
+      "plato_value": 0.5511588536463753,
+      "absolute_diff": 0.056683245206463784,
+      "relative_diff_percent": 10.284375335977435
+    },
+    {
+      "feature": "ςἀν",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006904278835962814,
+      "plato_value": 0.0006181554942410575,
+      "absolute_diff": 7.227238935522391e-05,
+      "relative_diff_percent": 10.467768042445435
+    },
+    {
+      "feature": "αζ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.00013323966181351293,
+      "plato_value": 0.00014885210286518348,
+      "absolute_diff": 1.5612441051670553e-05,
+      "relative_diff_percent": 10.488559282102225
+    },
+    {
+      "feature": "ίὁπ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0003633830966296218,
+      "plato_value": 0.00040664974088549876,
+      "absolute_diff": 4.3266644255876975e-05,
+      "relative_diff_percent": 10.639781587383245
+    },
+    {
+      "feature": "νἀ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0007994379708810775,
+      "plato_value": 0.0008959060882904476,
+      "absolute_diff": 9.646811740937004e-05,
+      "relative_diff_percent": 10.767659542692563
+    },
+    {
+      "feature": "έωδ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00027253732247221635,
+      "plato_value": 0.00024303208262931183,
+      "absolute_diff": 2.9505239842904526e-05,
+      "relative_diff_percent": 10.82612817035818
+    },
+    {
+      "feature": "αίδ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0005450746449444327,
+      "plato_value": 0.0006157610894860889,
+      "absolute_diff": 7.068644454165623e-05,
+      "relative_diff_percent": 11.479524404611336
+    },
+    {
+      "feature": "diphthong_ει_freq",
+      "feature_type": "phonetic",
+      "paul_value": 0.022880745168577434,
+      "plato_value": 0.020251061119526993,
+      "absolute_diff": 0.002629684049050441,
+      "relative_diff_percent": 11.49300002983223
+    },
+    {
+      "feature": "οςὑπ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00012718485410080307,
+      "plato_value": 0.00011253706839340564,
+      "absolute_diff": 1.464778570739743e-05,
+      "relative_diff_percent": 11.516926139481996
+    },
+    {
+      "feature": "μόν",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00035732671168579476,
+      "plato_value": 0.0004058516059671759,
+      "absolute_diff": 4.852489428138114e-05,
+      "relative_diff_percent": 11.956314467634678
+    },
+    {
+      "feature": "ςὁδέ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00030887750281623607,
+      "plato_value": 0.0003519776394432049,
+      "absolute_diff": 4.3100136626968817e-05,
+      "relative_diff_percent": 12.245134860029498
+    },
+    {
+      "feature": "ονε",
+      "feature_type": "char_3grams",
+      "paul_value": 0.00023619901280925415,
+      "plato_value": 0.0002693705349339663,
+      "absolute_diff": 3.317152212471217e-05,
+      "relative_diff_percent": 12.314458273190072
+    },
+    {
+      "feature": "ατος",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0004966265731555168,
+      "plato_value": 0.0005670750857696079,
+      "absolute_diff": 7.044851261409112e-05,
+      "relative_diff_percent": 12.42313661487732
+    },
+    {
+      "feature": "ωδ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0014838053247413939,
+      "plato_value": 0.0012826023018999992,
+      "absolute_diff": 0.00020120302284139463,
+      "relative_diff_percent": 13.559934007950906
+    },
+    {
+      "feature": "ἀκ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0006783110055960658,
+      "plato_value": 0.0005842345270633475,
+      "absolute_diff": 9.407647853271835e-05,
+      "relative_diff_percent": 13.869224847686002
+    },
+    {
+      "feature": "μαι",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0049965175786573,
+      "plato_value": 0.004295961197872811,
+      "absolute_diff": 0.0007005563807844888,
+      "relative_diff_percent": 14.020892947058286
+    },
+    {
+      "feature": "καίγ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.00032704676768777934,
+      "plato_value": 0.00028094360336509776,
+      "absolute_diff": 4.6103164322681576e-05,
+      "relative_diff_percent": 14.096810877731938
+    },
+    {
+      "feature": "ρον",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0006298640341580111,
+      "plato_value": 0.0005367457325721255,
+      "absolute_diff": 9.31183015858856e-05,
+      "relative_diff_percent": 14.783873429186059
+    },
+    {
+      "feature": "ςβ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0003876062889120376,
+      "plato_value": 0.0004549367218935903,
+      "absolute_diff": 6.733043298155268e-05,
+      "relative_diff_percent": 14.79995562928008
+    },
+    {
+      "feature": "οὐ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.004415077884638678,
+      "plato_value": 0.0052198002827790885,
+      "absolute_diff": 0.0008047223981404103,
+      "relative_diff_percent": 15.416727739475231
+    },
+    {
+      "feature": "ιἀ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0005935221298965576,
+      "plato_value": 0.0004948434518842562,
+      "absolute_diff": 9.86786780123014e-05,
+      "relative_diff_percent": 16.625947549672613
+    },
+    {
+      "feature": "οςἔχ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0001756362270915852,
+      "plato_value": 0.000211505837760656,
+      "absolute_diff": 3.586961066907079e-05,
+      "relative_diff_percent": 16.95915869218774
+    },
+    {
+      "feature": "μή",
+      "feature_type": "char_2grams",
+      "paul_value": 0.003185639186995809,
+      "plato_value": 0.0026402292561824503,
+      "absolute_diff": 0.0005454099308133589,
+      "relative_diff_percent": 17.120894702695544
+    },
+    {
+      "feature": "βε",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0002846483684197776,
+      "plato_value": 0.00034359694521963265,
+      "absolute_diff": 5.894857679985502e-05,
+      "relative_diff_percent": 17.156315741449372
+    },
+    {
+      "feature": "ςἀλ",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0009447960512370166,
+      "plato_value": 0.0007825712874155673,
+      "absolute_diff": 0.00016222476382144932,
+      "relative_diff_percent": 17.170347357935004
+    },
+    {
+      "feature": "όςο",
+      "feature_type": "char_3grams",
+      "paul_value": 0.0008600066620234382,
+      "plato_value": 0.0007115372796848325,
+      "absolute_diff": 0.00014846938233860569,
+      "relative_diff_percent": 17.263747932985122
+    },
+    {
+      "feature": "νέ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.001011410160129848,
+      "plato_value": 0.0008344497241048222,
+      "absolute_diff": 0.00017696043602502586,
+      "relative_diff_percent": 17.49640679922645
+    },
+    {
+      "feature": "ης",
+      "feature_type": "char_2grams",
+      "paul_value": 0.000969015722280094,
+      "plato_value": 0.0011812392077237082,
+      "absolute_diff": 0.00021222348544361423,
+      "relative_diff_percent": 17.966173494408196
+    },
+    {
+      "feature": "ρέ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.0012415513941713705,
+      "plato_value": 0.001016823480162165,
+      "absolute_diff": 0.00022472791400920543,
+      "relative_diff_percent": 18.10057280465559
+    },
+    {
+      "feature": "dative_sg_freq",
+      "feature_type": "morphological",
+      "paul_value": 0.11859585088967016,
+      "plato_value": 0.14671464645587515,
+      "absolute_diff": 0.028118795566204988,
+      "relative_diff_percent": 19.165636318840054
+    },
+    {
+      "feature": "ςὅ",
+      "feature_type": "char_2grams",
+      "paul_value": 0.002022820320259696,
+      "plato_value": 0.0016321852566182318,
+      "absolute_diff": 0.00039063506364146435,
+      "relative_diff_percent": 19.311406936594018
+    },
+    {
+      "feature": "νοςκ",
+      "feature_type": "char_4grams",
+      "paul_value": 0.0001938054919631285,
+      "plato_value": 0.00024023870628663192,
+      "absolute_diff": 4.643321432350341e-05,
+      "relative_diff_percent": 19.3279488726947
+    },
+    {
+      "feature": "length_2_freq",
+      "feature_type": "word_lengths",
+      "paul_value": 0.11701242586081963,
+      "plato_value": 0.14531311327930976,
+      "absolute_diff": 0.028300687418490136,
+      "relative_diff_percent": 19.47565968399061
+    }
+  ]
+}

@@ -1,0 +1,1768 @@
+{
+  "summary": {
+    "total_higher": 211,
+    "total_comparisons": 276,
+    "percentage": 76.44927536231883
+  },
+  "feature_summary": {
+    "char_2gram::\u03c2\u1f00": {
+      "higher": 110,
+      "total": 132,
+      "avg_ratio": 182.7725797998097
+    },
+    "embedding_dim_75": {
+      "higher": 7,
+      "total": 12,
+      "avg_ratio": 3.869216656268906
+    },
+    "embedding_dim_62": {
+      "higher": 11,
+      "total": 12,
+      "avg_ratio": 94760.12035137769
+    },
+    "embedding_dim_74": {
+      "higher": 8,
+      "total": 12,
+      "avg_ratio": 3.6271892152594414
+    },
+    "embedding_dim_91": {
+      "higher": 11,
+      "total": 12,
+      "avg_ratio": 7.093224478785544
+    },
+    "embedding_dim_34": {
+      "higher": 6,
+      "total": 12,
+      "avg_ratio": 10.117063162023195
+    },
+    "embedding_dim_53": {
+      "higher": 11,
+      "total": 12,
+      "avg_ratio": 11.465292942791702
+    },
+    "embedding_dim_14": {
+      "higher": 11,
+      "total": 12,
+      "avg_ratio": 7.146244098079905
+    },
+    "embedding_dim_90": {
+      "higher": 4,
+      "total": 12,
+      "avg_ratio": 41.563775007289095
+    },
+    "embedding_dim_83": {
+      "higher": 2,
+      "total": 12,
+      "avg_ratio": 19.211940946227443
+    },
+    "char_2gram::\u03b3\u03ad": {
+      "higher": 11,
+      "total": 12,
+      "avg_ratio": 750.7397063110328
+    },
+    "diphthong_\u03b5\u03c5_freq": {
+      "higher": 7,
+      "total": 12,
+      "avg_ratio": 137.048591325259
+    },
+    "char_2gram::\u1f00\u03bd": {
+      "higher": 12,
+      "total": 12,
+      "avg_ratio": 444.67492540426065
+    }
+  },
+  "detailed_results": {
+    "bowphs/GreBerta": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        }
+      }
+    },
+    "bowphs/PhilBerta": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 0.00019663708254084769,
+          "paul_higher": false
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.0010568628203807692,
+          "paul_higher": false
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 6.564432368856565e-06,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 2.096605506232696e-05,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 6.100812596010474e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00011437457095031522,
+          "paul_higher": true
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 0.0007156805192259502,
+          "paul_higher": false
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00037879431791950263,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 0.00020433647501679194,
+          "paul_higher": false
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 8.303877175870382e-05,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 8.748906477386413e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00013702749209006568,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 0.0009161660335028927,
+          "paul_higher": false
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00010857875225100955,
+          "paul_higher": true
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 6.519884064182076e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00020123473264487305,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 0.000119675923970948,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00011807282237441541,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 9.188846198426195e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00017364234502952972,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 2.5511664568385328e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 0.00041002286611313554,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_75": {
+          "paul_var": 0.00017273159604319586,
+          "author_var": 0.00041625630000952487,
+          "paul_higher": false
+        },
+        "embedding_dim_62": {
+          "paul_var": 0.0005456360926097796,
+          "author_var": 4.798651476178861e-10,
+          "paul_higher": true
+        }
+      }
+    },
+    "nlpaueb/bert-base-greek-uncased-v1": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        }
+      }
+    },
+    "pranaydeeps/Ancient-Greek-BERT": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        }
+      }
+    },
+    "lgessler/microbert-ancient-greek-mxp": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        }
+      }
+    },
+    "lgessler/microbert-ancient-greek-mx": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        }
+      }
+    },
+    "lgessler/microbert-ancient-greek-m": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 0.0001771107079679579,
+          "paul_higher": false
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.0001784073466555831,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 0.00018505994415258514,
+          "paul_higher": false
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 9.726015592903536e-06,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 3.317640181015578e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 9.486111616616904e-05,
+          "paul_higher": true
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 8.977200275685678e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 3.072421932004873e-05,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 0.00027050998653643446,
+          "paul_higher": false
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.0002493915237168235,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 7.506063934116022e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.00035965797427386,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 0.00014740833390388015,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.00018653647736191882,
+          "paul_higher": true
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 0.00015116947024500045,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 5.099515451221647e-05,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 6.709049566610073e-06,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 3.728954109611445e-05,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 6.528451151927943e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.00012870968430824895,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 0.0007038284603197114,
+          "paul_higher": false
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.00040946325884591746,
+          "paul_higher": false
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_74": {
+          "paul_var": 0.00016110760709912538,
+          "author_var": 4.623459329764108e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_91": {
+          "paul_var": 0.00037451678664427357,
+          "author_var": 0.0001433703047627067,
+          "paul_higher": true
+        }
+      }
+    },
+    "lgessler/greek_mpt": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 5.655167596249527e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 1.4652423743764166e-05,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 3.3425080988203515e-06,
+          "paul_higher": true
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 1.946231065370896e-06,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 6.1095871518282614e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 2.4566353751816206e-05,
+          "paul_higher": true
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 6.7277608687696736e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 9.006885862156144e-05,
+          "paul_higher": false
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 1.742970376562715e-05,
+          "paul_higher": false
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 1.758692263488446e-05,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 1.0265175566175355e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 1.720561247588644e-05,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 4.9449910432056154e-06,
+          "paul_higher": true
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 9.417866626809657e-06,
+          "paul_higher": true
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 2.514143738982082e-06,
+          "paul_higher": true
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 7.647186449985224e-06,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 3.8999169078542464e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 1.4539987414144417e-06,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 5.469530182997153e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 1.9011585203272906e-05,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 9.867067168017885e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 4.969779458033341e-07,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_34": {
+          "paul_var": 5.3494243328942675e-06,
+          "author_var": 1.1548356060493703e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_53": {
+          "paul_var": 3.651139698340637e-05,
+          "author_var": 3.342757594272834e-05,
+          "paul_higher": true
+        }
+      }
+    },
+    "bowphs/SPhilBerta": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.005265965311390998,
+          "paul_higher": false
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.000274170523183348,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.0019311731258082124,
+          "paul_higher": true
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.0020109573057292183,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.001480154447656607,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.0016034625200182266,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.0009886173840567558,
+          "paul_higher": true
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.0008512587459201125,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.00017310339482934367,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.00010818870338310388,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.0002595387407922367,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_14": {
+          "paul_var": 0.0027104367684919924,
+          "author_var": 0.00022583896784130093,
+          "paul_higher": true
+        }
+      }
+    },
+    "wantuta/roberta_classifier_menander2": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.01989795462404088,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.15537767357273066,
+          "paul_higher": false
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.016023269702805654,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.07893639670348065,
+          "paul_higher": false
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 2.1475944784299372e-05,
+          "paul_higher": true
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.013193638539242158,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.1653154858042992,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.1514175730767032,
+          "paul_higher": false
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.06471289626059351,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.18030896051163078,
+          "paul_higher": false
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.004056098004287634,
+          "paul_higher": true
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.02892829949366778,
+          "paul_higher": false
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.007535696355320809,
+          "paul_higher": true
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.0020155810867277246,
+          "paul_higher": true
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.01885267673823998,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.017084552175959347,
+          "paul_higher": false
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.0031679713815653265,
+          "paul_higher": true
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 3.334816867453516e-05,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.028709960410545465,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.020305328443393538,
+          "paul_higher": false
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.05535814762978111,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.14203432200532984,
+          "paul_higher": false
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        },
+        "embedding_dim_90": {
+          "paul_var": 0.010494017038442856,
+          "author_var": 0.033552172707773664,
+          "paul_higher": false
+        },
+        "embedding_dim_83": {
+          "paul_var": 0.0074887735543323385,
+          "author_var": 0.02175826679477233,
+          "paul_higher": false
+        }
+      }
+    },
+    "cltk_odycy": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 1.5181180590986815e-08,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 1.6388291434295844e-06,
+          "paul_higher": false
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 4.267586983159462e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 9.176869935116624e-08,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 3.256656761433951e-07,
+          "paul_higher": false
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 2.3050435048491305e-10,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 3.641671839861293e-11,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 6.235886596297921e-08,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 1.6176652298779432e-07,
+          "paul_higher": true
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 5.046502418212622e-09,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 2.010534984759404e-09,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 5.583728450829805e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 3.058691378432976e-08,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 5.546733173799387e-08,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 2.2831368127456814e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 1.6374805784915666e-07,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 5.4010543409382183e-08,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 7.26737207859384e-08,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 2.4995765994971184e-07,
+          "paul_higher": false
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 1.085412375885825e-09,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 6.422174152192756e-07,
+          "paul_higher": true
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 5.875481664212396e-08,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 1.3956533245817056e-07,
+          "paul_higher": false
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 1.848630736376356e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 1.54984864799026e-10,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 6.411188346479123e-11,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 4.914874739632758e-08,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 2.5019871419712545e-08,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 1.3378642786965484e-08,
+          "paul_higher": true
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 3.9668215467501115e-07,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 5.7802378837231074e-08,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 2.1278964125346318e-07,
+          "paul_higher": false
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 3.254966250134634e-09,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03b3\u03ad": {
+          "paul_var": 2.4439263331247856e-07,
+          "author_var": 3.909098099325905e-10,
+          "paul_higher": true
+        },
+        "diphthong_\u03b5\u03c5_freq": {
+          "paul_var": 9.581799109639661e-08,
+          "author_var": 2.313495393854604e-07,
+          "paul_higher": false
+        },
+        "char_2gram::\u1f00\u03bd": {
+          "paul_var": 1.011958461464399e-06,
+          "author_var": 1.756802107747461e-09,
+          "paul_higher": true
+        }
+      }
+    },
+    "stanza_grc_proiel": {
+      "Heron of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.4055210657153393e-07,
+          "paul_higher": true
+        }
+      },
+      "Lesbonax": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 0.0,
+          "paul_higher": true
+        }
+      },
+      "Philodemus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.3635213721355775e-06,
+          "paul_higher": false
+        }
+      },
+      "Musonius Rufus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.9901643145118936e-07,
+          "paul_higher": true
+        }
+      },
+      "Dionysius of Halicarnassus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 3.630786368892228e-07,
+          "paul_higher": true
+        }
+      },
+      "Clement of Rome": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 4.7826460752915595e-09,
+          "paul_higher": true
+        }
+      },
+      "Bion of Phlossa": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.3558056829760937e-06,
+          "paul_higher": false
+        }
+      },
+      "Philo of Alexandria": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 2.8111638113828207e-07,
+          "paul_higher": true
+        }
+      },
+      "Adamantius": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.177565224738378e-10,
+          "paul_higher": true
+        }
+      },
+      "Flavius Josephus": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 9.937164263550911e-08,
+          "paul_higher": true
+        }
+      },
+      "Chariton": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 8.34055603911233e-08,
+          "paul_higher": true
+        }
+      },
+      "Pedianus Discorides": {
+        "char_2gram::\u03c2\u1f00": {
+          "paul_var": 1.5003571694667285e-06,
+          "author_var": 1.7982629783475063e-07,
+          "paul_higher": true
+        }
+      }
+    }
+  }
+}

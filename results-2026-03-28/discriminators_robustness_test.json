@@ -1,0 +1,1629 @@
+{
+  "original_authors_count": 32,
+  "with_plato_count": 33,
+  "original_discriminators": 231,
+  "tested_discriminators": 231,
+  "surviving_count": 231,
+  "broken_count": 0,
+  "survival_rate_percent": 100.0,
+  "surviving_discriminators": [
+    {
+      "feature": "ςἐπί",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00018277296923468008
+    },
+    {
+      "feature": "ῦς",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00013129314166929052
+    },
+    {
+      "feature": "ωαὐ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00038549916554994287
+    },
+    {
+      "feature": "ραν",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00022706938426285457
+    },
+    {
+      "feature": "ςὁπα",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00010096410745933202
+    },
+    {
+      "feature": "είς",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001020016425616619
+    },
+    {
+      "feature": "μεθ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004321900582718304
+    },
+    {
+      "feature": "ροςμ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00010854639220924232
+    },
+    {
+      "feature": "θος",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00038589823300910433
+    },
+    {
+      "feature": "ὐδ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0018245356951732412
+    },
+    {
+      "feature": "μόν",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004058516059671759
+    },
+    {
+      "feature": "ύλ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006588601121458927
+    },
+    {
+      "feature": "ἀδ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005028247978823893
+    },
+    {
+      "feature": "ἄν",
+      "feature_type": "word_frequencies",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.011061170757800479
+    },
+    {
+      "feature": "particle_αν_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.011102852041861903
+    },
+    {
+      "feature": "βάλ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0001364810710332096
+    },
+    {
+      "feature": "σκω",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005531074983977441
+    },
+    {
+      "feature": "πεί",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00040385626867136875
+    },
+    {
+      "feature": "χομ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000405053471048853
+    },
+    {
+      "feature": "μαιἐ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00027415945385202015
+    },
+    {
+      "feature": "νιο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00012490811471752808
+    },
+    {
+      "feature": "λαμβ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00032164850044356366
+    },
+    {
+      "feature": "ίνο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00014885216226721398
+    },
+    {
+      "feature": "θι",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00016960360246032972
+    },
+    {
+      "feature": "καλ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012929785676830383
+    },
+    {
+      "feature": "όγ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011840326788230549
+    },
+    {
+      "feature": "βάν",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000320850237165791
+    },
+    {
+      "feature": "ςλέγ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011305585629734689
+    },
+    {
+      "feature": "έγω",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0029315495549998762
+    },
+    {
+      "feature": "ςδιά",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00015364103309028785
+    },
+    {
+      "feature": "ςλέ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011409338657425328
+    },
+    {
+      "feature": "ἰμίκ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006959739265180832
+    },
+    {
+      "feature": "λέγω",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0029016206535051508
+    },
+    {
+      "feature": "λομ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000399466526620593
+    },
+    {
+      "feature": "οὐ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0052198002827790885
+    },
+    {
+      "feature": "χθ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00022068421684838196
+    },
+    {
+      "feature": "cluster_χθ_freq",
+      "feature_type": "phonetic",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00022068412878056257
+    },
+    {
+      "feature": "ωθ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003475876182186993
+    },
+    {
+      "feature": "φή",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00036634378131431217
+    },
+    {
+      "feature": "ὁὑπ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 6.82405355166048e-05
+    },
+    {
+      "feature": "ένε",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00024981622943505617
+    },
+    {
+      "feature": "βλ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00027336110043606085
+    },
+    {
+      "feature": "ιστ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011046187269588427
+    },
+    {
+      "feature": "στι",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004289975185985389
+    },
+    {
+      "feature": "ερί",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0015846968803300448
+    },
+    {
+      "feature": "ωχ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00016720919866088977
+    },
+    {
+      "feature": "ίαὁ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0002569994436999619
+    },
+    {
+      "feature": "ςὁδέ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003519776394432049
+    },
+    {
+      "feature": "αιο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008763521403185037
+    },
+    {
+      "feature": "ῖσ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00031486409962635327
+    },
+    {
+      "feature": "ίδέ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00016840646776612413
+    },
+    {
+      "feature": "σσ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005076136054812691
+    },
+    {
+      "feature": "αμβ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00032803345143069673
+    },
+    {
+      "feature": "ημι",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005862300975081429
+    },
+    {
+      "feature": "ςπά",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00031685956257417665
+    },
+    {
+      "feature": "ογ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005539054122704416
+    },
+    {
+      "feature": "ωπαρ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00010655105411716067
+    },
+    {
+      "feature": "μακ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004238096416294403
+    },
+    {
+      "feature": "ιἀ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004948434518842562
+    },
+    {
+      "feature": "αίπα",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0001815757663794311
+    },
+    {
+      "feature": "μαιο",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00026976971004944047
+    },
+    {
+      "feature": "ολύ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0010778812071950267
+    },
+    {
+      "feature": "λύς",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0010679045207159909
+    },
+    {
+      "feature": "ὁγ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0007690026869201302
+    },
+    {
+      "feature": "ανο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0002893239078920379
+    },
+    {
+      "feature": "όςο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0007115372796848325
+    },
+    {
+      "feature": "accusative_sg_fem_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0032893480005140694
+    },
+    {
+      "feature": "ςἀν",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006181554942410575
+    },
+    {
+      "feature": "οςἔχ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000211505837760656
+    },
+    {
+      "feature": "πολύ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001074290028776766
+    },
+    {
+      "feature": "ομέ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004186217646603417
+    },
+    {
+      "feature": "cluster_σκ_freq",
+      "feature_type": "phonetic",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001449012787707455
+    },
+    {
+      "feature": "ἀλλ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.002078742394771897
+    },
+    {
+      "feature": "ίος",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005750562086516229
+    },
+    {
+      "feature": "τοι",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001382369678535199
+    },
+    {
+      "feature": "ξε",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006955743037373052
+    },
+    {
+      "feature": "ίακα",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000318455959496233
+    },
+    {
+      "feature": "δυ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004964397210838827
+    },
+    {
+      "feature": "τεμ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0002162945628654959
+    },
+    {
+      "feature": "ύο",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004110393189038579
+    },
+    {
+      "feature": "ωἐκ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00014605869005308395
+    },
+    {
+      "feature": "υρ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005267688358767887
+    },
+    {
+      "feature": "ςἀλ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0007825712874155673
+    },
+    {
+      "feature": "όνο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006955745813183752
+    },
+    {
+      "feature": "ύςδ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00013368759881907956
+    },
+    {
+      "feature": "πᾶς",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0015962698366457262
+    },
+    {
+      "feature": "νπα",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00016401672571534837
+    },
+    {
+      "feature": "ίχ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00021230380355034213
+    },
+    {
+      "feature": "γο",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.002104680939707715
+    },
+    {
+      "feature": "καίγ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00028094360336509776
+    },
+    {
+      "feature": "κρ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0019278941258490656
+    },
+    {
+      "feature": "ὁπε",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003228455744615981
+    },
+    {
+      "feature": "νἄ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005207828263781889
+    },
+    {
+      "feature": "σω",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.003159814880660919
+    },
+    {
+      "feature": "ονε",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0002693705349339663
+    },
+    {
+      "feature": "βε",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00034359694521963265
+    },
+    {
+      "feature": "εθ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006397048817503731
+    },
+    {
+      "feature": "ειμ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003388082728280554
+    },
+    {
+      "feature": "ἀκ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005842345270633475
+    },
+    {
+      "feature": "ωὁπ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00032204743954327526
+    },
+    {
+      "feature": "εἰςὁ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003084792690358247
+    },
+    {
+      "feature": "ἰςὁ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003084791459317866
+    },
+    {
+      "feature": "ωκατ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00014565968072196122
+    },
+    {
+      "feature": "έἐ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000234651572345115
+    },
+    {
+      "feature": "ςὁσ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00022467497950788597
+    },
+    {
+      "feature": "νός",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0007781815453647916
+    },
+    {
+      "feature": "ήτ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008775489924947413
+    },
+    {
+      "feature": "αίκ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005163932921548925
+    },
+    {
+      "feature": "πλ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0010084430668641253
+    },
+    {
+      "feature": "μέν",
+      "feature_type": "word_frequencies",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.011811433870906116
+    },
+    {
+      "feature": "εγ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004301945492993775
+    },
+    {
+      "feature": "particle_μεν_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.012198722468643517
+    },
+    {
+      "feature": "ςἀνα",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00017718602257685143
+    },
+    {
+      "feature": "ςὡ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005203837590782822
+    },
+    {
+      "feature": "αμα",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004026590662938844
+    },
+    {
+      "feature": "δέἐ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00021828990016130306
+    },
+    {
+      "feature": "τή",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0014877228940520216
+    },
+    {
+      "feature": "ίὁπ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00040664974088549876
+    },
+    {
+      "feature": "ακαί",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008360466605822157
+    },
+    {
+      "feature": "ςἐπε",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00014047180168254888
+    },
+    {
+      "feature": "ηκα",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0002677742650973206
+    },
+    {
+      "feature": "εία",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005263699786339283
+    },
+    {
+      "feature": "μμ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00036394937751487225
+    },
+    {
+      "feature": "ατος",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005670750857696079
+    },
+    {
+      "feature": "ατα",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004956417842784981
+    },
+    {
+      "feature": "ωμέ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003212493046249524
+    },
+    {
+      "feature": "ται",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005547037682343899
+    },
+    {
+      "feature": "αίὁ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0018831993397827955
+    },
+    {
+      "feature": "ςβ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004549367218935903
+    },
+    {
+      "feature": "καίὁ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0018656411160963525
+    },
+    {
+      "feature": "ωπο",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008300603150557777
+    },
+    {
+      "feature": "φε",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00046611060629097673
+    },
+    {
+      "feature": "length_13_freq",
+      "feature_type": "word_lengths",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.003539435704882615
+    },
+    {
+      "feature": "ίπρ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00039866839170227015
+    },
+    {
+      "feature": "αίπ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0013013589843254283
+    },
+    {
+      "feature": "ομέν",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00040106295650841375
+    },
+    {
+      "feature": "ὁμέ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0010459558104621122
+    },
+    {
+      "feature": "οςὑπ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00011253706839340564
+    },
+    {
+      "feature": "έωδ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00024303208262931183
+    },
+    {
+      "feature": "ωἐν",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000282938828545455
+    },
+    {
+      "feature": "νέ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008344497241048222
+    },
+    {
+      "feature": "αζ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00014885210286518348
+    },
+    {
+      "feature": "τερο",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0016417641821647902
+    },
+    {
+      "feature": "ωὁἀ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00011812396791178374
+    },
+    {
+      "feature": "ῖο",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001015626278262445
+    },
+    {
+      "feature": "οῦ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0033362026272196624
+    },
+    {
+      "feature": "ης",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011812392077237082
+    },
+    {
+      "feature": "γά",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.002391211261040696
+    },
+    {
+      "feature": "ήμ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008117028880101427
+    },
+    {
+      "feature": "ωνκ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0002186889676204645
+    },
+    {
+      "feature": "αίδ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0006157610894860889
+    },
+    {
+      "feature": "ιτ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0014202805203677965
+    },
+    {
+      "feature": "έρω",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0004473546217199648
+    },
+    {
+      "feature": "ής",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0013963364823733968
+    },
+    {
+      "feature": "νοςκ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00024023870628663192
+    },
+    {
+      "feature": "ιλ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001026002028060018
+    },
+    {
+      "feature": "ὐτ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0037616083689201597
+    },
+    {
+      "feature": "μά",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011772485347246416
+    },
+    {
+      "feature": "όςφ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00024742182468008757
+    },
+    {
+      "feature": "ρον",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005367457325721255
+    },
+    {
+      "feature": "ὡς",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001557559671535687
+    },
+    {
+      "feature": "νά",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005766522483651211
+    },
+    {
+      "feature": "κατ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0015316209082615743
+    },
+    {
+      "feature": "καθ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00046810612959635923
+    },
+    {
+      "feature": "εσ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011908168229214679
+    },
+    {
+      "feature": "έχ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008392385317037021
+    },
+    {
+      "feature": "ωδι",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00027136587222977346
+    },
+    {
+      "feature": "ρι",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0018373058487702542
+    },
+    {
+      "feature": "λε",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0021030846705080886
+    },
+    {
+      "feature": "ωὁ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0025284904122085863
+    },
+    {
+      "feature": "ρτ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005467222008721217
+    },
+    {
+      "feature": "έωπ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00029291551502449076
+    },
+    {
+      "feature": "ςμε",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00032962972126734247
+    },
+    {
+      "feature": "ἔχω",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012355128535637922
+    },
+    {
+      "feature": "τη",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0017471166389913494
+    },
+    {
+      "feature": "οςὅ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0007933461088129259
+    },
+    {
+      "feature": "τι",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.004264832234102456
+    },
+    {
+      "feature": "ήσ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011620839773281886
+    },
+    {
+      "feature": "άτ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012973677919965456
+    },
+    {
+      "feature": "ἔχ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012714284175026128
+    },
+    {
+      "feature": "οὗ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.004044148017254074
+    },
+    {
+      "feature": "μαι",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.004295961197872811
+    },
+    {
+      "feature": "ἐπί",
+      "feature_type": "word_frequencies",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0020493297996866957
+    },
+    {
+      "feature": "πά",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00156913262323298
+    },
+    {
+      "feature": "ὁπρ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005535065658569055
+    },
+    {
+      "feature": "ντ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.004395726308471839
+    },
+    {
+      "feature": "ηκ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005068154708814559
+    },
+    {
+      "feature": "μή",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0026402292561824503
+    },
+    {
+      "feature": "ετ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.002162146630894274
+    },
+    {
+      "feature": "λά",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0015823018441298996
+    },
+    {
+      "feature": "δέ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.005293627733261821
+    },
+    {
+      "feature": "έτ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.000873159252195768
+    },
+    {
+      "feature": "άρ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0026410273907822635
+    },
+    {
+      "feature": "ωγ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005551026141701615
+    },
+    {
+      "feature": "ωδ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012826023018999992
+    },
+    {
+      "feature": "ςμέ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012023902544533933
+    },
+    {
+      "feature": "ζω",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0011576942370292154
+    },
+    {
+      "feature": "ωε",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0010706975656495639
+    },
+    {
+      "feature": "δι",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0038797322896925307
+    },
+    {
+      "feature": "οςδ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0017658735067893347
+    },
+    {
+      "feature": "ἀνα",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0005742580737333
+    },
+    {
+      "feature": "μεν",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0015647435073719732
+    },
+    {
+      "feature": "ρέ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001016823480162165
+    },
+    {
+      "feature": "ςὅ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0016321852566182318
+    },
+    {
+      "feature": "ός",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.01199875650629349
+    },
+    {
+      "feature": "θη",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0007745896291188234
+    },
+    {
+      "feature": "ωκ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0024694284518224007
+    },
+    {
+      "feature": "οςὁ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0022798723941892586
+    },
+    {
+      "feature": "infinitive_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.02483509841993199
+    },
+    {
+      "feature": "ωἐ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.001278212561601026
+    },
+    {
+      "feature": "ίδ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0018959687418565328
+    },
+    {
+      "feature": "καί",
+      "feature_type": "word_frequencies",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0529161268361474
+    },
+    {
+      "feature": "νἀ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0008959060882904476
+    },
+    {
+      "feature": "ωὁμ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.00021948710253878736
+    },
+    {
+      "feature": "οςτ",
+      "feature_type": "char_3grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0015471845391688702
+    },
+    {
+      "feature": "τοςἀ",
+      "feature_type": "char_4grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0003799123727323481
+    },
+    {
+      "feature": "ει",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0026410273907822635
+    },
+    {
+      "feature": "accusative_pl_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0070858182904421346
+    },
+    {
+      "feature": "έρ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0012941752535972923
+    },
+    {
+      "feature": "diphthong_ει_freq",
+      "feature_type": "phonetic",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.020251061119526993
+    },
+    {
+      "feature": "έω",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.004422463817565585
+    },
+    {
+      "feature": "αι",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.007365186087077283
+    },
+    {
+      "feature": "aorist_3sg_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.07435593732524254
+    },
+    {
+      "feature": "μα",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.007863222077360793
+    },
+    {
+      "feature": "length_2_freq",
+      "feature_type": "word_lengths",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.14531311327930976
+    },
+    {
+      "feature": "νπ",
+      "feature_type": "char_2grams",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.0014059140975711567
+    },
+    {
+      "feature": "length_5_freq",
+      "feature_type": "word_lengths",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.14205676296201097
+    },
+    {
+      "feature": "dative_sg_freq",
+      "feature_type": "morphological",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.14671464645587515
+    },
+    {
+      "feature": "mattr_200",
+      "feature_type": "vocabulary",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.5511588536463753
+    },
+    {
+      "feature": "vowel_α_freq",
+      "feature_type": "phonetic",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.10121619701785108
+    },
+    {
+      "feature": "vowel_ratio",
+      "feature_type": "phonetic",
+      "unique_values_count": 33,
+      "still_perfect_discriminator": true,
+      "plato_value": 0.5372058276572683
+    }
+  ],
+  "broken_discriminators": []
+}

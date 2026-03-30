@@ -1,0 +1,314 @@
+Initializing CLTK for Greek lemmatization...
+‎𐤀 CLTK version '1.5.0'. When using the CLTK in research, please cite: https://aclanthology.org/2021.acl-demo.3/
+
+Pipeline for language 'Ancient Greek' (ISO: 'grc'): `GreekNormalizeProcess`, `GreekSpacyProcess`, `GreekEmbeddingsProcess`, `StopsProcess`.
+
+⸖ ``GreekSpacyProcess`` using OdyCy model by Center for Humanities Computing Aarhus from https://huggingface.co/chcaa . Please cite: https://aclanthology.org/2023.latechclfl-1.14
+⸖ ``LatinEmbeddingsProcess`` using word2vec model by University of Oslo from http://vectors.nlpl.eu/ . Please cite: https://aclanthology.org/W17-0237/
+
+⸎ To suppress these messages, instantiate ``NLP()`` with ``suppress_banner=True``.
+Warning: Could not set max_length: 'list' object has no attribute 'items'
+CLTK initialized.
+
+Using base path: /home/amroknox/100-BC-to-AD-100-discriminators
+
+Loading saved features for 32 original authors...
+✓ Loaded features for 32 authors
+  Authors: Adamantius, Aelius Theon, Aristonicus of Alexandria, Arius Didymus, Asclepiodotus Tacticus, Bion of Phlossa, Brutus, Cebes, Chariton, Chion of Heraclea, Clement of Rome, Comarius, Didymus Chalcenterus, Dionysius of Halicarnassus, Flavius Josephus, Geminus, Heron of Alexandria, Isidorus of Charax, Lesbonax, Longinus, Musonius Rufus, Onasander, Parthenius of Nicaea, Pedianus Discorides, Philo of Alexandria, Philodemus, Polemon of Laodicea, Scymnus, Strabo, Theodosius of Bithynia, Tryphon, Xenophon of Ephesus
+
+Loading perfect discriminators...
+✓ Loaded 1209 discriminators
+
+No perfect discriminator bundles found.
+
+Loading and processing Plato's complete works...
+  Processing Alcibiades 1
+.txt...
+    Lemmatizing 11171 words from Plato/Alcibiades 1
+.txt...
+    Lemmatization complete for Plato/Alcibiades 1
+.txt
+  ✓ Alcibiades 1
+.txt: 11179 words
+
+  Processing Alcibiades 2
+.txt...
+    Lemmatizing 4355 words from Plato/Alcibiades 2
+.txt...
+    Lemmatization complete for Plato/Alcibiades 2
+.txt
+  ✓ Alcibiades 2
+.txt: 4360 words
+
+  Processing Apology.txt...
+    Lemmatizing 8710 words from Plato/Apology.txt...
+    Lemmatization complete for Plato/Apology.txt
+  ✓ Apology.txt: 8717 words
+
+  Processing Charmides.txt...
+    Lemmatizing 8303 words from Plato/Charmides.txt...
+    Lemmatization complete for Plato/Charmides.txt
+  ✓ Charmides.txt: 8317 words
+
+  Processing Cleitophon.txt...
+    Lemmatizing 1554 words from Plato/Cleitophon.txt...
+    Lemmatization complete for Plato/Cleitophon.txt
+  ✓ Cleitophon.txt: 1558 words
+
+  Processing Cratylus.txt...
+    Lemmatizing 18998 words from Plato/Cratylus.txt...
+    Lemmatization complete for Plato/Cratylus.txt
+  ✓ Cratylus.txt: 19022 words
+
+  Processing Critias.txt...
+    Lemmatizing 4962 words from Plato/Critias.txt...
+    Lemmatization complete for Plato/Critias.txt
+  ✓ Critias.txt: 4964 words
+
+  Processing Crito.txt...
+    Lemmatizing 4272 words from Plato/Crito.txt...
+    Lemmatization complete for Plato/Crito.txt
+  ✓ Crito.txt: 4275 words
+
+  Processing Definitions.txt...
+    Lemmatizing 1728 words from Plato/Definitions.txt...
+    Lemmatization complete for Plato/Definitions.txt
+  ✓ Definitions.txt: 1729 words
+
+  Processing Epinomis
+.txt...
+    Lemmatizing 6331 words from Plato/Epinomis
+.txt...
+    Lemmatization complete for Plato/Epinomis
+.txt
+  ✓ Epinomis
+.txt: 6335 words
+
+  Processing Epistles.txt...
+    Lemmatizing 16896 words from Plato/Epistles.txt...
+    Lemmatization complete for Plato/Epistles.txt
+  ✓ Epistles.txt: 16909 words
+
+  Processing Euthydemus.txt...
+    Lemmatizing 12541 words from Plato/Euthydemus.txt...
+    Lemmatization complete for Plato/Euthydemus.txt
+  ✓ Euthydemus.txt: 12562 words
+
+  Processing Euthyphro.txt...
+    Lemmatizing 5403 words from Plato/Euthyphro.txt...
+    Lemmatization complete for Plato/Euthyphro.txt
+  ✓ Euthyphro.txt: 5406 words
+
+  Processing Gorgias.txt...
+    Lemmatizing 27333 words from Plato/Gorgias.txt...
+    Lemmatization complete for Plato/Gorgias.txt
+  ✓ Gorgias.txt: 27349 words
+
+  Processing Hipparchus.txt...
+    Lemmatizing 2398 words from Plato/Hipparchus.txt...
+    Lemmatization complete for Plato/Hipparchus.txt
+  ✓ Hipparchus.txt: 2401 words
+
+  Processing Hippias Major
+.txt...
+    Lemmatizing 8796 words from Plato/Hippias Major
+.txt...
+    Lemmatization complete for Plato/Hippias Major
+.txt
+  ✓ Hippias Major
+.txt: 8804 words
+
+  Processing Hippias Minor
+.txt...
+    Lemmatizing 4407 words from Plato/Hippias Minor
+.txt...
+    Lemmatization complete for Plato/Hippias Minor
+.txt
+  ✓ Hippias Minor
+.txt: 4411 words
+
+  Processing Ion.txt...
+    Lemmatizing 4022 words from Plato/Ion.txt...
+    Lemmatization complete for Plato/Ion.txt
+  ✓ Ion.txt: 4022 words
+
+  Processing Laches.txt...
+    Lemmatizing 7924 words from Plato/Laches.txt...
+    Lemmatization complete for Plato/Laches.txt
+  ✓ Laches.txt: 7938 words
+
+  Processing Laws.txt...
+    Lemmatizing 104807 words from Plato/Laws.txt...
+    Lemmatization complete for Plato/Laws.txt
+  ✓ Laws.txt: 104844 words
+
+  Processing Lovers.txt...
+    Lemmatizing 2387 words from Plato/Lovers.txt...
+    Lemmatization complete for Plato/Lovers.txt
+  ✓ Lovers.txt: 2393 words
+
+  Processing Lysis.txt...
+    Lemmatizing 6937 words from Plato/Lysis.txt...
+    Lemmatization complete for Plato/Lysis.txt
+  ✓ Lysis.txt: 6952 words
+
+  Processing Menexenus.txt...
+    Lemmatizing 4847 words from Plato/Menexenus.txt...
+    Lemmatization complete for Plato/Menexenus.txt
+  ✓ Menexenus.txt: 4848 words
+
+  Processing Meno.txt...
+    Lemmatizing 10246 words from Plato/Meno.txt...
+    Lemmatization complete for Plato/Meno.txt
+  ✓ Meno.txt: 10252 words
+
+  Processing Minos.txt...
+    Lemmatizing 3017 words from Plato/Minos.txt...
+    Lemmatization complete for Plato/Minos.txt
+  ✓ Minos.txt: 3018 words
+
+  Processing Parmenides.txt...
+    Lemmatizing 15254 words from Plato/Parmenides.txt...
+    Lemmatization complete for Plato/Parmenides.txt
+  ✓ Parmenides.txt: 15315 words
+
+  Processing Phaedo.txt...
+    Lemmatizing 22449 words from Plato/Phaedo.txt...
+    Lemmatization complete for Plato/Phaedo.txt
+  ✓ Phaedo.txt: 22513 words
+
+  Processing Phaedrus.txt...
+    Lemmatizing 16992 words from Plato/Phaedrus.txt...
+    Lemmatization complete for Plato/Phaedrus.txt
+  ✓ Phaedrus.txt: 17004 words
+
+  Processing Philebus.txt...
+    Lemmatizing 18845 words from Plato/Philebus.txt...
+    Lemmatization complete for Plato/Philebus.txt
+  ✓ Philebus.txt: 18854 words
+
+  Processing Protagoras.txt...
+    Lemmatizing 17551 words from Plato/Protagoras.txt...
+    Lemmatization complete for Plato/Protagoras.txt
+  ✓ Protagoras.txt: 17569 words
+
+  Processing Republic.txt...
+    Lemmatizing 88141 words from Plato/Republic.txt...
+    Lemmatization complete for Plato/Republic.txt
+  ✓ Republic.txt: 88199 words
+
+  Processing Sophist.txt...
+    Lemmatizing 17211 words from Plato/Sophist.txt...
+    Lemmatization complete for Plato/Sophist.txt
+  ✓ Sophist.txt: 17248 words
+
+  Processing Statesman.txt...
+    Lemmatizing 18312 words from Plato/Statesman.txt...
+    Lemmatization complete for Plato/Statesman.txt
+  ✓ Statesman.txt: 18326 words
+
+  Processing Symposium.txt...
+    Lemmatizing 17272 words from Plato/Symposium.txt...
+    Lemmatization complete for Plato/Symposium.txt
+  ✓ Symposium.txt: 17285 words
+
+  Processing Theaetetus.txt...
+    Lemmatizing 23525 words from Plato/Theaetetus.txt...
+    Lemmatization complete for Plato/Theaetetus.txt
+  ✓ Theaetetus.txt: 23543 words
+
+  Processing Theages.txt...
+    Lemmatizing 3590 words from Plato/Theages.txt...
+    Lemmatization complete for Plato/Theages.txt
+  ✓ Theages.txt: 3593 words
+
+  Processing Timaeus.txt...
+    Lemmatizing 23756 words from Plato/Timaeus.txt...
+    Lemmatization complete for Plato/Timaeus.txt
+  ✓ Timaeus.txt: 23784 words
+
+✓ Plato aggregate corpus: 575,798 words from 37 works
+
+Extracting all features for Plato...
+
+    Lemmatizing 575798 words from  (chunking large text: 3077346 chars)...
+    Lemmatization complete for 
+✓ Extracted 1179 features for Plato
+
+================================================================================
+TESTING DISCRIMINATORS WITH PLATO AS 33RD AUTHOR
+================================================================================
+
+
+          SURVIVING DISCRIMINATORS (all 33 authors have unique values)          
+================================================================================
+1209 discriminators SURVIVE
+
+1. οῖ (char_2grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00046302
+
+2. ερε (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00010209
+
+3. ῖν (char_2grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00065876
+
+4. μβα (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00009968
+
+5. σχ (char_2grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00094654
+
+6. cluster_σχ_freq (phonetic)
+   All 33 values are unique ✓
+   Plato's value: 0.00094654
+
+7. άτο (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00013063
+
+8. νὅς (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00024357
+
+9. ὑρίσ (char_4grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00007958
+
+10. εὑρί (char_4grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00007838
+
+... and 1199 more surviving discriminators
+
+
+               BROKEN DISCRIMINATORS (some authors share values)                
+================================================================================
+0 discriminators BREAK
+
+
+================================================================================
+                            ROBUSTNESS TEST RESULTS                             
+================================================================================
+Original authors: 32
+With Plato added: 33 authors
+Original perfect discriminators: 66
+Discriminators tested: 1209
+Discriminators that SURVIVE: 1209
+Discriminators that BREAK: 0
+Survival rate: 100.0%
+
+================================================================================
+CONCLUSION: The discriminators are HIGHLY ROBUST ✓✓✓
+================================================================================
+
+No perfect discriminator bundles available for robustness testing.
+
+Results saved to: /home/amroknox/100-BC-to-AD-100-discriminators/discriminators_robustness_test.json
+
+✓ Robustness test complete!

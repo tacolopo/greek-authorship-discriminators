@@ -1,0 +1,488 @@
+Initializing CLTK for Greek lemmatization...
+‎𐤀 CLTK version '1.5.0'. When using the CLTK in research, please cite: https://aclanthology.org/2021.acl-demo.3/
+
+Pipeline for language 'Ancient Greek' (ISO: 'grc'): `GreekNormalizeProcess`, `GreekSpacyProcess`, `GreekEmbeddingsProcess`, `StopsProcess`.
+
+⸖ ``GreekSpacyProcess`` using OdyCy model by Center for Humanities Computing Aarhus from https://huggingface.co/chcaa . Please cite: https://aclanthology.org/2023.latechclfl-1.14
+⸖ ``LatinEmbeddingsProcess`` using word2vec model by University of Oslo from http://vectors.nlpl.eu/ . Please cite: https://aclanthology.org/W17-0237/
+
+⸎ To suppress these messages, instantiate ``NLP()`` with ``suppress_banner=True``.
+Warning: Could not set max_length: 'list' object has no attribute 'items'
+CLTK initialized.
+
+Using base path: /home/amroknox/100-BC-to-AD-100-discriminators
+
+Loading 66 perfect discriminators...
+Loaded 1209 discriminative features
+
+No perfect discriminator bundles found.
+
+Loading Paul's letters as aggregate corpus...
+  Processing 1 Corinthians.txt...
+    Lemmatizing 6812 words from Paul/1 Corinthians.txt...
+    Lemmatization complete for Paul/1 Corinthians.txt
+  Completed 1 Corinthians.txt: 6820 words
+
+  Processing 1 Thessalonians.txt...
+    Lemmatizing 1473 words from Paul/1 Thessalonians.txt...
+    Lemmatization complete for Paul/1 Thessalonians.txt
+  Completed 1 Thessalonians.txt: 1474 words
+
+  Processing 1 Timothy.txt...
+    Lemmatizing 1591 words from Paul/1 Timothy.txt...
+    Lemmatization complete for Paul/1 Timothy.txt
+  Completed 1 Timothy.txt: 1591 words
+
+  Processing 2 Corinthians.txt...
+    Lemmatizing 4473 words from Paul/2 Corinthians.txt...
+    Lemmatization complete for Paul/2 Corinthians.txt
+  Completed 2 Corinthians.txt: 4482 words
+
+  Processing 2 Thessalonians.txt...
+    Lemmatizing 820 words from Paul/2 Thessalonians.txt...
+    Lemmatization complete for Paul/2 Thessalonians.txt
+  Completed 2 Thessalonians.txt: 820 words
+
+  Processing 2 Timothy.txt...
+    Lemmatizing 1235 words from Paul/2 Timothy.txt...
+    Lemmatization complete for Paul/2 Timothy.txt
+  Completed 2 Timothy.txt: 1235 words
+
+  Processing Colossians.txt...
+    Lemmatizing 1580 words from Paul/Colossians.txt...
+    Lemmatization complete for Paul/Colossians.txt
+  Completed Colossians.txt: 1580 words
+
+  Processing Ephesians.txt...
+    Lemmatizing 2416 words from Paul/Ephesians.txt...
+    Lemmatization complete for Paul/Ephesians.txt
+  Completed Ephesians.txt: 2417 words
+
+  Processing Galatians.txt...
+    Lemmatizing 2226 words from Paul/Galatians.txt...
+    Lemmatization complete for Paul/Galatians.txt
+  Completed Galatians.txt: 2228 words
+
+  Processing Hebrews.txt...
+    Lemmatizing 4935 words from Paul/Hebrews.txt...
+    Lemmatization complete for Paul/Hebrews.txt
+  Completed Hebrews.txt: 4936 words
+
+  Processing Philemon.txt...
+    Lemmatizing 334 words from Paul/Philemon.txt...
+    Lemmatization complete for Paul/Philemon.txt
+  Completed Philemon.txt: 334 words
+
+  Processing Philippians.txt...
+    Lemmatizing 1626 words from Paul/Philippians.txt...
+    Lemmatization complete for Paul/Philippians.txt
+  Completed Philippians.txt: 1628 words
+
+  Processing Romans.txt...
+    Lemmatizing 7055 words from Paul/Romans.txt...
+    Lemmatization complete for Paul/Romans.txt
+  Completed Romans.txt: 7057 words
+
+  Processing Titus.txt...
+    Lemmatizing 659 words from Paul/Titus.txt...
+    Lemmatization complete for Paul/Titus.txt
+  Completed Titus.txt: 659 words
+
+✓ Paul aggregate corpus: 37,261 words from 14 letters
+
+Loading Plato's works as aggregate corpus...
+  Processing Alcibiades 1
+.txt...
+    Lemmatizing 11171 words from Plato/Alcibiades 1
+.txt...
+    Lemmatization complete for Plato/Alcibiades 1
+.txt
+  Completed Alcibiades 1
+.txt: 11179 words
+
+  Processing Alcibiades 2
+.txt...
+    Lemmatizing 4355 words from Plato/Alcibiades 2
+.txt...
+    Lemmatization complete for Plato/Alcibiades 2
+.txt
+  Completed Alcibiades 2
+.txt: 4360 words
+
+  Processing Apology.txt...
+    Lemmatizing 8710 words from Plato/Apology.txt...
+    Lemmatization complete for Plato/Apology.txt
+  Completed Apology.txt: 8717 words
+
+  Processing Charmides.txt...
+    Lemmatizing 8303 words from Plato/Charmides.txt...
+    Lemmatization complete for Plato/Charmides.txt
+  Completed Charmides.txt: 8317 words
+
+  Processing Cleitophon.txt...
+    Lemmatizing 1554 words from Plato/Cleitophon.txt...
+    Lemmatization complete for Plato/Cleitophon.txt
+  Completed Cleitophon.txt: 1558 words
+
+  Processing Cratylus.txt...
+    Lemmatizing 18998 words from Plato/Cratylus.txt...
+    Lemmatization complete for Plato/Cratylus.txt
+  Completed Cratylus.txt: 19022 words
+
+  Processing Critias.txt...
+    Lemmatizing 4962 words from Plato/Critias.txt...
+    Lemmatization complete for Plato/Critias.txt
+  Completed Critias.txt: 4964 words
+
+  Processing Crito.txt...
+    Lemmatizing 4272 words from Plato/Crito.txt...
+    Lemmatization complete for Plato/Crito.txt
+  Completed Crito.txt: 4275 words
+
+  Processing Definitions.txt...
+    Lemmatizing 1728 words from Plato/Definitions.txt...
+    Lemmatization complete for Plato/Definitions.txt
+  Completed Definitions.txt: 1729 words
+
+  Processing Epinomis
+.txt...
+    Lemmatizing 6331 words from Plato/Epinomis
+.txt...
+    Lemmatization complete for Plato/Epinomis
+.txt
+  Completed Epinomis
+.txt: 6335 words
+
+  Processing Epistles.txt...
+    Lemmatizing 16896 words from Plato/Epistles.txt...
+    Lemmatization complete for Plato/Epistles.txt
+  Completed Epistles.txt: 16909 words
+
+  Processing Euthydemus.txt...
+    Lemmatizing 12541 words from Plato/Euthydemus.txt...
+    Lemmatization complete for Plato/Euthydemus.txt
+  Completed Euthydemus.txt: 12562 words
+
+  Processing Euthyphro.txt...
+    Lemmatizing 5403 words from Plato/Euthyphro.txt...
+    Lemmatization complete for Plato/Euthyphro.txt
+  Completed Euthyphro.txt: 5406 words
+
+  Processing Gorgias.txt...
+    Lemmatizing 27333 words from Plato/Gorgias.txt...
+    Lemmatization complete for Plato/Gorgias.txt
+  Completed Gorgias.txt: 27349 words
+
+  Processing Hipparchus.txt...
+    Lemmatizing 2398 words from Plato/Hipparchus.txt...
+    Lemmatization complete for Plato/Hipparchus.txt
+  Completed Hipparchus.txt: 2401 words
+
+  Processing Hippias Major
+.txt...
+    Lemmatizing 8796 words from Plato/Hippias Major
+.txt...
+    Lemmatization complete for Plato/Hippias Major
+.txt
+  Completed Hippias Major
+.txt: 8804 words
+
+  Processing Hippias Minor
+.txt...
+    Lemmatizing 4407 words from Plato/Hippias Minor
+.txt...
+    Lemmatization complete for Plato/Hippias Minor
+.txt
+  Completed Hippias Minor
+.txt: 4411 words
+
+  Processing Ion.txt...
+    Lemmatizing 4022 words from Plato/Ion.txt...
+    Lemmatization complete for Plato/Ion.txt
+  Completed Ion.txt: 4022 words
+
+  Processing Laches.txt...
+    Lemmatizing 7924 words from Plato/Laches.txt...
+    Lemmatization complete for Plato/Laches.txt
+  Completed Laches.txt: 7938 words
+
+  Processing Laws.txt...
+    Lemmatizing 104807 words from Plato/Laws.txt...
+    Lemmatization complete for Plato/Laws.txt
+  Completed Laws.txt: 104844 words
+
+  Processing Lovers.txt...
+    Lemmatizing 2387 words from Plato/Lovers.txt...
+    Lemmatization complete for Plato/Lovers.txt
+  Completed Lovers.txt: 2393 words
+
+  Processing Lysis.txt...
+    Lemmatizing 6937 words from Plato/Lysis.txt...
+    Lemmatization complete for Plato/Lysis.txt
+  Completed Lysis.txt: 6952 words
+
+  Processing Menexenus.txt...
+    Lemmatizing 4847 words from Plato/Menexenus.txt...
+    Lemmatization complete for Plato/Menexenus.txt
+  Completed Menexenus.txt: 4848 words
+
+  Processing Meno.txt...
+    Lemmatizing 10246 words from Plato/Meno.txt...
+    Lemmatization complete for Plato/Meno.txt
+  Completed Meno.txt: 10252 words
+
+  Processing Minos.txt...
+    Lemmatizing 3017 words from Plato/Minos.txt...
+    Lemmatization complete for Plato/Minos.txt
+  Completed Minos.txt: 3018 words
+
+  Processing Parmenides.txt...
+    Lemmatizing 15254 words from Plato/Parmenides.txt...
+    Lemmatization complete for Plato/Parmenides.txt
+  Completed Parmenides.txt: 15315 words
+
+  Processing Phaedo.txt...
+    Lemmatizing 22449 words from Plato/Phaedo.txt...
+    Lemmatization complete for Plato/Phaedo.txt
+  Completed Phaedo.txt: 22513 words
+
+  Processing Phaedrus.txt...
+    Lemmatizing 16992 words from Plato/Phaedrus.txt...
+    Lemmatization complete for Plato/Phaedrus.txt
+  Completed Phaedrus.txt: 17004 words
+
+  Processing Philebus.txt...
+    Lemmatizing 18845 words from Plato/Philebus.txt...
+    Lemmatization complete for Plato/Philebus.txt
+  Completed Philebus.txt: 18854 words
+
+  Processing Protagoras.txt...
+    Lemmatizing 17551 words from Plato/Protagoras.txt...
+    Lemmatization complete for Plato/Protagoras.txt
+  Completed Protagoras.txt: 17569 words
+
+  Processing Republic.txt...
+    Lemmatizing 88141 words from Plato/Republic.txt...
+    Lemmatization complete for Plato/Republic.txt
+  Completed Republic.txt: 88199 words
+
+  Processing Sophist.txt...
+    Lemmatizing 17211 words from Plato/Sophist.txt...
+    Lemmatization complete for Plato/Sophist.txt
+  Completed Sophist.txt: 17248 words
+
+  Processing Statesman.txt...
+    Lemmatizing 18312 words from Plato/Statesman.txt...
+    Lemmatization complete for Plato/Statesman.txt
+  Completed Statesman.txt: 18326 words
+
+  Processing Symposium.txt...
+    Lemmatizing 17272 words from Plato/Symposium.txt...
+    Lemmatization complete for Plato/Symposium.txt
+  Completed Symposium.txt: 17285 words
+
+  Processing Theaetetus.txt...
+    Lemmatizing 23525 words from Plato/Theaetetus.txt...
+    Lemmatization complete for Plato/Theaetetus.txt
+  Completed Theaetetus.txt: 23543 words
+
+  Processing Theages.txt...
+    Lemmatizing 3590 words from Plato/Theages.txt...
+    Lemmatization complete for Plato/Theages.txt
+  Completed Theages.txt: 3593 words
+
+  Processing Timaeus.txt...
+    Lemmatizing 23756 words from Plato/Timaeus.txt...
+    Lemmatization complete for Plato/Timaeus.txt
+  Completed Timaeus.txt: 23784 words
+
+✓ Plato aggregate corpus: 575,798 words from 37 works
+
+Extracting all discriminative features for Paul...
+✓ Extracted 1179 features for Paul
+
+Extracting all discriminative features for Plato...
+✓ Extracted 1179 features for Plato
+
+Comparing Paul vs Plato on discriminative features...
+================================================================================
+
+                 STRONGLY SEPARATED FEATURES (>20% difference)                  
+================================================================================
+Found 858 features showing strong separation
+
+1. particle_δη_freq (morphological)
+   Paul:  0.000027
+   Plato: 0.007874
+   Difference: 99.7%
+
+2. δ (word_frequencies)
+   Paul:  0.000027
+   Plato: 0.006679
+   Difference: 99.6%
+
+3. εῖσ (char_3grams)
+   Paul:  0.000006
+   Plato: 0.000298
+   Difference: 98.0%
+
+4. ους (char_3grams)
+   Paul:  0.000006
+   Plato: 0.000244
+   Difference: 97.5%
+
+5. θαι (char_3grams)
+   Paul:  0.000012
+   Plato: 0.000471
+   Difference: 97.4%
+
+6. όμεν (char_4grams)
+   Paul:  0.000012
+   Plato: 0.000468
+   Difference: 97.4%
+
+7. ζε (char_2grams)
+   Paul:  0.000006
+   Plato: 0.000196
+   Difference: 96.9%
+
+8. μεν (char_3grams)
+   Paul:  0.000048
+   Plato: 0.001565
+   Difference: 96.9%
+
+9. όμε (char_3grams)
+   Paul:  0.000024
+   Plato: 0.000610
+   Difference: 96.0%
+
+10. τες (char_3grams)
+   Paul:  0.000030
+   Plato: 0.000748
+   Difference: 96.0%
+
+11. μενο (char_4grams)
+   Paul:  0.000036
+   Plato: 0.000762
+   Difference: 95.2%
+
+12. ες (char_2grams)
+   Paul:  0.000042
+   Plato: 0.000879
+   Difference: 95.2%
+
+13. ενος (char_4grams)
+   Paul:  0.000024
+   Plato: 0.000449
+   Difference: 94.6%
+
+14. δή (word_frequencies)
+   Paul:  0.000127
+   Plato: 0.002282
+   Difference: 94.4%
+
+15. δή (char_2grams)
+   Paul:  0.000127
+   Plato: 0.002282
+   Difference: 94.4%
+
+16. των (char_3grams)
+   Paul:  0.000024
+   Plato: 0.000424
+   Difference: 94.3%
+
+17. ῖσ (char_2grams)
+   Paul:  0.000018
+   Plato: 0.000315
+   Difference: 94.2%
+
+18. ὁπό (char_3grams)
+   Paul:  0.000030
+   Plato: 0.000502
+   Difference: 94.0%
+
+19. θεῖ (char_3grams)
+   Paul:  0.000012
+   Plato: 0.000168
+   Difference: 92.8%
+
+20. οῖ (char_2grams)
+   Paul:  0.000036
+   Plato: 0.000493
+   Difference: 92.6%
+
+... and 838 more separated features
+
+
+                     OVERLAPPING FEATURES (<20% difference)                     
+================================================================================
+Found 351 features showing overlap
+
+1. κο (char_2grams)
+   Paul:  0.002495
+   Plato: 0.002495
+   Difference: 0.0%
+
+2. ιέω (char_3grams)
+   Paul:  0.000696
+   Plato: 0.000696
+   Difference: 0.1%
+
+3. ἔχω (char_3grams)
+   Paul:  0.005368
+   Plato: 0.005372
+   Difference: 0.1%
+
+4. ἔχω (word_frequencies)
+   Paul:  0.005368
+   Plato: 0.005372
+   Difference: 0.1%
+
+5. ςἔχω (char_4grams)
+   Paul:  0.000527
+   Plato: 0.000528
+   Difference: 0.1%
+
+6. ωπα (char_3grams)
+   Paul:  0.000188
+   Plato: 0.000187
+   Difference: 0.3%
+
+7. std_length (word_lengths)
+   Paul:  2.577774
+   Plato: 2.587702
+   Difference: 0.4%
+
+8. οςὁ (char_3grams)
+   Paul:  0.002289
+   Plato: 0.002280
+   Difference: 0.4%
+
+9. ωσ (char_2grams)
+   Paul:  0.001084
+   Plato: 0.001089
+   Difference: 0.5%
+
+10. νή (char_2grams)
+   Paul:  0.001381
+   Plato: 0.001372
+   Difference: 0.6%
+
+
+================================================================================
+                                    SUMMARY                                     
+================================================================================
+Total discriminative features compared: 1209
+Features showing strong separation (>20%): 858
+Features showing overlap (<20%): 351
+Separation rate: 71.0%
+
+================================================================================
+CONCLUSION: Paul and Plato are MODERATELY SEPARATED by these discriminators ~
+================================================================================
+
+Detailed results saved to: /home/amroknox/100-BC-to-AD-100-discriminators/paul_vs_plato_results.json
+
+No perfect discriminator bundles available for Paul vs Plato evaluation.
+
+Analysis complete!

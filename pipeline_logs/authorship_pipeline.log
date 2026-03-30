@@ -1,0 +1,2592 @@
+Synchronizing repository...
+Already up to date.
+
+Stopping any stale analyzers...
+
+=== authorship_analysis ===
+Initializing CLTK for Greek lemmatization...
+Downloading CLTK models (this may take a few minutes)...
+‎𐤀 CLTK version '1.5.0'. When using the CLTK in research, please cite: https://aclanthology.org/2021.acl-demo.3/
+
+Pipeline for language 'Ancient Greek' (ISO: 'grc'): `GreekNormalizeProcess`, `GreekSpacyProcess`, `GreekEmbeddingsProcess`, `StopsProcess`.
+
+⸖ ``GreekSpacyProcess`` using OdyCy model by Center for Humanities Computing Aarhus from https://huggingface.co/chcaa . Please cite: https://aclanthology.org/2023.latechclfl-1.14
+⸖ ``LatinEmbeddingsProcess`` using word2vec model by University of Oslo from http://vectors.nlpl.eu/ . Please cite: https://aclanthology.org/W17-0237/
+
+⸎ To suppress these messages, instantiate ``NLP()`` with ``suppress_banner=True``.
+Warning: Could not set max_length: 'list' object has no attribute 'items'
+CLTK initialized. Lemmatization ENABLED.
+Using base path: /home/amroknox/100-BC-to-AD-100-discriminators
+=== Greek Authorship Attribution Analysis ===
+Goal: Find features that can differentiate ALL authors
+==================================================
+Loading texts...
+  Processing Cebes/Tabula.txt...
+    Lemmatizing 4719 words from Cebes/Tabula.txt...
+    Lemmatization complete for Cebes/Tabula.txt
+  Completed Cebes/Tabula.txt: 4720 words total
+
+✓ Cebes: 4,720 words in 1 texts
+  Processing Isidorus of Charax/The Parthian Stations.txt...
+    Lemmatizing 1221 words from Isidorus of Charax/The Parthian Stations.txt...
+    Lemmatization complete for Isidorus of Charax/The Parthian Stations.txt
+  Completed Isidorus of Charax/The Parthian Stations.txt: 1311 words total
+
+✓ Isidorus of Charax: 1,311 words in 1 texts
+  Processing Aelius Theon/Progymnasmata.txt...
+    Lemmatizing 11514 words from Aelius Theon/Progymnasmata.txt...
+    Lemmatization complete for Aelius Theon/Progymnasmata.txt
+  Completed Aelius Theon/Progymnasmata.txt: 11537 words total
+
+✓ Aelius Theon: 11,537 words in 1 texts
+  Processing Heron of Alexandria/On the Dioptra.txt...
+    Lemmatizing 12904 words from Heron of Alexandria/On the Dioptra.txt...
+    Lemmatization complete for Heron of Alexandria/On the Dioptra.txt
+  Completed Heron of Alexandria/On the Dioptra.txt: 12927 words total
+
+  Processing Heron of Alexandria/Belopoeica.txt...
+    Lemmatizing 5326 words from Heron of Alexandria/Belopoeica.txt...
+    Lemmatization complete for Heron of Alexandria/Belopoeica.txt
+  Completed Heron of Alexandria/Belopoeica.txt: 5329 words total
+
+  Processing Heron of Alexandria/Liber geeponicus.txt...
+    Lemmatizing 6192 words from Heron of Alexandria/Liber geeponicus.txt...
+    Lemmatization complete for Heron of Alexandria/Liber geeponicus.txt
+  Completed Heron of Alexandria/Liber geeponicus.txt: 6692 words total
+
+  Processing Heron of Alexandria/Fragmenta Heroniana.txt...
+    Lemmatizing 2914 words from Heron of Alexandria/Fragmenta Heroniana.txt...
+    Lemmatization complete for Heron of Alexandria/Fragmenta Heroniana.txt
+  Completed Heron of Alexandria/Fragmenta Heroniana.txt: 3016 words total
+
+  Processing Heron of Alexandria/Mensuration.txt...
+    Lemmatizing 5011 words from Heron of Alexandria/Mensuration.txt...
+    Lemmatization complete for Heron of Alexandria/Mensuration.txt
+  Completed Heron of Alexandria/Mensuration.txt: 5189 words total
+
+  Processing Heron of Alexandria/Stereometrica.txt...
+    Lemmatizing 17384 words from Heron of Alexandria/Stereometrica.txt...
+    Lemmatization complete for Heron of Alexandria/Stereometrica.txt
+  Completed Heron of Alexandria/Stereometrica.txt: 17795 words total
+
+  Processing Heron of Alexandria/Mechanics.txt...
+    Lemmatizing 4380 words from Heron of Alexandria/Mechanics.txt...
+    Lemmatization complete for Heron of Alexandria/Mechanics.txt
+  Completed Heron of Alexandria/Mechanics.txt: 4395 words total
+
+  Processing Heron of Alexandria/Automata.txt...
+    Lemmatizing 9162 words from Heron of Alexandria/Automata.txt...
+    Lemmatization complete for Heron of Alexandria/Automata.txt
+  Completed Heron of Alexandria/Automata.txt: 9167 words total
+
+  Processing Heron of Alexandria/Geodaesia.txt...
+    Lemmatizing 4791 words from Heron of Alexandria/Geodaesia.txt...
+    Lemmatization complete for Heron of Alexandria/Geodaesia.txt
+  Completed Heron of Alexandria/Geodaesia.txt: 4867 words total
+
+  Processing Heron of Alexandria/Catoptrica.txt...
+    Lemmatizing 492 words from Heron of Alexandria/Catoptrica.txt...
+    Lemmatization complete for Heron of Alexandria/Catoptrica.txt
+  Completed Heron of Alexandria/Catoptrica.txt: 492 words total
+
+  Processing Heron of Alexandria/Metrica.txt...
+    Lemmatizing 19784 words from Heron of Alexandria/Metrica.txt...
+    Lemmatization complete for Heron of Alexandria/Metrica.txt
+  Completed Heron of Alexandria/Metrica.txt: 19859 words total
+
+  Processing Heron of Alexandria/The Pneumatics.txt...
+    Lemmatizing 22334 words from Heron of Alexandria/The Pneumatics.txt...
+    Lemmatization complete for Heron of Alexandria/The Pneumatics.txt
+  Completed Heron of Alexandria/The Pneumatics.txt: 22352 words total
+
+✓ Heron of Alexandria: 112,080 words in 12 texts
+  Processing Dorotheus of Sidon/Fragmenta alia antiqua.txt...
+    Lemmatizing 689 words from Dorotheus of Sidon/Fragmenta alia antiqua.txt...
+    Lemmatization complete for Dorotheus of Sidon/Fragmenta alia antiqua.txt
+  Completed Dorotheus of Sidon/Fragmenta alia antiqua.txt: 691 words total
+
+✗ Dorotheus of Sidon: Only 691 words (< 1000)
+  Processing Xenophon of Ephesus/The Story of Anthia and Habrocomes.txt...
+    Lemmatizing 16476 words from Xenophon of Ephesus/The Story of Anthia and Habrocomes.txt...
+    Lemmatization complete for Xenophon of Ephesus/The Story of Anthia and Habrocomes.txt
+  Completed Xenophon of Ephesus/The Story of Anthia and Habrocomes.txt: 16503 words total
+
+✓ Xenophon of Ephesus: 16,503 words in 1 texts
+  Processing Crateuas/Fragmenta.txt...
+    Lemmatizing 504 words from Crateuas/Fragmenta.txt...
+    Lemmatization complete for Crateuas/Fragmenta.txt
+  Completed Crateuas/Fragmenta.txt: 508 words total
+
+✗ Crateuas: Only 508 words (< 1000)
+  Processing Lesbonax/Protrepticus B.txt...
+    Lemmatizing 833 words from Lesbonax/Protrepticus B.txt...
+    Lemmatization complete for Lesbonax/Protrepticus B.txt
+  Completed Lesbonax/Protrepticus B.txt: 833 words total
+
+  Processing Lesbonax/Protrepticus A.txt...
+    Lemmatizing 1294 words from Lesbonax/Protrepticus A.txt...
+    Lemmatization complete for Lesbonax/Protrepticus A.txt
+  Completed Lesbonax/Protrepticus A.txt: 1295 words total
+
+✓ Lesbonax: 2,128 words in 2 texts
+  Processing Chion of Heraclea/Letters.txt...
+    Lemmatizing 4797 words from Chion of Heraclea/Letters.txt...
+    Lemmatization complete for Chion of Heraclea/Letters.txt
+  Completed Chion of Heraclea/Letters.txt: 4808 words total
+
+✓ Chion of Heraclea: 4,808 words in 1 texts
+✗ pipeline_logs: Only 0 words (< 1000)
+  Processing Philodemus/On rhetoric.txt...
+    Lemmatizing 9695 words from Philodemus/On rhetoric.txt...
+    Lemmatization complete for Philodemus/On rhetoric.txt
+  Completed Philodemus/On rhetoric.txt: 9710 words total
+
+  Processing Philodemus/On Music.txt...
+    Lemmatizing 12629 words from Philodemus/On Music.txt...
+    Lemmatization complete for Philodemus/On Music.txt
+  Completed Philodemus/On Music.txt: 12972 words total
+
+✓ Philodemus: 22,682 words in 2 texts
+  Processing Musonius Rufus/Spurious Letters.txt...
+    Lemmatizing 1326 words from Musonius Rufus/Spurious Letters.txt...
+    Lemmatization complete for Musonius Rufus/Spurious Letters.txt
+  Completed Musonius Rufus/Spurious Letters.txt: 1361 words total
+
+  Processing Musonius Rufus/Minor Fragments.txt...
+    Lemmatizing 1186 words from Musonius Rufus/Minor Fragments.txt...
+    Lemmatization complete for Musonius Rufus/Minor Fragments.txt
+  Completed Musonius Rufus/Minor Fragments.txt: 1193 words total
+
+  Processing Musonius Rufus/Discourses.txt...
+    Lemmatizing 15495 words from Musonius Rufus/Discourses.txt...
+    Lemmatization complete for Musonius Rufus/Discourses.txt
+  Completed Musonius Rufus/Discourses.txt: 15497 words total
+
+✓ Musonius Rufus: 18,051 words in 3 texts
+  Processing Theodosius of Bithynia/Spherics.txt...
+    Lemmatizing 27490 words from Theodosius of Bithynia/Spherics.txt...
+    Lemmatization complete for Theodosius of Bithynia/Spherics.txt
+  Completed Theodosius of Bithynia/Spherics.txt: 27490 words total
+
+✓ Theodosius of Bithynia: 27,490 words in 1 texts
+  Processing Dionysius of Halicarnassus/Lysias.txt...
+    Lemmatizing 7760 words from Dionysius of Halicarnassus/Lysias.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Lysias.txt
+  Completed Dionysius of Halicarnassus/Lysias.txt: 7763 words total
+
+  Processing Dionysius of Halicarnassus/On the Style of Demosthenes.txt...
+    Lemmatizing 22004 words from Dionysius of Halicarnassus/On the Style of Demosthenes.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/On the Style of Demosthenes.txt
+  Completed Dionysius of Halicarnassus/On the Style of Demosthenes.txt: 22047 words total
+
+  Processing Dionysius of Halicarnassus/Roman Antiquities.txt...
+    Lemmatizing 284318 words from Dionysius of Halicarnassus/Roman Antiquities.txt (chunking large text: 1820860 chars)...
+    Lemmatization complete for Dionysius of Halicarnassus/Roman Antiquities.txt
+  Completed Dionysius of Halicarnassus/Roman Antiquities.txt: 284444 words total
+
+  Processing Dionysius of Halicarnassus/On the Characteristics of Thycidides' Style.txt...
+    Lemmatizing 2612 words from Dionysius of Halicarnassus/On the Characteristics of Thycidides' Style.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/On the Characteristics of Thycidides' Style.txt
+  Completed Dionysius of Halicarnassus/On the Characteristics of Thycidides' Style.txt: 2613 words total
+
+  Processing Dionysius of Halicarnassus/The Art of Rhetoric.txt...
+    Lemmatizing 22879 words from Dionysius of Halicarnassus/The Art of Rhetoric.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/The Art of Rhetoric.txt
+  Completed Dionysius of Halicarnassus/The Art of Rhetoric.txt: 22882 words total
+
+  Processing Dionysius of Halicarnassus/On Imitation.txt...
+    Lemmatizing 2058 words from Dionysius of Halicarnassus/On Imitation.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/On Imitation.txt
+  Completed Dionysius of Halicarnassus/On Imitation.txt: 2058 words total
+
+  Processing Dionysius of Halicarnassus/Isaeus.txt...
+    Lemmatizing 5337 words from Dionysius of Halicarnassus/Isaeus.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Isaeus.txt
+  Completed Dionysius of Halicarnassus/Isaeus.txt: 5339 words total
+
+  Processing Dionysius of Halicarnassus/The Ancient Orators.txt...
+    Lemmatizing 878 words from Dionysius of Halicarnassus/The Ancient Orators.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/The Ancient Orators.txt
+  Completed Dionysius of Halicarnassus/The Ancient Orators.txt: 878 words total
+
+  Processing Dionysius of Halicarnassus/The Arrangement of Words.txt...
+    Lemmatizing 20854 words from Dionysius of Halicarnassus/The Arrangement of Words.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/The Arrangement of Words.txt
+  Completed Dionysius of Halicarnassus/The Arrangement of Words.txt: 20869 words total
+
+  Processing Dionysius of Halicarnassus/Dinarchus.txt...
+    Lemmatizing 4211 words from Dionysius of Halicarnassus/Dinarchus.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Dinarchus.txt
+  Completed Dionysius of Halicarnassus/Dinarchus.txt: 4214 words total
+
+  Processing Dionysius of Halicarnassus/Isocrates.txt...
+    Lemmatizing 6404 words from Dionysius of Halicarnassus/Isocrates.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Isocrates.txt
+  Completed Dionysius of Halicarnassus/Isocrates.txt: 6409 words total
+
+  Processing Dionysius of Halicarnassus/Letter 1 to Ammaeus.txt...
+    Lemmatizing 3416 words from Dionysius of Halicarnassus/Letter 1 to Ammaeus.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Letter 1 to Ammaeus.txt
+  Completed Dionysius of Halicarnassus/Letter 1 to Ammaeus.txt: 3417 words total
+
+  Processing Dionysius of Halicarnassus/Thucydides.txt...
+    Lemmatizing 16870 words from Dionysius of Halicarnassus/Thucydides.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Thucydides.txt
+  Completed Dionysius of Halicarnassus/Thucydides.txt: 16874 words total
+
+  Processing Dionysius of Halicarnassus/Letter to Gn. Pompeius.txt...
+    Lemmatizing 4339 words from Dionysius of Halicarnassus/Letter to Gn. Pompeius.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Letter to Gn. Pompeius.txt
+  Completed Dionysius of Halicarnassus/Letter to Gn. Pompeius.txt: 4348 words total
+
+✓ Dionysius of Halicarnassus: 404,155 words in 14 texts
+  Processing Asclepiodotus Tacticus/Tactics.txt...
+    Lemmatizing 6655 words from Asclepiodotus Tacticus/Tactics.txt...
+    Lemmatization complete for Asclepiodotus Tacticus/Tactics.txt
+  Completed Asclepiodotus Tacticus/Tactics.txt: 6658 words total
+
+✓ Asclepiodotus Tacticus: 6,658 words in 1 texts
+  Processing Clement of Rome/First Epistle of Clement.txt...
+    Lemmatizing 9830 words from Clement of Rome/First Epistle of Clement.txt...
+    Lemmatization complete for Clement of Rome/First Epistle of Clement.txt
+  Completed Clement of Rome/First Epistle of Clement.txt: 9834 words total
+
+  Processing Clement of Rome/Epistle of Peter to James.txt...
+    Lemmatizing 490 words from Clement of Rome/Epistle of Peter to James.txt...
+    Lemmatization complete for Clement of Rome/Epistle of Peter to James.txt
+  Completed Clement of Rome/Epistle of Peter to James.txt: 501 words total
+
+  Processing Clement of Rome/Second Epistle of Clement.txt...
+    Lemmatizing 3013 words from Clement of Rome/Second Epistle of Clement.txt...
+    Lemmatization complete for Clement of Rome/Second Epistle of Clement.txt
+  Completed Clement of Rome/Second Epistle of Clement.txt: 3013 words total
+
+  Processing Clement of Rome/Epistle of Clement to James.txt...
+    Lemmatizing 2508 words from Clement of Rome/Epistle of Clement to James.txt...
+    Lemmatization complete for Clement of Rome/Epistle of Clement to James.txt
+  Completed Clement of Rome/Epistle of Clement to James.txt: 2531 words total
+
+✓ Clement of Rome: 15,879 words in 4 texts
+✗ .git: Only 0 words (< 1000)
+  Processing Polemon of Laodicea/Declamations.txt...
+    Lemmatizing 6060 words from Polemon of Laodicea/Declamations.txt...
+    Lemmatization complete for Polemon of Laodicea/Declamations.txt
+  Completed Polemon of Laodicea/Declamations.txt: 6067 words total
+
+✓ Polemon of Laodicea: 6,067 words in 1 texts
+  Processing Geminus/Introduction to the Phenomena.txt...
+    Lemmatizing 20607 words from Geminus/Introduction to the Phenomena.txt...
+    Lemmatization complete for Geminus/Introduction to the Phenomena.txt
+  Completed Geminus/Introduction to the Phenomena.txt: 20607 words total
+
+✓ Geminus: 20,607 words in 1 texts
+  Processing Onasander/The General.txt...
+    Lemmatizing 12125 words from Onasander/The General.txt...
+    Lemmatization complete for Onasander/The General.txt
+  Completed Onasander/The General.txt: 12125 words total
+
+✓ Onasander: 12,125 words in 1 texts
+  Processing Bion of Phlossa/Lament for Adonis.txt...
+    Lemmatizing 719 words from Bion of Phlossa/Lament for Adonis.txt...
+    Lemmatization complete for Bion of Phlossa/Lament for Adonis.txt
+  Completed Bion of Phlossa/Lament for Adonis.txt: 720 words total
+
+  Processing Bion of Phlossa/Fragments.txt...
+    Lemmatizing 863 words from Bion of Phlossa/Fragments.txt...
+    Lemmatization complete for Bion of Phlossa/Fragments.txt
+  Completed Bion of Phlossa/Fragments.txt: 867 words total
+
+  Processing Bion of Phlossa/Wedding Song of Achilles and Deidamia.txt...
+    Lemmatizing 232 words from Bion of Phlossa/Wedding Song of Achilles and Deidamia.txt...
+    Lemmatization complete for Bion of Phlossa/Wedding Song of Achilles and Deidamia.txt
+  Completed Bion of Phlossa/Wedding Song of Achilles and Deidamia.txt: 232 words total
+
+✓ Bion of Phlossa: 1,819 words in 3 texts
+  Processing Strabo/Geography.txt...
+    Lemmatizing 285570 words from Strabo/Geography.txt (chunking large text: 1745482 chars)...
+    Lemmatization complete for Strabo/Geography.txt
+  Completed Strabo/Geography.txt: 285722 words total
+
+✓ Strabo: 285,722 words in 1 texts
+  Processing Didymus Chalcenterus/On all types of marble and wood.txt...
+    Lemmatizing 1311 words from Didymus Chalcenterus/On all types of marble and wood.txt...
+    Lemmatization complete for Didymus Chalcenterus/On all types of marble and wood.txt
+  Completed Didymus Chalcenterus/On all types of marble and wood.txt: 1474 words total
+
+✓ Didymus Chalcenterus: 1,474 words in 1 texts
+  Processing Philo of Alexandria/Allegorical Interpretation of Genesis.txt...
+    Lemmatizing 31542 words from Philo of Alexandria/Allegorical Interpretation of Genesis.txt...
+    Lemmatization complete for Philo of Alexandria/Allegorical Interpretation of Genesis.txt
+  Completed Philo of Alexandria/Allegorical Interpretation of Genesis.txt: 31558 words total
+
+  Processing Philo of Alexandria/On the Embassy to Gaius.txt...
+    Lemmatizing 17412 words from Philo of Alexandria/On the Embassy to Gaius.txt...
+    Lemmatization complete for Philo of Alexandria/On the Embassy to Gaius.txt
+  Completed Philo of Alexandria/On the Embassy to Gaius.txt: 17438 words total
+
+  Processing Philo of Alexandria/Moses 1 and 2.txt...
+    Lemmatizing 31349 words from Philo of Alexandria/Moses 1 and 2.txt...
+    Lemmatization complete for Philo of Alexandria/Moses 1 and 2.txt
+  Completed Philo of Alexandria/Moses 1 and 2.txt: 31381 words total
+
+  Processing Philo of Alexandria/On the Completative Life or Suppliants.txt...
+    Lemmatizing 4602 words from Philo of Alexandria/On the Completative Life or Suppliants.txt...
+    Lemmatization complete for Philo of Alexandria/On the Completative Life or Suppliants.txt
+  Completed Philo of Alexandria/On the Completative Life or Suppliants.txt: 4610 words total
+
+  Processing Philo of Alexandria/Every Good Man Is Free.txt...
+    Lemmatizing 7592 words from Philo of Alexandria/Every Good Man Is Free.txt...
+    Lemmatization complete for Philo of Alexandria/Every Good Man Is Free.txt
+  Completed Philo of Alexandria/Every Good Man Is Free.txt: 7618 words total
+
+  Processing Philo of Alexandria/On Cherubim.txt...
+    Lemmatizing 7585 words from Philo of Alexandria/On Cherubim.txt...
+    Lemmatization complete for Philo of Alexandria/On Cherubim.txt
+  Completed Philo of Alexandria/On Cherubim.txt: 7604 words total
+
+  Processing Philo of Alexandria/On the Special Laws.txt...
+    Lemmatizing 56853 words from Philo of Alexandria/On the Special Laws.txt...
+    Lemmatization complete for Philo of Alexandria/On the Special Laws.txt
+  Completed Philo of Alexandria/On the Special Laws.txt: 56966 words total
+
+  Processing Philo of Alexandria/On Drunkenness.txt...
+    Lemmatizing 11496 words from Philo of Alexandria/On Drunkenness.txt...
+    Lemmatization complete for Philo of Alexandria/On Drunkenness.txt
+  Completed Philo of Alexandria/On Drunkenness.txt: 11513 words total
+
+  Processing Philo of Alexandria/On Flight and Finding.txt...
+    Lemmatizing 10796 words from Philo of Alexandria/On Flight and Finding.txt...
+    Lemmatization complete for Philo of Alexandria/On Flight and Finding.txt
+  Completed Philo of Alexandria/On Flight and Finding.txt: 10829 words total
+
+  Processing Philo of Alexandria/On Rewards and Punishments and Curses.txt...
+    Lemmatizing 9125 words from Philo of Alexandria/On Rewards and Punishments and Curses.txt...
+    Lemmatization complete for Philo of Alexandria/On Rewards and Punishments and Curses.txt
+  Completed Philo of Alexandria/On Rewards and Punishments and Curses.txt: 9151 words total
+
+  Processing Philo of Alexandria/On the Decalogue.txt...
+    Lemmatizing 8437 words from Philo of Alexandria/On the Decalogue.txt...
+    Lemmatization complete for Philo of Alexandria/On the Decalogue.txt
+  Completed Philo of Alexandria/On the Decalogue.txt: 8455 words total
+
+  Processing Philo of Alexandria/On the Giants.txt...
+    Lemmatizing 3244 words from Philo of Alexandria/On the Giants.txt...
+    Lemmatization complete for Philo of Alexandria/On the Giants.txt
+  Completed Philo of Alexandria/On the Giants.txt: 3245 words total
+
+  Processing Philo of Alexandria/On the Migration af Abraham.txt...
+    Lemmatizing 12428 words from Philo of Alexandria/On the Migration af Abraham.txt...
+    Lemmatization complete for Philo of Alexandria/On the Migration af Abraham.txt
+  Completed Philo of Alexandria/On the Migration af Abraham.txt: 12464 words total
+
+  Processing Philo of Alexandria/On the Change of Names.txt...
+    Lemmatizing 12923 words from Philo of Alexandria/On the Change of Names.txt...
+    Lemmatization complete for Philo of Alexandria/On the Change of Names.txt
+  Completed Philo of Alexandria/On the Change of Names.txt: 12973 words total
+
+  Processing Philo of Alexandria/On the Creation of the World.txt...
+    Lemmatizing 13305 words from Philo of Alexandria/On the Creation of the World.txt...
+    Lemmatization complete for Philo of Alexandria/On the Creation of the World.txt
+  Completed Philo of Alexandria/On the Creation of the World.txt: 13315 words total
+
+  Processing Philo of Alexandria/Concerning Noah's Work as a Planter.txt...
+    Lemmatizing 8894 words from Philo of Alexandria/Concerning Noah's Work as a Planter.txt...
+    Lemmatization complete for Philo of Alexandria/Concerning Noah's Work as a Planter.txt
+  Completed Philo of Alexandria/Concerning Noah's Work as a Planter.txt: 8904 words total
+
+  Processing Philo of Alexandria/On Dreams.txt...
+    Lemmatizing 25620 words from Philo of Alexandria/On Dreams.txt...
+    Lemmatization complete for Philo of Alexandria/On Dreams.txt
+  Completed Philo of Alexandria/On Dreams.txt: 25655 words total
+
+  Processing Philo of Alexandria/On the Confusion of Tongues.txt...
+    Lemmatizing 10302 words from Philo of Alexandria/On the Confusion of Tongues.txt...
+    Lemmatization complete for Philo of Alexandria/On the Confusion of Tongues.txt
+  Completed Philo of Alexandria/On the Confusion of Tongues.txt: 10328 words total
+
+  Processing Philo of Alexandria/That the Worse is Wont to Attack the Better.txt...
+    Lemmatizing 11197 words from Philo of Alexandria/That the Worse is Wont to Attack the Better.txt...
+    Lemmatization complete for Philo of Alexandria/That the Worse is Wont to Attack the Better.txt
+  Completed Philo of Alexandria/That the Worse is Wont to Attack the Better.txt: 11198 words total
+
+  Processing Philo of Alexandria/On the Eternity of the World.txt...
+    Lemmatizing 9176 words from Philo of Alexandria/On the Eternity of the World.txt...
+    Lemmatization complete for Philo of Alexandria/On the Eternity of the World.txt
+  Completed Philo of Alexandria/On the Eternity of the World.txt: 9240 words total
+
+  Processing Philo of Alexandria/On the Virtues.txt...
+    Lemmatizing 12281 words from Philo of Alexandria/On the Virtues.txt...
+    Lemmatization complete for Philo of Alexandria/On the Virtues.txt
+  Completed Philo of Alexandria/On the Virtues.txt: 12303 words total
+
+  Processing Philo of Alexandria/On Sobriety.txt...
+    Lemmatizing 3574 words from Philo of Alexandria/On Sobriety.txt...
+    Lemmatization complete for Philo of Alexandria/On Sobriety.txt
+  Completed Philo of Alexandria/On Sobriety.txt: 3575 words total
+
+  Processing Philo of Alexandria/On the Posteriority of Cain and His Exile.txt...
+    Lemmatizing 10935 words from Philo of Alexandria/On the Posteriority of Cain and His Exile.txt...
+    Lemmatization complete for Philo of Alexandria/On the Posteriority of Cain and His Exile.txt
+  Completed Philo of Alexandria/On the Posteriority of Cain and His Exile.txt: 10947 words total
+
+  Processing Philo of Alexandria/On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt...
+    Lemmatizing 9462 words from Philo of Alexandria/On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt...
+    Lemmatization complete for Philo of Alexandria/On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt
+  Completed Philo of Alexandria/On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt: 9477 words total
+
+  Processing Philo of Alexandria/Who is the Heir of Divine Things.txt...
+    Lemmatizing 15545 words from Philo of Alexandria/Who is the Heir of Divine Things.txt...
+    Lemmatization complete for Philo of Alexandria/Who is the Heir of Divine Things.txt
+  Completed Philo of Alexandria/Who is the Heir of Divine Things.txt: 15573 words total
+
+  Processing Philo of Alexandria/Flaccus.txt...
+    Lemmatizing 8976 words from Philo of Alexandria/Flaccus.txt...
+    Lemmatization complete for Philo of Alexandria/Flaccus.txt
+  Completed Philo of Alexandria/Flaccus.txt: 9008 words total
+
+  Processing Philo of Alexandria/On Husbandry.txt...
+    Lemmatizing 8986 words from Philo of Alexandria/On Husbandry.txt...
+    Lemmatization complete for Philo of Alexandria/On Husbandry.txt
+  Completed Philo of Alexandria/On Husbandry.txt: 8995 words total
+
+  Processing Philo of Alexandria/On the Unchangeableness of God.txt...
+    Lemmatizing 8933 words from Philo of Alexandria/On the Unchangeableness of God.txt...
+    Lemmatization complete for Philo of Alexandria/On the Unchangeableness of God.txt
+  Completed Philo of Alexandria/On the Unchangeableness of God.txt: 8954 words total
+
+  Processing Philo of Alexandria/On Joseph.txt...
+    Lemmatizing 12819 words from Philo of Alexandria/On Joseph.txt...
+    Lemmatization complete for Philo of Alexandria/On Joseph.txt
+  Completed Philo of Alexandria/On Joseph.txt: 12849 words total
+
+  Processing Philo of Alexandria/On the Mating with the Preliminary Studies.txt...
+    Lemmatizing 8799 words from Philo of Alexandria/On the Mating with the Preliminary Studies.txt...
+    Lemmatization complete for Philo of Alexandria/On the Mating with the Preliminary Studies.txt
+  Completed Philo of Alexandria/On the Mating with the Preliminary Studies.txt: 8813 words total
+
+  Processing Philo of Alexandria/On Abraham.txt...
+    Lemmatizing 13303 words from Philo of Alexandria/On Abraham.txt...
+    Lemmatization complete for Philo of Alexandria/On Abraham.txt
+  Completed Philo of Alexandria/On Abraham.txt: 13321 words total
+
+✓ Philo of Alexandria: 418,260 words in 31 texts
+  Processing GCP Results/cloud_terminal_output.txt...
+    Lemmatizing 38 words from GCP Results/cloud_terminal_output.txt...
+    Lemmatization complete for GCP Results/cloud_terminal_output.txt
+  Completed GCP Results/cloud_terminal_output.txt: 38 words total
+
+  Processing GCP Results/paul_variance_output.txt...
+    Lemmatizing 34 words from GCP Results/paul_variance_output.txt...
+    Lemmatization complete for GCP Results/paul_variance_output.txt
+  Completed GCP Results/paul_variance_output.txt: 34 words total
+
+  Processing GCP Results/all_models_summary.txt...
+    Lemmatizing 0 words from GCP Results/all_models_summary.txt...
+    Lemmatization complete for GCP Results/all_models_summary.txt
+  Processing GCP Results/CLT_terminal_output.txt...
+    Lemmatizing 15 words from GCP Results/CLT_terminal_output.txt...
+    Lemmatization complete for GCP Results/CLT_terminal_output.txt
+  Completed GCP Results/CLT_terminal_output.txt: 15 words total
+
+✗ GCP Results: Only 87 words (< 1000)
+  Processing Adamantius/Physiognomonica.txt...
+    Lemmatizing 8084 words from Adamantius/Physiognomonica.txt...
+    Lemmatization complete for Adamantius/Physiognomonica.txt
+  Completed Adamantius/Physiognomonica.txt: 8086 words total
+
+  Processing Adamantius/Physiognomonica epitome Matritensis.txt...
+    Lemmatizing 3518 words from Adamantius/Physiognomonica epitome Matritensis.txt...
+    Lemmatization complete for Adamantius/Physiognomonica epitome Matritensis.txt
+  Completed Adamantius/Physiognomonica epitome Matritensis.txt: 3519 words total
+
+✓ Adamantius: 11,605 words in 2 texts
+  Processing Aristonicus of Alexandria/On the critical signs of the Odyssey.txt...
+    Lemmatizing 16961 words from Aristonicus of Alexandria/On the critical signs of the Odyssey.txt...
+    Lemmatization complete for Aristonicus of Alexandria/On the critical signs of the Odyssey.txt
+  Completed Aristonicus of Alexandria/On the critical signs of the Odyssey.txt: 16964 words total
+
+✓ Aristonicus of Alexandria: 16,964 words in 1 texts
+  Processing Brutus/Epistulae.txt...
+    Lemmatizing 3871 words from Brutus/Epistulae.txt...
+    Lemmatization complete for Brutus/Epistulae.txt
+  Completed Brutus/Epistulae.txt: 3871 words total
+
+✓ Brutus: 3,871 words in 1 texts
+  Processing Longinus/On the sublime.txt...
+    Lemmatizing 12682 words from Longinus/On the sublime.txt...
+    Lemmatization complete for Longinus/On the sublime.txt
+  Completed Longinus/On the sublime.txt: 12721 words total
+
+✓ Longinus: 12,721 words in 1 texts
+  Processing Tryphon/On Tropes.txt...
+    Lemmatizing 2945 words from Tryphon/On Tropes.txt...
+    Lemmatization complete for Tryphon/On Tropes.txt
+  Completed Tryphon/On Tropes.txt: 3032 words total
+
+✓ Tryphon: 3,032 words in 1 texts
+  Processing Scymnus/Periodos to Nicomedes.txt...
+    Lemmatizing 5610 words from Scymnus/Periodos to Nicomedes.txt...
+    Lemmatization complete for Scymnus/Periodos to Nicomedes.txt
+  Completed Scymnus/Periodos to Nicomedes.txt: 5685 words total
+
+✓ Scymnus: 5,685 words in 1 texts
+  Processing Flavius Josephus/Against Apion.txt...
+    Lemmatizing 20514 words from Flavius Josephus/Against Apion.txt...
+    Lemmatization complete for Flavius Josephus/Against Apion.txt
+  Completed Flavius Josephus/Against Apion.txt: 20534 words total
+
+  Processing Flavius Josephus/Life of Josephus.txt...
+    Lemmatizing 15783 words from Flavius Josephus/Life of Josephus.txt...
+    Lemmatization complete for Flavius Josephus/Life of Josephus.txt
+  Completed Flavius Josephus/Life of Josephus.txt: 15810 words total
+
+  Processing Flavius Josephus/The Jewish War.txt...
+    Lemmatizing 125274 words from Flavius Josephus/The Jewish War.txt...
+    Lemmatization complete for Flavius Josephus/The Jewish War.txt
+  Completed Flavius Josephus/The Jewish War.txt: 125351 words total
+
+  Processing Flavius Josephus/Jewish Antiquitites.txt...
+    Lemmatizing 305805 words from Flavius Josephus/Jewish Antiquitites.txt (chunking large text: 1956516 chars)...
+    Lemmatization complete for Flavius Josephus/Jewish Antiquitites.txt
+  Completed Flavius Josephus/Jewish Antiquitites.txt: 305955 words total
+
+✓ Flavius Josephus: 467,650 words in 4 texts
+  Processing Comarius/The Philosopher's Stone.txt...
+    Lemmatizing 2312 words from Comarius/The Philosopher's Stone.txt...
+    Lemmatization complete for Comarius/The Philosopher's Stone.txt
+  Completed Comarius/The Philosopher's Stone.txt: 2319 words total
+
+✓ Comarius: 2,319 words in 1 texts
+  Processing Arius Didymus/Epitome of On Sects.txt...
+    Lemmatizing 20855 words from Arius Didymus/Epitome of On Sects.txt...
+    Lemmatization complete for Arius Didymus/Epitome of On Sects.txt
+  Completed Arius Didymus/Epitome of On Sects.txt: 20861 words total
+
+✓ Arius Didymus: 20,861 words in 1 texts
+  Processing Mithridates IV of Pontus/Letter of Mithridates to King Arsaces.txt...
+    Lemmatizing 333 words from Mithridates IV of Pontus/Letter of Mithridates to King Arsaces.txt...
+    Lemmatization complete for Mithridates IV of Pontus/Letter of Mithridates to King Arsaces.txt
+  Completed Mithridates IV of Pontus/Letter of Mithridates to King Arsaces.txt: 333 words total
+
+✗ Mithridates IV of Pontus: Only 333 words (< 1000)
+  Processing Anubio/Fragmenta.txt...
+    Lemmatizing 84 words from Anubio/Fragmenta.txt...
+    Lemmatization complete for Anubio/Fragmenta.txt
+  Completed Anubio/Fragmenta.txt: 84 words total
+
+✗ Anubio: Only 84 words (< 1000)
+✗ assets: Only 0 words (< 1000)
+  Processing Parthenius of Nicaea/Of the Sorrows of Love.txt...
+    Lemmatizing 6550 words from Parthenius of Nicaea/Of the Sorrows of Love.txt...
+    Lemmatization complete for Parthenius of Nicaea/Of the Sorrows of Love.txt
+  Completed Parthenius of Nicaea/Of the Sorrows of Love.txt: 6554 words total
+
+✓ Parthenius of Nicaea: 6,554 words in 1 texts
+  Processing Chariton/On the sublime.txt...
+    Lemmatizing 12682 words from Chariton/On the sublime.txt...
+    Lemmatization complete for Chariton/On the sublime.txt
+  Completed Chariton/On the sublime.txt: 12721 words total
+
+  Processing Chariton/Chaereas and Callirhoë.txt...
+    Lemmatizing 34844 words from Chariton/Chaereas and Callirhoë.txt...
+    Lemmatization complete for Chariton/Chaereas and Callirhoë.txt
+  Completed Chariton/Chaereas and Callirhoë.txt: 34892 words total
+
+✓ Chariton: 47,613 words in 2 texts
+  Processing Pedianus Discorides/On Medical Material.txt...
+    Lemmatizing 94610 words from Pedianus Discorides/On Medical Material.txt...
+    Lemmatization complete for Pedianus Discorides/On Medical Material.txt
+  Completed Pedianus Discorides/On Medical Material.txt: 95015 words total
+
+  Processing Pedianus Discorides/On Simples.txt...
+    Lemmatizing 31130 words from Pedianus Discorides/On Simples.txt...
+    Lemmatization complete for Pedianus Discorides/On Simples.txt
+  Completed Pedianus Discorides/On Simples.txt: 31130 words total
+
+✓ Pedianus Discorides: 126,145 words in 2 texts
+
+Included 32 authors with sufficient text volume.
+
+Analyzing character n-grams...
+  Processing 2-character n-grams...
+    Finding distinctive features for 2-char-ngrams...
+  Processing 3-character n-grams...
+    Finding distinctive features for 3-char-ngrams...
+  Processing 4-character n-grams...
+    Finding distinctive features for 4-char-ngrams...
+
+Analyzing word n-grams...
+  Processing 2-word n-grams...
+    Finding distinctive features for 2-word-ngrams...
+  Processing 3-word n-grams...
+    Finding distinctive features for 3-word-ngrams...
+
+Analyzing word frequencies...
+  Found 582 common words across authors
+    Finding distinctive features for word-frequencies...
+
+Analyzing morphological and syntactic patterns...
+    Finding distinctive features for morphological-patterns...
+
+Analyzing word length distributions...
+    Finding distinctive features for word-length-distributions...
+
+Analyzing phonetic patterns...
+    Finding distinctive features for phonetic-patterns...
+
+Analyzing vocabulary richness...
+    Finding distinctive features for vocabulary-richness...
+
+Generating visualizations...
+Visualizations saved to /home/amroknox/100-BC-to-AD-100-discriminators/results
+
+Saving results...
+
+Finding discriminative features with cross-author uniqueness...
+  Discriminative features with cross-author uniqueness: 1209
+Top features by separation score:
+  - οῖ (char_2grams): 3.084
+  - ερε (char_3grams): 2.714
+  - ῖν (char_2grams): 2.647
+  - μβα (char_3grams): 2.328
+  - σχ (char_2grams): 2.112
+  - cluster_σχ_freq (phonetic): 2.112
+  - άτο (char_3grams): 2.077
+  - νὅς (char_3grams): 1.909
+  - ὑρίσ (char_4grams): 1.823
+  - εὑρί (char_4grams): 1.819
+Results saved to /home/amroknox/100-BC-to-AD-100-discriminators/results
+Documentation saved to /home/amroknox/100-BC-to-AD-100-discriminators/results documentation
+
+==================================================
+Analysis complete! Check the 'results' and 'results documentation' folders.
+==================================================
+
+=== paul_vs_single_authors ===
+Loading discriminative features...
+Using 1209 discriminative features
+No perfect discriminator bundles found.
+Finding authors with multiple texts...
+Found 14 authors with multiple texts for comparison:
+  - Heron of Alexandria: 12 texts, 111488 words
+  - Lesbonax: 2 texts, 2133 words
+  - Philodemus: 2 texts, 22388 words
+  - Musonius Rufus: 3 texts, 18009 words
+  - Dionysius of Halicarnassus: 14 texts, 404151 words
+  - Clement of Rome: 4 texts, 15844 words
+  - Bion of Phlossa: 3 texts, 1814 words
+  - Philo of Alexandria: 31 texts, 418833 words
+  - GCP Results: 4 texts, 23281 words
+  - Adamantius: 2 texts, 11602 words
+  - Plato: 37 texts, 575802 words
+  - Flavius Josephus: 4 texts, 467376 words
+  - Chariton: 2 texts, 47544 words
+  - Pedianus Discorides: 2 texts, 125964 words
+
+=== Paul vs Single Authors Analysis ===
+Extracting features from Paul's letters...
+  Processing: Romans.txt
+  Processing: Hebrews.txt
+  Processing: Galatians.txt
+  Processing: 2 Timothy.txt
+  Processing: 1 Corinthians.txt
+  Processing: Titus.txt
+  Processing: Philippians.txt
+  Processing: Colossians.txt
+  Processing: 2 Thessalonians.txt
+  Processing: Philemon.txt
+  Processing: 2 Corinthians.txt
+  Processing: 1 Timothy.txt
+  Processing: Ephesians.txt
+  Processing: 1 Thessalonians.txt
+Extracted features from 14 Paul letters
+Calculated variances for 1179 features from Paul
+
+Comparing Paul to individual authors:
+
+Analyzing Heron of Alexandria...
+  Extracting features for Heron of Alexandria...
+
+Analyzing Lesbonax...
+  Extracting features for Lesbonax...
+
+Analyzing Philodemus...
+  Extracting features for Philodemus...
+
+Analyzing Musonius Rufus...
+  Extracting features for Musonius Rufus...
+
+Analyzing Dionysius of Halicarnassus...
+  Extracting features for Dionysius of Halicarnassus...
+
+Analyzing Clement of Rome...
+  Extracting features for Clement of Rome...
+
+Analyzing Bion of Phlossa...
+  Extracting features for Bion of Phlossa...
+
+Analyzing Philo of Alexandria...
+  Extracting features for Philo of Alexandria...
+
+Analyzing GCP Results...
+  Extracting features for GCP Results...
+
+Analyzing Adamantius...
+  Extracting features for Adamantius...
+
+Analyzing Plato...
+  Extracting features for Plato...
+
+Analyzing Flavius Josephus...
+  Extracting features for Flavius Josephus...
+
+Analyzing Chariton...
+  Extracting features for Chariton...
+
+Analyzing Pedianus Discorides...
+  Extracting features for Pedianus Discorides...
+
+============================================================
+PAUL VS INDIVIDUAL AUTHORS ANALYSIS
+============================================================
+
+Paul's letters analyzed: 14
+Authors compared against: 14
+Average consistency with single authors: 37.2%
+
+INTERPRETATION: Paul's variation is HIGH for a single author
+
+AUTHORS MOST SIMILAR TO PAUL (lowest variance differences):
+  1. GCP Results
+     Consistency: 100.0%
+     Paul higher variance: 0.0% of features
+     Comparisons: 58 features
+  2. Bion of Phlossa
+     Consistency: 65.7%
+     Paul higher variance: 34.3% of features
+     Comparisons: 854 features
+  3. Heron of Alexandria
+     Consistency: 55.3%
+     Paul higher variance: 44.7% of features
+     Comparisons: 1101 features
+  4. Lesbonax
+     Consistency: 44.6%
+     Paul higher variance: 55.4% of features
+     Comparisons: 670 features
+  5. Plato
+     Consistency: 42.8%
+     Paul higher variance: 57.2% of features
+     Comparisons: 1162 features
+
+AUTHORS MOST DIFFERENT FROM PAUL (highest variance differences):
+  14. Philodemus
+     Consistency: 22.5%
+     Paul higher variance: 77.5% of features
+     Comparisons: 999 features
+  13. Chariton
+     Consistency: 18.5%
+     Paul higher variance: 81.5% of features
+     Comparisons: 1106 features
+  12. Philo of Alexandria
+     Consistency: 13.4%
+     Paul higher variance: 86.6% of features
+     Comparisons: 1149 features
+  11. Adamantius
+     Consistency: 12.9%
+     Paul higher variance: 87.1% of features
+     Comparisons: 1014 features
+  10. Flavius Josephus
+     Consistency: 12.8%
+     Paul higher variance: 87.2% of features
+     Comparisons: 1144 features
+
+FEATURES WHERE PAUL SHOWS HIGHEST VARIANCE:
+  • φέ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000012
+  • ήλ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000006
+  • ατά: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000004
+  • τε: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000994
+  • λομ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000015
+  • φρ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000046
+  • ἀδ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000098
+  • ακο: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000018
+  • αιο: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000035
+  • χή: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000008
+
+============================================================
+Detailed results saved to: paul_vs_authors_analysis.json
+
+No perfect discriminator bundles available for evaluation.
+
+=== paul_no_hebrews_vs_single_authors ===
+Loading discriminative features...
+Using 1209 discriminative features
+No perfect discriminator bundles found.
+Finding authors with multiple texts...
+Found 14 authors with multiple texts for comparison:
+  - Heron of Alexandria: 12 texts, 111488 words
+  - Lesbonax: 2 texts, 2133 words
+  - Philodemus: 2 texts, 22388 words
+  - Musonius Rufus: 3 texts, 18009 words
+  - Dionysius of Halicarnassus: 14 texts, 404151 words
+  - Clement of Rome: 4 texts, 15844 words
+  - Bion of Phlossa: 3 texts, 1814 words
+  - Philo of Alexandria: 31 texts, 418833 words
+  - GCP Results: 4 texts, 23281 words
+  - Adamantius: 2 texts, 11602 words
+  - Plato: 37 texts, 575802 words
+  - Flavius Josephus: 4 texts, 467376 words
+  - Chariton: 2 texts, 47544 words
+  - Pedianus Discorides: 2 texts, 125964 words
+
+=== Paul (No Hebrews) vs Single Authors Analysis ===
+Extracting features from Paul's letters (excluding Hebrews)...
+  Processing: Romans.txt
+  Processing: Galatians.txt
+  Processing: 2 Timothy.txt
+  Processing: 1 Corinthians.txt
+  Processing: Titus.txt
+  Processing: Philippians.txt
+  Processing: Colossians.txt
+  Processing: 2 Thessalonians.txt
+  Processing: Philemon.txt
+  Processing: 2 Corinthians.txt
+  Processing: 1 Timothy.txt
+  Processing: Ephesians.txt
+  Processing: 1 Thessalonians.txt
+Extracted features from 13 Paul letters (Hebrews excluded)
+Calculated variances for 1179 features from Paul (no Hebrews)
+
+Comparing Paul (no Hebrews) to individual authors:
+
+Analyzing Heron of Alexandria...
+  Extracting features for Heron of Alexandria...
+
+Analyzing Lesbonax...
+  Extracting features for Lesbonax...
+
+Analyzing Philodemus...
+  Extracting features for Philodemus...
+
+Analyzing Musonius Rufus...
+  Extracting features for Musonius Rufus...
+
+Analyzing Dionysius of Halicarnassus...
+  Extracting features for Dionysius of Halicarnassus...
+
+Analyzing Clement of Rome...
+  Extracting features for Clement of Rome...
+
+Analyzing Bion of Phlossa...
+  Extracting features for Bion of Phlossa...
+
+Analyzing Philo of Alexandria...
+  Extracting features for Philo of Alexandria...
+
+Analyzing GCP Results...
+  Extracting features for GCP Results...
+
+Analyzing Adamantius...
+  Extracting features for Adamantius...
+
+Analyzing Plato...
+  Extracting features for Plato...
+
+Analyzing Flavius Josephus...
+  Extracting features for Flavius Josephus...
+
+Analyzing Chariton...
+  Extracting features for Chariton...
+
+Analyzing Pedianus Discorides...
+  Extracting features for Pedianus Discorides...
+
+============================================================
+PAUL (NO HEBREWS) VS INDIVIDUAL AUTHORS ANALYSIS
+============================================================
+
+Paul's letters analyzed: 13 (Hebrews excluded)
+Authors compared against: 14
+Average consistency with single authors: 37.7%
+
+INTERPRETATION: Paul's variation is HIGH for a single author
+
+IMPROVEMENT FROM EXCLUDING HEBREWS:
+Previous result (with Hebrews): 37.2% average consistency
+Current result (no Hebrews): 37.7% average consistency
+Improvement: +0.5% (better single-author consistency)
+
+AUTHORS MOST SIMILAR TO PAUL (lowest variance differences):
+  1. GCP Results
+     Consistency: 100.0%
+     Paul higher variance: 0.0% of features
+     Comparisons: 58 features
+  2. Bion of Phlossa
+     Consistency: 65.1%
+     Paul higher variance: 34.9% of features
+     Comparisons: 854 features
+  3. Heron of Alexandria
+     Consistency: 55.7%
+     Paul higher variance: 44.3% of features
+     Comparisons: 1101 features
+  4. Lesbonax
+     Consistency: 44.5%
+     Paul higher variance: 55.5% of features
+     Comparisons: 670 features
+  5. Plato
+     Consistency: 43.5%
+     Paul higher variance: 56.5% of features
+     Comparisons: 1162 features
+
+AUTHORS MOST DIFFERENT FROM PAUL (highest variance differences):
+  14. Philodemus
+     Consistency: 23.4%
+     Paul higher variance: 76.6% of features
+     Comparisons: 999 features
+  13. Chariton
+     Consistency: 19.0%
+     Paul higher variance: 81.0% of features
+     Comparisons: 1106 features
+  12. Philo of Alexandria
+     Consistency: 14.6%
+     Paul higher variance: 85.4% of features
+     Comparisons: 1149 features
+  11. Adamantius
+     Consistency: 14.1%
+     Paul higher variance: 85.9% of features
+     Comparisons: 1014 features
+  10. Flavius Josephus
+     Consistency: 13.7%
+     Paul higher variance: 86.3% of features
+     Comparisons: 1144 features
+
+SINGLE AUTHORSHIP ASSESSMENT:
+Authors where Paul varies LESS (good): 3/14 (21.4%)
+Authors where Paul varies MORE (bad): 11/14 (78.6%)
+
+============================================================
+Detailed results saved to: paul_no_hebrews_analysis.json
+
+No perfect discriminator bundles available for evaluation.
+
+=== paul_vs_plato ===
+Initializing CLTK for Greek lemmatization...
+‎𐤀 CLTK version '1.5.0'. When using the CLTK in research, please cite: https://aclanthology.org/2021.acl-demo.3/
+
+Pipeline for language 'Ancient Greek' (ISO: 'grc'): `GreekNormalizeProcess`, `GreekSpacyProcess`, `GreekEmbeddingsProcess`, `StopsProcess`.
+
+⸖ ``GreekSpacyProcess`` using OdyCy model by Center for Humanities Computing Aarhus from https://huggingface.co/chcaa . Please cite: https://aclanthology.org/2023.latechclfl-1.14
+⸖ ``LatinEmbeddingsProcess`` using word2vec model by University of Oslo from http://vectors.nlpl.eu/ . Please cite: https://aclanthology.org/W17-0237/
+
+⸎ To suppress these messages, instantiate ``NLP()`` with ``suppress_banner=True``.
+Warning: Could not set max_length: 'list' object has no attribute 'items'
+CLTK initialized.
+
+Using base path: /home/amroknox/100-BC-to-AD-100-discriminators
+
+Loading 66 perfect discriminators...
+Loaded 1209 discriminative features
+
+No perfect discriminator bundles found.
+
+Loading Paul's letters as aggregate corpus...
+  Processing 1 Corinthians.txt...
+    Lemmatizing 6812 words from Paul/1 Corinthians.txt...
+    Lemmatization complete for Paul/1 Corinthians.txt
+  Completed 1 Corinthians.txt: 6820 words
+
+  Processing 1 Thessalonians.txt...
+    Lemmatizing 1473 words from Paul/1 Thessalonians.txt...
+    Lemmatization complete for Paul/1 Thessalonians.txt
+  Completed 1 Thessalonians.txt: 1474 words
+
+  Processing 1 Timothy.txt...
+    Lemmatizing 1591 words from Paul/1 Timothy.txt...
+    Lemmatization complete for Paul/1 Timothy.txt
+  Completed 1 Timothy.txt: 1591 words
+
+  Processing 2 Corinthians.txt...
+    Lemmatizing 4473 words from Paul/2 Corinthians.txt...
+    Lemmatization complete for Paul/2 Corinthians.txt
+  Completed 2 Corinthians.txt: 4482 words
+
+  Processing 2 Thessalonians.txt...
+    Lemmatizing 820 words from Paul/2 Thessalonians.txt...
+    Lemmatization complete for Paul/2 Thessalonians.txt
+  Completed 2 Thessalonians.txt: 820 words
+
+  Processing 2 Timothy.txt...
+    Lemmatizing 1235 words from Paul/2 Timothy.txt...
+    Lemmatization complete for Paul/2 Timothy.txt
+  Completed 2 Timothy.txt: 1235 words
+
+  Processing Colossians.txt...
+    Lemmatizing 1580 words from Paul/Colossians.txt...
+    Lemmatization complete for Paul/Colossians.txt
+  Completed Colossians.txt: 1580 words
+
+  Processing Ephesians.txt...
+    Lemmatizing 2416 words from Paul/Ephesians.txt...
+    Lemmatization complete for Paul/Ephesians.txt
+  Completed Ephesians.txt: 2417 words
+
+  Processing Galatians.txt...
+    Lemmatizing 2226 words from Paul/Galatians.txt...
+    Lemmatization complete for Paul/Galatians.txt
+  Completed Galatians.txt: 2228 words
+
+  Processing Hebrews.txt...
+    Lemmatizing 4935 words from Paul/Hebrews.txt...
+    Lemmatization complete for Paul/Hebrews.txt
+  Completed Hebrews.txt: 4936 words
+
+  Processing Philemon.txt...
+    Lemmatizing 334 words from Paul/Philemon.txt...
+    Lemmatization complete for Paul/Philemon.txt
+  Completed Philemon.txt: 334 words
+
+  Processing Philippians.txt...
+    Lemmatizing 1626 words from Paul/Philippians.txt...
+    Lemmatization complete for Paul/Philippians.txt
+  Completed Philippians.txt: 1628 words
+
+  Processing Romans.txt...
+    Lemmatizing 7055 words from Paul/Romans.txt...
+    Lemmatization complete for Paul/Romans.txt
+  Completed Romans.txt: 7057 words
+
+  Processing Titus.txt...
+    Lemmatizing 659 words from Paul/Titus.txt...
+    Lemmatization complete for Paul/Titus.txt
+  Completed Titus.txt: 659 words
+
+✓ Paul aggregate corpus: 37,261 words from 14 letters
+
+Loading Plato's works as aggregate corpus...
+  Processing Alcibiades 1
+.txt...
+    Lemmatizing 11171 words from Plato/Alcibiades 1
+.txt...
+    Lemmatization complete for Plato/Alcibiades 1
+.txt
+  Completed Alcibiades 1
+.txt: 11179 words
+
+  Processing Alcibiades 2
+.txt...
+    Lemmatizing 4355 words from Plato/Alcibiades 2
+.txt...
+    Lemmatization complete for Plato/Alcibiades 2
+.txt
+  Completed Alcibiades 2
+.txt: 4360 words
+
+  Processing Apology.txt...
+    Lemmatizing 8710 words from Plato/Apology.txt...
+    Lemmatization complete for Plato/Apology.txt
+  Completed Apology.txt: 8717 words
+
+  Processing Charmides.txt...
+    Lemmatizing 8303 words from Plato/Charmides.txt...
+    Lemmatization complete for Plato/Charmides.txt
+  Completed Charmides.txt: 8317 words
+
+  Processing Cleitophon.txt...
+    Lemmatizing 1554 words from Plato/Cleitophon.txt...
+    Lemmatization complete for Plato/Cleitophon.txt
+  Completed Cleitophon.txt: 1558 words
+
+  Processing Cratylus.txt...
+    Lemmatizing 18998 words from Plato/Cratylus.txt...
+    Lemmatization complete for Plato/Cratylus.txt
+  Completed Cratylus.txt: 19022 words
+
+  Processing Critias.txt...
+    Lemmatizing 4962 words from Plato/Critias.txt...
+    Lemmatization complete for Plato/Critias.txt
+  Completed Critias.txt: 4964 words
+
+  Processing Crito.txt...
+    Lemmatizing 4272 words from Plato/Crito.txt...
+    Lemmatization complete for Plato/Crito.txt
+  Completed Crito.txt: 4275 words
+
+  Processing Definitions.txt...
+    Lemmatizing 1728 words from Plato/Definitions.txt...
+    Lemmatization complete for Plato/Definitions.txt
+  Completed Definitions.txt: 1729 words
+
+  Processing Epinomis
+.txt...
+    Lemmatizing 6331 words from Plato/Epinomis
+.txt...
+    Lemmatization complete for Plato/Epinomis
+.txt
+  Completed Epinomis
+.txt: 6335 words
+
+  Processing Epistles.txt...
+    Lemmatizing 16896 words from Plato/Epistles.txt...
+    Lemmatization complete for Plato/Epistles.txt
+  Completed Epistles.txt: 16909 words
+
+  Processing Euthydemus.txt...
+    Lemmatizing 12541 words from Plato/Euthydemus.txt...
+    Lemmatization complete for Plato/Euthydemus.txt
+  Completed Euthydemus.txt: 12562 words
+
+  Processing Euthyphro.txt...
+    Lemmatizing 5403 words from Plato/Euthyphro.txt...
+    Lemmatization complete for Plato/Euthyphro.txt
+  Completed Euthyphro.txt: 5406 words
+
+  Processing Gorgias.txt...
+    Lemmatizing 27333 words from Plato/Gorgias.txt...
+    Lemmatization complete for Plato/Gorgias.txt
+  Completed Gorgias.txt: 27349 words
+
+  Processing Hipparchus.txt...
+    Lemmatizing 2398 words from Plato/Hipparchus.txt...
+    Lemmatization complete for Plato/Hipparchus.txt
+  Completed Hipparchus.txt: 2401 words
+
+  Processing Hippias Major
+.txt...
+    Lemmatizing 8796 words from Plato/Hippias Major
+.txt...
+    Lemmatization complete for Plato/Hippias Major
+.txt
+  Completed Hippias Major
+.txt: 8804 words
+
+  Processing Hippias Minor
+.txt...
+    Lemmatizing 4407 words from Plato/Hippias Minor
+.txt...
+    Lemmatization complete for Plato/Hippias Minor
+.txt
+  Completed Hippias Minor
+.txt: 4411 words
+
+  Processing Ion.txt...
+    Lemmatizing 4022 words from Plato/Ion.txt...
+    Lemmatization complete for Plato/Ion.txt
+  Completed Ion.txt: 4022 words
+
+  Processing Laches.txt...
+    Lemmatizing 7924 words from Plato/Laches.txt...
+    Lemmatization complete for Plato/Laches.txt
+  Completed Laches.txt: 7938 words
+
+  Processing Laws.txt...
+    Lemmatizing 104807 words from Plato/Laws.txt...
+    Lemmatization complete for Plato/Laws.txt
+  Completed Laws.txt: 104844 words
+
+  Processing Lovers.txt...
+    Lemmatizing 2387 words from Plato/Lovers.txt...
+    Lemmatization complete for Plato/Lovers.txt
+  Completed Lovers.txt: 2393 words
+
+  Processing Lysis.txt...
+    Lemmatizing 6937 words from Plato/Lysis.txt...
+    Lemmatization complete for Plato/Lysis.txt
+  Completed Lysis.txt: 6952 words
+
+  Processing Menexenus.txt...
+    Lemmatizing 4847 words from Plato/Menexenus.txt...
+    Lemmatization complete for Plato/Menexenus.txt
+  Completed Menexenus.txt: 4848 words
+
+  Processing Meno.txt...
+    Lemmatizing 10246 words from Plato/Meno.txt...
+    Lemmatization complete for Plato/Meno.txt
+  Completed Meno.txt: 10252 words
+
+  Processing Minos.txt...
+    Lemmatizing 3017 words from Plato/Minos.txt...
+    Lemmatization complete for Plato/Minos.txt
+  Completed Minos.txt: 3018 words
+
+  Processing Parmenides.txt...
+    Lemmatizing 15254 words from Plato/Parmenides.txt...
+    Lemmatization complete for Plato/Parmenides.txt
+  Completed Parmenides.txt: 15315 words
+
+  Processing Phaedo.txt...
+    Lemmatizing 22449 words from Plato/Phaedo.txt...
+    Lemmatization complete for Plato/Phaedo.txt
+  Completed Phaedo.txt: 22513 words
+
+  Processing Phaedrus.txt...
+    Lemmatizing 16992 words from Plato/Phaedrus.txt...
+    Lemmatization complete for Plato/Phaedrus.txt
+  Completed Phaedrus.txt: 17004 words
+
+  Processing Philebus.txt...
+    Lemmatizing 18845 words from Plato/Philebus.txt...
+    Lemmatization complete for Plato/Philebus.txt
+  Completed Philebus.txt: 18854 words
+
+  Processing Protagoras.txt...
+    Lemmatizing 17551 words from Plato/Protagoras.txt...
+    Lemmatization complete for Plato/Protagoras.txt
+  Completed Protagoras.txt: 17569 words
+
+  Processing Republic.txt...
+    Lemmatizing 88141 words from Plato/Republic.txt...
+    Lemmatization complete for Plato/Republic.txt
+  Completed Republic.txt: 88199 words
+
+  Processing Sophist.txt...
+    Lemmatizing 17211 words from Plato/Sophist.txt...
+    Lemmatization complete for Plato/Sophist.txt
+  Completed Sophist.txt: 17248 words
+
+  Processing Statesman.txt...
+    Lemmatizing 18312 words from Plato/Statesman.txt...
+    Lemmatization complete for Plato/Statesman.txt
+  Completed Statesman.txt: 18326 words
+
+  Processing Symposium.txt...
+    Lemmatizing 17272 words from Plato/Symposium.txt...
+    Lemmatization complete for Plato/Symposium.txt
+  Completed Symposium.txt: 17285 words
+
+  Processing Theaetetus.txt...
+    Lemmatizing 23525 words from Plato/Theaetetus.txt...
+    Lemmatization complete for Plato/Theaetetus.txt
+  Completed Theaetetus.txt: 23543 words
+
+  Processing Theages.txt...
+    Lemmatizing 3590 words from Plato/Theages.txt...
+    Lemmatization complete for Plato/Theages.txt
+  Completed Theages.txt: 3593 words
+
+  Processing Timaeus.txt...
+    Lemmatizing 23756 words from Plato/Timaeus.txt...
+    Lemmatization complete for Plato/Timaeus.txt
+  Completed Timaeus.txt: 23784 words
+
+✓ Plato aggregate corpus: 575,798 words from 37 works
+
+Extracting all discriminative features for Paul...
+✓ Extracted 1179 features for Paul
+
+Extracting all discriminative features for Plato...
+✓ Extracted 1179 features for Plato
+
+Comparing Paul vs Plato on discriminative features...
+================================================================================
+
+                 STRONGLY SEPARATED FEATURES (>20% difference)                  
+================================================================================
+Found 858 features showing strong separation
+
+1. particle_δη_freq (morphological)
+   Paul:  0.000027
+   Plato: 0.007874
+   Difference: 99.7%
+
+2. δ (word_frequencies)
+   Paul:  0.000027
+   Plato: 0.006679
+   Difference: 99.6%
+
+3. εῖσ (char_3grams)
+   Paul:  0.000006
+   Plato: 0.000298
+   Difference: 98.0%
+
+4. ους (char_3grams)
+   Paul:  0.000006
+   Plato: 0.000244
+   Difference: 97.5%
+
+5. θαι (char_3grams)
+   Paul:  0.000012
+   Plato: 0.000471
+   Difference: 97.4%
+
+6. όμεν (char_4grams)
+   Paul:  0.000012
+   Plato: 0.000468
+   Difference: 97.4%
+
+7. ζε (char_2grams)
+   Paul:  0.000006
+   Plato: 0.000196
+   Difference: 96.9%
+
+8. μεν (char_3grams)
+   Paul:  0.000048
+   Plato: 0.001565
+   Difference: 96.9%
+
+9. όμε (char_3grams)
+   Paul:  0.000024
+   Plato: 0.000610
+   Difference: 96.0%
+
+10. τες (char_3grams)
+   Paul:  0.000030
+   Plato: 0.000748
+   Difference: 96.0%
+
+11. μενο (char_4grams)
+   Paul:  0.000036
+   Plato: 0.000762
+   Difference: 95.2%
+
+12. ες (char_2grams)
+   Paul:  0.000042
+   Plato: 0.000879
+   Difference: 95.2%
+
+13. ενος (char_4grams)
+   Paul:  0.000024
+   Plato: 0.000449
+   Difference: 94.6%
+
+14. δή (word_frequencies)
+   Paul:  0.000127
+   Plato: 0.002282
+   Difference: 94.4%
+
+15. δή (char_2grams)
+   Paul:  0.000127
+   Plato: 0.002282
+   Difference: 94.4%
+
+16. των (char_3grams)
+   Paul:  0.000024
+   Plato: 0.000424
+   Difference: 94.3%
+
+17. ῖσ (char_2grams)
+   Paul:  0.000018
+   Plato: 0.000315
+   Difference: 94.2%
+
+18. ὁπό (char_3grams)
+   Paul:  0.000030
+   Plato: 0.000502
+   Difference: 94.0%
+
+19. θεῖ (char_3grams)
+   Paul:  0.000012
+   Plato: 0.000168
+   Difference: 92.8%
+
+20. οῖ (char_2grams)
+   Paul:  0.000036
+   Plato: 0.000493
+   Difference: 92.6%
+
+... and 838 more separated features
+
+
+                     OVERLAPPING FEATURES (<20% difference)                     
+================================================================================
+Found 351 features showing overlap
+
+1. κο (char_2grams)
+   Paul:  0.002495
+   Plato: 0.002495
+   Difference: 0.0%
+
+2. ιέω (char_3grams)
+   Paul:  0.000696
+   Plato: 0.000696
+   Difference: 0.1%
+
+3. ἔχω (char_3grams)
+   Paul:  0.005368
+   Plato: 0.005372
+   Difference: 0.1%
+
+4. ἔχω (word_frequencies)
+   Paul:  0.005368
+   Plato: 0.005372
+   Difference: 0.1%
+
+5. ςἔχω (char_4grams)
+   Paul:  0.000527
+   Plato: 0.000528
+   Difference: 0.1%
+
+6. ωπα (char_3grams)
+   Paul:  0.000188
+   Plato: 0.000187
+   Difference: 0.3%
+
+7. std_length (word_lengths)
+   Paul:  2.577774
+   Plato: 2.587702
+   Difference: 0.4%
+
+8. οςὁ (char_3grams)
+   Paul:  0.002289
+   Plato: 0.002280
+   Difference: 0.4%
+
+9. ωσ (char_2grams)
+   Paul:  0.001084
+   Plato: 0.001089
+   Difference: 0.5%
+
+10. νή (char_2grams)
+   Paul:  0.001381
+   Plato: 0.001372
+   Difference: 0.6%
+
+
+================================================================================
+                                    SUMMARY                                     
+================================================================================
+Total discriminative features compared: 1209
+Features showing strong separation (>20%): 858
+Features showing overlap (<20%): 351
+Separation rate: 71.0%
+
+================================================================================
+CONCLUSION: Paul and Plato are MODERATELY SEPARATED by these discriminators ~
+================================================================================
+
+Detailed results saved to: /home/amroknox/100-BC-to-AD-100-discriminators/paul_vs_plato_results.json
+
+No perfect discriminator bundles available for Paul vs Plato evaluation.
+
+Analysis complete!
+
+=== extract_all_author_features ===
+Initializing CLTK for Greek lemmatization...
+‎𐤀 CLTK version '1.5.0'. When using the CLTK in research, please cite: https://aclanthology.org/2021.acl-demo.3/
+
+Pipeline for language 'Ancient Greek' (ISO: 'grc'): `GreekNormalizeProcess`, `GreekSpacyProcess`, `GreekEmbeddingsProcess`, `StopsProcess`.
+
+⸖ ``GreekSpacyProcess`` using OdyCy model by Center for Humanities Computing Aarhus from https://huggingface.co/chcaa . Please cite: https://aclanthology.org/2023.latechclfl-1.14
+⸖ ``LatinEmbeddingsProcess`` using word2vec model by University of Oslo from http://vectors.nlpl.eu/ . Please cite: https://aclanthology.org/W17-0237/
+
+⸎ To suppress these messages, instantiate ``NLP()`` with ``suppress_banner=True``.
+Warning: Could not set max_length: 'list' object has no attribute 'items'
+CLTK initialized.
+
+Using base path: /home/amroknox/100-BC-to-AD-100-discriminators
+
+Using 1209 discriminative features
+================================================================================
+EXTRACTING FEATURES FOR ALL AUTHORS
+================================================================================
+
+
+Processing author: .git
+--------------------------------------------------------------------------------
+✗ .git: Only 0 words (< 1000)
+
+
+Processing author: Adamantius
+--------------------------------------------------------------------------------
+  Reading Physiognomonica epitome Matritensis.txt...
+    Lemmatizing 3518 words from Adamantius/Physiognomonica epitome Matritensis.txt...
+    Lemmatization complete for Adamantius/Physiognomonica epitome Matritensis.txt
+  ✓ Physiognomonica epitome Matritensis.txt: 3519 words
+
+  Reading Physiognomonica.txt...
+    Lemmatizing 8084 words from Adamantius/Physiognomonica.txt...
+    Lemmatization complete for Adamantius/Physiognomonica.txt
+  ✓ Physiognomonica.txt: 8086 words
+
+Extracting features for Adamantius (11,605 words)...
+✓ Adamantius: 1179 features extracted
+
+
+Processing author: Aelius Theon
+--------------------------------------------------------------------------------
+  Reading Progymnasmata.txt...
+    Lemmatizing 11514 words from Aelius Theon/Progymnasmata.txt...
+    Lemmatization complete for Aelius Theon/Progymnasmata.txt
+  ✓ Progymnasmata.txt: 11537 words
+
+Extracting features for Aelius Theon (11,537 words)...
+✓ Aelius Theon: 1179 features extracted
+
+
+Processing author: Anubio
+--------------------------------------------------------------------------------
+  Reading Fragmenta.txt...
+    Lemmatizing 84 words from Anubio/Fragmenta.txt...
+    Lemmatization complete for Anubio/Fragmenta.txt
+  ✓ Fragmenta.txt: 84 words
+
+✗ Anubio: Only 84 words (< 1000)
+
+
+Processing author: Aristonicus of Alexandria
+--------------------------------------------------------------------------------
+  Reading On the critical signs of the Odyssey.txt...
+    Lemmatizing 16961 words from Aristonicus of Alexandria/On the critical signs of the Odyssey.txt...
+    Lemmatization complete for Aristonicus of Alexandria/On the critical signs of the Odyssey.txt
+  ✓ On the critical signs of the Odyssey.txt: 16964 words
+
+Extracting features for Aristonicus of Alexandria (16,964 words)...
+✓ Aristonicus of Alexandria: 1179 features extracted
+
+
+Processing author: Arius Didymus
+--------------------------------------------------------------------------------
+  Reading Epitome of On Sects.txt...
+    Lemmatizing 20855 words from Arius Didymus/Epitome of On Sects.txt...
+    Lemmatization complete for Arius Didymus/Epitome of On Sects.txt
+  ✓ Epitome of On Sects.txt: 20861 words
+
+Extracting features for Arius Didymus (20,861 words)...
+✓ Arius Didymus: 1179 features extracted
+
+
+Processing author: Asclepiodotus Tacticus
+--------------------------------------------------------------------------------
+  Reading Tactics.txt...
+    Lemmatizing 6655 words from Asclepiodotus Tacticus/Tactics.txt...
+    Lemmatization complete for Asclepiodotus Tacticus/Tactics.txt
+  ✓ Tactics.txt: 6658 words
+
+Extracting features for Asclepiodotus Tacticus (6,658 words)...
+✓ Asclepiodotus Tacticus: 1179 features extracted
+
+
+Processing author: Bion of Phlossa
+--------------------------------------------------------------------------------
+  Reading Fragments.txt...
+    Lemmatizing 863 words from Bion of Phlossa/Fragments.txt...
+    Lemmatization complete for Bion of Phlossa/Fragments.txt
+  ✓ Fragments.txt: 867 words
+
+  Reading Lament for Adonis.txt...
+    Lemmatizing 719 words from Bion of Phlossa/Lament for Adonis.txt...
+    Lemmatization complete for Bion of Phlossa/Lament for Adonis.txt
+  ✓ Lament for Adonis.txt: 720 words
+
+  Reading Wedding Song of Achilles and Deidamia.txt...
+    Lemmatizing 232 words from Bion of Phlossa/Wedding Song of Achilles and Deidamia.txt...
+    Lemmatization complete for Bion of Phlossa/Wedding Song of Achilles and Deidamia.txt
+  ✓ Wedding Song of Achilles and Deidamia.txt: 232 words
+
+Extracting features for Bion of Phlossa (1,819 words)...
+✓ Bion of Phlossa: 1179 features extracted
+
+
+Processing author: Brutus
+--------------------------------------------------------------------------------
+  Reading Epistulae.txt...
+    Lemmatizing 3871 words from Brutus/Epistulae.txt...
+    Lemmatization complete for Brutus/Epistulae.txt
+  ✓ Epistulae.txt: 3871 words
+
+Extracting features for Brutus (3,871 words)...
+✓ Brutus: 1179 features extracted
+
+
+Processing author: Cebes
+--------------------------------------------------------------------------------
+  Reading Tabula.txt...
+    Lemmatizing 4719 words from Cebes/Tabula.txt...
+    Lemmatization complete for Cebes/Tabula.txt
+  ✓ Tabula.txt: 4720 words
+
+Extracting features for Cebes (4,720 words)...
+✓ Cebes: 1179 features extracted
+
+
+Processing author: Chariton
+--------------------------------------------------------------------------------
+  Reading Chaereas and Callirhoë.txt...
+    Lemmatizing 34844 words from Chariton/Chaereas and Callirhoë.txt...
+    Lemmatization complete for Chariton/Chaereas and Callirhoë.txt
+  ✓ Chaereas and Callirhoë.txt: 34892 words
+
+  Reading On the sublime.txt...
+    Lemmatizing 12682 words from Chariton/On the sublime.txt...
+    Lemmatization complete for Chariton/On the sublime.txt
+  ✓ On the sublime.txt: 12721 words
+
+Extracting features for Chariton (47,613 words)...
+✓ Chariton: 1179 features extracted
+
+
+Processing author: Chion of Heraclea
+--------------------------------------------------------------------------------
+  Reading Letters.txt...
+    Lemmatizing 4797 words from Chion of Heraclea/Letters.txt...
+    Lemmatization complete for Chion of Heraclea/Letters.txt
+  ✓ Letters.txt: 4808 words
+
+Extracting features for Chion of Heraclea (4,808 words)...
+✓ Chion of Heraclea: 1179 features extracted
+
+
+Processing author: Clement of Rome
+--------------------------------------------------------------------------------
+  Reading Epistle of Clement to James.txt...
+    Lemmatizing 2508 words from Clement of Rome/Epistle of Clement to James.txt...
+    Lemmatization complete for Clement of Rome/Epistle of Clement to James.txt
+  ✓ Epistle of Clement to James.txt: 2531 words
+
+  Reading Epistle of Peter to James.txt...
+    Lemmatizing 490 words from Clement of Rome/Epistle of Peter to James.txt...
+    Lemmatization complete for Clement of Rome/Epistle of Peter to James.txt
+  ✓ Epistle of Peter to James.txt: 501 words
+
+  Reading First Epistle of Clement.txt...
+    Lemmatizing 9830 words from Clement of Rome/First Epistle of Clement.txt...
+    Lemmatization complete for Clement of Rome/First Epistle of Clement.txt
+  ✓ First Epistle of Clement.txt: 9834 words
+
+  Reading Second Epistle of Clement.txt...
+    Lemmatizing 3013 words from Clement of Rome/Second Epistle of Clement.txt...
+    Lemmatization complete for Clement of Rome/Second Epistle of Clement.txt
+  ✓ Second Epistle of Clement.txt: 3013 words
+
+Extracting features for Clement of Rome (15,879 words)...
+✓ Clement of Rome: 1179 features extracted
+
+
+Processing author: Comarius
+--------------------------------------------------------------------------------
+  Reading The Philosopher's Stone.txt...
+    Lemmatizing 2312 words from Comarius/The Philosopher's Stone.txt...
+    Lemmatization complete for Comarius/The Philosopher's Stone.txt
+  ✓ The Philosopher's Stone.txt: 2319 words
+
+Extracting features for Comarius (2,319 words)...
+✓ Comarius: 1179 features extracted
+
+
+Processing author: Crateuas
+--------------------------------------------------------------------------------
+  Reading Fragmenta.txt...
+    Lemmatizing 504 words from Crateuas/Fragmenta.txt...
+    Lemmatization complete for Crateuas/Fragmenta.txt
+  ✓ Fragmenta.txt: 508 words
+
+✗ Crateuas: Only 508 words (< 1000)
+
+
+Processing author: Didymus Chalcenterus
+--------------------------------------------------------------------------------
+  Reading On all types of marble and wood.txt...
+    Lemmatizing 1311 words from Didymus Chalcenterus/On all types of marble and wood.txt...
+    Lemmatization complete for Didymus Chalcenterus/On all types of marble and wood.txt
+  ✓ On all types of marble and wood.txt: 1474 words
+
+Extracting features for Didymus Chalcenterus (1,474 words)...
+✓ Didymus Chalcenterus: 1179 features extracted
+
+
+Processing author: Dionysius of Halicarnassus
+--------------------------------------------------------------------------------
+  Reading Dinarchus.txt...
+    Lemmatizing 4211 words from Dionysius of Halicarnassus/Dinarchus.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Dinarchus.txt
+  ✓ Dinarchus.txt: 4214 words
+
+  Reading Isaeus.txt...
+    Lemmatizing 5337 words from Dionysius of Halicarnassus/Isaeus.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Isaeus.txt
+  ✓ Isaeus.txt: 5339 words
+
+  Reading Isocrates.txt...
+    Lemmatizing 6404 words from Dionysius of Halicarnassus/Isocrates.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Isocrates.txt
+  ✓ Isocrates.txt: 6409 words
+
+  Reading Letter 1 to Ammaeus.txt...
+    Lemmatizing 3416 words from Dionysius of Halicarnassus/Letter 1 to Ammaeus.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Letter 1 to Ammaeus.txt
+  ✓ Letter 1 to Ammaeus.txt: 3417 words
+
+  Reading Letter to Gn. Pompeius.txt...
+    Lemmatizing 4339 words from Dionysius of Halicarnassus/Letter to Gn. Pompeius.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Letter to Gn. Pompeius.txt
+  ✓ Letter to Gn. Pompeius.txt: 4348 words
+
+  Reading Lysias.txt...
+    Lemmatizing 7760 words from Dionysius of Halicarnassus/Lysias.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Lysias.txt
+  ✓ Lysias.txt: 7763 words
+
+  Reading On Imitation.txt...
+    Lemmatizing 2058 words from Dionysius of Halicarnassus/On Imitation.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/On Imitation.txt
+  ✓ On Imitation.txt: 2058 words
+
+  Reading On the Characteristics of Thycidides' Style.txt...
+    Lemmatizing 2612 words from Dionysius of Halicarnassus/On the Characteristics of Thycidides' Style.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/On the Characteristics of Thycidides' Style.txt
+  ✓ On the Characteristics of Thycidides' Style.txt: 2613 words
+
+  Reading On the Style of Demosthenes.txt...
+    Lemmatizing 22004 words from Dionysius of Halicarnassus/On the Style of Demosthenes.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/On the Style of Demosthenes.txt
+  ✓ On the Style of Demosthenes.txt: 22047 words
+
+  Reading Roman Antiquities.txt...
+    Lemmatizing 284318 words from Dionysius of Halicarnassus/Roman Antiquities.txt (chunking large text: 1820860 chars)...
+    Lemmatization complete for Dionysius of Halicarnassus/Roman Antiquities.txt
+  ✓ Roman Antiquities.txt: 284444 words
+
+  Reading The Ancient Orators.txt...
+    Lemmatizing 878 words from Dionysius of Halicarnassus/The Ancient Orators.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/The Ancient Orators.txt
+  ✓ The Ancient Orators.txt: 878 words
+
+  Reading The Arrangement of Words.txt...
+    Lemmatizing 20854 words from Dionysius of Halicarnassus/The Arrangement of Words.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/The Arrangement of Words.txt
+  ✓ The Arrangement of Words.txt: 20869 words
+
+  Reading The Art of Rhetoric.txt...
+    Lemmatizing 22879 words from Dionysius of Halicarnassus/The Art of Rhetoric.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/The Art of Rhetoric.txt
+  ✓ The Art of Rhetoric.txt: 22882 words
+
+  Reading Thucydides.txt...
+    Lemmatizing 16870 words from Dionysius of Halicarnassus/Thucydides.txt...
+    Lemmatization complete for Dionysius of Halicarnassus/Thucydides.txt
+  ✓ Thucydides.txt: 16874 words
+
+Extracting features for Dionysius of Halicarnassus (404,155 words)...
+✓ Dionysius of Halicarnassus: 1179 features extracted
+
+
+Processing author: Dorotheus of Sidon
+--------------------------------------------------------------------------------
+  Reading Fragmenta alia antiqua.txt...
+    Lemmatizing 689 words from Dorotheus of Sidon/Fragmenta alia antiqua.txt...
+    Lemmatization complete for Dorotheus of Sidon/Fragmenta alia antiqua.txt
+  ✓ Fragmenta alia antiqua.txt: 691 words
+
+✗ Dorotheus of Sidon: Only 691 words (< 1000)
+
+
+Processing author: Flavius Josephus
+--------------------------------------------------------------------------------
+  Reading Against Apion.txt...
+    Lemmatizing 20514 words from Flavius Josephus/Against Apion.txt...
+    Lemmatization complete for Flavius Josephus/Against Apion.txt
+  ✓ Against Apion.txt: 20534 words
+
+  Reading Jewish Antiquitites.txt...
+    Lemmatizing 305805 words from Flavius Josephus/Jewish Antiquitites.txt (chunking large text: 1956516 chars)...
+    Lemmatization complete for Flavius Josephus/Jewish Antiquitites.txt
+  ✓ Jewish Antiquitites.txt: 305955 words
+
+  Reading Life of Josephus.txt...
+    Lemmatizing 15783 words from Flavius Josephus/Life of Josephus.txt...
+    Lemmatization complete for Flavius Josephus/Life of Josephus.txt
+  ✓ Life of Josephus.txt: 15810 words
+
+  Reading The Jewish War.txt...
+    Lemmatizing 125274 words from Flavius Josephus/The Jewish War.txt...
+    Lemmatization complete for Flavius Josephus/The Jewish War.txt
+  ✓ The Jewish War.txt: 125351 words
+
+Extracting features for Flavius Josephus (467,650 words)...
+✓ Flavius Josephus: 1179 features extracted
+
+
+Processing author: GCP Results
+--------------------------------------------------------------------------------
+  Reading CLT_terminal_output.txt...
+    Lemmatizing 15 words from GCP Results/CLT_terminal_output.txt...
+    Lemmatization complete for GCP Results/CLT_terminal_output.txt
+  ✓ CLT_terminal_output.txt: 15 words
+
+  Reading all_models_summary.txt...
+    Lemmatizing 0 words from GCP Results/all_models_summary.txt...
+    Lemmatization complete for GCP Results/all_models_summary.txt
+  Reading cloud_terminal_output.txt...
+    Lemmatizing 38 words from GCP Results/cloud_terminal_output.txt...
+    Lemmatization complete for GCP Results/cloud_terminal_output.txt
+  ✓ cloud_terminal_output.txt: 38 words
+
+  Reading paul_variance_output.txt...
+    Lemmatizing 34 words from GCP Results/paul_variance_output.txt...
+    Lemmatization complete for GCP Results/paul_variance_output.txt
+  ✓ paul_variance_output.txt: 34 words
+
+✗ GCP Results: Only 87 words (< 1000)
+
+
+Processing author: Geminus
+--------------------------------------------------------------------------------
+  Reading Introduction to the Phenomena.txt...
+    Lemmatizing 20607 words from Geminus/Introduction to the Phenomena.txt...
+    Lemmatization complete for Geminus/Introduction to the Phenomena.txt
+  ✓ Introduction to the Phenomena.txt: 20607 words
+
+Extracting features for Geminus (20,607 words)...
+✓ Geminus: 1179 features extracted
+
+
+Processing author: Heron of Alexandria
+--------------------------------------------------------------------------------
+  Reading Automata.txt...
+    Lemmatizing 9162 words from Heron of Alexandria/Automata.txt...
+    Lemmatization complete for Heron of Alexandria/Automata.txt
+  ✓ Automata.txt: 9167 words
+
+  Reading Belopoeica.txt...
+    Lemmatizing 5326 words from Heron of Alexandria/Belopoeica.txt...
+    Lemmatization complete for Heron of Alexandria/Belopoeica.txt
+  ✓ Belopoeica.txt: 5329 words
+
+  Reading Catoptrica.txt...
+    Lemmatizing 492 words from Heron of Alexandria/Catoptrica.txt...
+    Lemmatization complete for Heron of Alexandria/Catoptrica.txt
+  ✓ Catoptrica.txt: 492 words
+
+  Reading Fragmenta Heroniana.txt...
+    Lemmatizing 2914 words from Heron of Alexandria/Fragmenta Heroniana.txt...
+    Lemmatization complete for Heron of Alexandria/Fragmenta Heroniana.txt
+  ✓ Fragmenta Heroniana.txt: 3016 words
+
+  Reading Geodaesia.txt...
+    Lemmatizing 4791 words from Heron of Alexandria/Geodaesia.txt...
+    Lemmatization complete for Heron of Alexandria/Geodaesia.txt
+  ✓ Geodaesia.txt: 4867 words
+
+  Reading Liber geeponicus.txt...
+    Lemmatizing 6192 words from Heron of Alexandria/Liber geeponicus.txt...
+    Lemmatization complete for Heron of Alexandria/Liber geeponicus.txt
+  ✓ Liber geeponicus.txt: 6692 words
+
+  Reading Mechanics.txt...
+    Lemmatizing 4380 words from Heron of Alexandria/Mechanics.txt...
+    Lemmatization complete for Heron of Alexandria/Mechanics.txt
+  ✓ Mechanics.txt: 4395 words
+
+  Reading Mensuration.txt...
+    Lemmatizing 5011 words from Heron of Alexandria/Mensuration.txt...
+    Lemmatization complete for Heron of Alexandria/Mensuration.txt
+  ✓ Mensuration.txt: 5189 words
+
+  Reading Metrica.txt...
+    Lemmatizing 19784 words from Heron of Alexandria/Metrica.txt...
+    Lemmatization complete for Heron of Alexandria/Metrica.txt
+  ✓ Metrica.txt: 19859 words
+
+  Reading On the Dioptra.txt...
+    Lemmatizing 12904 words from Heron of Alexandria/On the Dioptra.txt...
+    Lemmatization complete for Heron of Alexandria/On the Dioptra.txt
+  ✓ On the Dioptra.txt: 12927 words
+
+  Reading Stereometrica.txt...
+    Lemmatizing 17384 words from Heron of Alexandria/Stereometrica.txt...
+    Lemmatization complete for Heron of Alexandria/Stereometrica.txt
+  ✓ Stereometrica.txt: 17795 words
+
+  Reading The Pneumatics.txt...
+    Lemmatizing 22334 words from Heron of Alexandria/The Pneumatics.txt...
+    Lemmatization complete for Heron of Alexandria/The Pneumatics.txt
+  ✓ The Pneumatics.txt: 22352 words
+
+Extracting features for Heron of Alexandria (112,080 words)...
+✓ Heron of Alexandria: 1179 features extracted
+
+
+Processing author: Isidorus of Charax
+--------------------------------------------------------------------------------
+  Reading The Parthian Stations.txt...
+    Lemmatizing 1221 words from Isidorus of Charax/The Parthian Stations.txt...
+    Lemmatization complete for Isidorus of Charax/The Parthian Stations.txt
+  ✓ The Parthian Stations.txt: 1311 words
+
+Extracting features for Isidorus of Charax (1,311 words)...
+✓ Isidorus of Charax: 1179 features extracted
+
+
+Processing author: Lesbonax
+--------------------------------------------------------------------------------
+  Reading Protrepticus A.txt...
+    Lemmatizing 1294 words from Lesbonax/Protrepticus A.txt...
+    Lemmatization complete for Lesbonax/Protrepticus A.txt
+  ✓ Protrepticus A.txt: 1295 words
+
+  Reading Protrepticus B.txt...
+    Lemmatizing 833 words from Lesbonax/Protrepticus B.txt...
+    Lemmatization complete for Lesbonax/Protrepticus B.txt
+  ✓ Protrepticus B.txt: 833 words
+
+Extracting features for Lesbonax (2,128 words)...
+✓ Lesbonax: 1179 features extracted
+
+
+Processing author: Longinus
+--------------------------------------------------------------------------------
+  Reading On the sublime.txt...
+    Lemmatizing 12682 words from Longinus/On the sublime.txt...
+    Lemmatization complete for Longinus/On the sublime.txt
+  ✓ On the sublime.txt: 12721 words
+
+Extracting features for Longinus (12,721 words)...
+✓ Longinus: 1179 features extracted
+
+
+Processing author: Mithridates IV of Pontus
+--------------------------------------------------------------------------------
+  Reading Letter of Mithridates to King Arsaces.txt...
+    Lemmatizing 333 words from Mithridates IV of Pontus/Letter of Mithridates to King Arsaces.txt...
+    Lemmatization complete for Mithridates IV of Pontus/Letter of Mithridates to King Arsaces.txt
+  ✓ Letter of Mithridates to King Arsaces.txt: 333 words
+
+✗ Mithridates IV of Pontus: Only 333 words (< 1000)
+
+
+Processing author: Musonius Rufus
+--------------------------------------------------------------------------------
+  Reading Discourses.txt...
+    Lemmatizing 15495 words from Musonius Rufus/Discourses.txt...
+    Lemmatization complete for Musonius Rufus/Discourses.txt
+  ✓ Discourses.txt: 15497 words
+
+  Reading Minor Fragments.txt...
+    Lemmatizing 1186 words from Musonius Rufus/Minor Fragments.txt...
+    Lemmatization complete for Musonius Rufus/Minor Fragments.txt
+  ✓ Minor Fragments.txt: 1193 words
+
+  Reading Spurious Letters.txt...
+    Lemmatizing 1326 words from Musonius Rufus/Spurious Letters.txt...
+    Lemmatization complete for Musonius Rufus/Spurious Letters.txt
+  ✓ Spurious Letters.txt: 1361 words
+
+Extracting features for Musonius Rufus (18,051 words)...
+✓ Musonius Rufus: 1179 features extracted
+
+
+Processing author: Onasander
+--------------------------------------------------------------------------------
+  Reading The General.txt...
+    Lemmatizing 12125 words from Onasander/The General.txt...
+    Lemmatization complete for Onasander/The General.txt
+  ✓ The General.txt: 12125 words
+
+Extracting features for Onasander (12,125 words)...
+✓ Onasander: 1179 features extracted
+
+
+Processing author: Parthenius of Nicaea
+--------------------------------------------------------------------------------
+  Reading Of the Sorrows of Love.txt...
+    Lemmatizing 6550 words from Parthenius of Nicaea/Of the Sorrows of Love.txt...
+    Lemmatization complete for Parthenius of Nicaea/Of the Sorrows of Love.txt
+  ✓ Of the Sorrows of Love.txt: 6554 words
+
+Extracting features for Parthenius of Nicaea (6,554 words)...
+✓ Parthenius of Nicaea: 1179 features extracted
+
+
+Processing author: Pedianus Discorides
+--------------------------------------------------------------------------------
+  Reading On Medical Material.txt...
+    Lemmatizing 94610 words from Pedianus Discorides/On Medical Material.txt...
+    Lemmatization complete for Pedianus Discorides/On Medical Material.txt
+  ✓ On Medical Material.txt: 95015 words
+
+  Reading On Simples.txt...
+    Lemmatizing 31130 words from Pedianus Discorides/On Simples.txt...
+    Lemmatization complete for Pedianus Discorides/On Simples.txt
+  ✓ On Simples.txt: 31130 words
+
+Extracting features for Pedianus Discorides (126,145 words)...
+✓ Pedianus Discorides: 1179 features extracted
+
+
+Processing author: Philo of Alexandria
+--------------------------------------------------------------------------------
+  Reading Allegorical Interpretation of Genesis.txt...
+    Lemmatizing 31542 words from Philo of Alexandria/Allegorical Interpretation of Genesis.txt...
+    Lemmatization complete for Philo of Alexandria/Allegorical Interpretation of Genesis.txt
+  ✓ Allegorical Interpretation of Genesis.txt: 31558 words
+
+  Reading Concerning Noah's Work as a Planter.txt...
+    Lemmatizing 8894 words from Philo of Alexandria/Concerning Noah's Work as a Planter.txt...
+    Lemmatization complete for Philo of Alexandria/Concerning Noah's Work as a Planter.txt
+  ✓ Concerning Noah's Work as a Planter.txt: 8904 words
+
+  Reading Every Good Man Is Free.txt...
+    Lemmatizing 7592 words from Philo of Alexandria/Every Good Man Is Free.txt...
+    Lemmatization complete for Philo of Alexandria/Every Good Man Is Free.txt
+  ✓ Every Good Man Is Free.txt: 7618 words
+
+  Reading Flaccus.txt...
+    Lemmatizing 8976 words from Philo of Alexandria/Flaccus.txt...
+    Lemmatization complete for Philo of Alexandria/Flaccus.txt
+  ✓ Flaccus.txt: 9008 words
+
+  Reading Moses 1 and 2.txt...
+    Lemmatizing 31349 words from Philo of Alexandria/Moses 1 and 2.txt...
+    Lemmatization complete for Philo of Alexandria/Moses 1 and 2.txt
+  ✓ Moses 1 and 2.txt: 31381 words
+
+  Reading On Abraham.txt...
+    Lemmatizing 13303 words from Philo of Alexandria/On Abraham.txt...
+    Lemmatization complete for Philo of Alexandria/On Abraham.txt
+  ✓ On Abraham.txt: 13321 words
+
+  Reading On Cherubim.txt...
+    Lemmatizing 7585 words from Philo of Alexandria/On Cherubim.txt...
+    Lemmatization complete for Philo of Alexandria/On Cherubim.txt
+  ✓ On Cherubim.txt: 7604 words
+
+  Reading On Dreams.txt...
+    Lemmatizing 25620 words from Philo of Alexandria/On Dreams.txt...
+    Lemmatization complete for Philo of Alexandria/On Dreams.txt
+  ✓ On Dreams.txt: 25655 words
+
+  Reading On Drunkenness.txt...
+    Lemmatizing 11496 words from Philo of Alexandria/On Drunkenness.txt...
+    Lemmatization complete for Philo of Alexandria/On Drunkenness.txt
+  ✓ On Drunkenness.txt: 11513 words
+
+  Reading On Flight and Finding.txt...
+    Lemmatizing 10796 words from Philo of Alexandria/On Flight and Finding.txt...
+    Lemmatization complete for Philo of Alexandria/On Flight and Finding.txt
+  ✓ On Flight and Finding.txt: 10829 words
+
+  Reading On Husbandry.txt...
+    Lemmatizing 8986 words from Philo of Alexandria/On Husbandry.txt...
+    Lemmatization complete for Philo of Alexandria/On Husbandry.txt
+  ✓ On Husbandry.txt: 8995 words
+
+  Reading On Joseph.txt...
+    Lemmatizing 12819 words from Philo of Alexandria/On Joseph.txt...
+    Lemmatization complete for Philo of Alexandria/On Joseph.txt
+  ✓ On Joseph.txt: 12849 words
+
+  Reading On Rewards and Punishments and Curses.txt...
+    Lemmatizing 9125 words from Philo of Alexandria/On Rewards and Punishments and Curses.txt...
+    Lemmatization complete for Philo of Alexandria/On Rewards and Punishments and Curses.txt
+  ✓ On Rewards and Punishments and Curses.txt: 9151 words
+
+  Reading On Sobriety.txt...
+    Lemmatizing 3574 words from Philo of Alexandria/On Sobriety.txt...
+    Lemmatization complete for Philo of Alexandria/On Sobriety.txt
+  ✓ On Sobriety.txt: 3575 words
+
+  Reading On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt...
+    Lemmatizing 9462 words from Philo of Alexandria/On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt...
+    Lemmatization complete for Philo of Alexandria/On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt
+  ✓ On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt: 9477 words
+
+  Reading On the Change of Names.txt...
+    Lemmatizing 12923 words from Philo of Alexandria/On the Change of Names.txt...
+    Lemmatization complete for Philo of Alexandria/On the Change of Names.txt
+  ✓ On the Change of Names.txt: 12973 words
+
+  Reading On the Completative Life or Suppliants.txt...
+    Lemmatizing 4602 words from Philo of Alexandria/On the Completative Life or Suppliants.txt...
+    Lemmatization complete for Philo of Alexandria/On the Completative Life or Suppliants.txt
+  ✓ On the Completative Life or Suppliants.txt: 4610 words
+
+  Reading On the Confusion of Tongues.txt...
+    Lemmatizing 10302 words from Philo of Alexandria/On the Confusion of Tongues.txt...
+    Lemmatization complete for Philo of Alexandria/On the Confusion of Tongues.txt
+  ✓ On the Confusion of Tongues.txt: 10328 words
+
+  Reading On the Creation of the World.txt...
+    Lemmatizing 13305 words from Philo of Alexandria/On the Creation of the World.txt...
+    Lemmatization complete for Philo of Alexandria/On the Creation of the World.txt
+  ✓ On the Creation of the World.txt: 13315 words
+
+  Reading On the Decalogue.txt...
+    Lemmatizing 8437 words from Philo of Alexandria/On the Decalogue.txt...
+    Lemmatization complete for Philo of Alexandria/On the Decalogue.txt
+  ✓ On the Decalogue.txt: 8455 words
+
+  Reading On the Embassy to Gaius.txt...
+    Lemmatizing 17412 words from Philo of Alexandria/On the Embassy to Gaius.txt...
+    Lemmatization complete for Philo of Alexandria/On the Embassy to Gaius.txt
+  ✓ On the Embassy to Gaius.txt: 17438 words
+
+  Reading On the Eternity of the World.txt...
+    Lemmatizing 9176 words from Philo of Alexandria/On the Eternity of the World.txt...
+    Lemmatization complete for Philo of Alexandria/On the Eternity of the World.txt
+  ✓ On the Eternity of the World.txt: 9240 words
+
+  Reading On the Giants.txt...
+    Lemmatizing 3244 words from Philo of Alexandria/On the Giants.txt...
+    Lemmatization complete for Philo of Alexandria/On the Giants.txt
+  ✓ On the Giants.txt: 3245 words
+
+  Reading On the Mating with the Preliminary Studies.txt...
+    Lemmatizing 8799 words from Philo of Alexandria/On the Mating with the Preliminary Studies.txt...
+    Lemmatization complete for Philo of Alexandria/On the Mating with the Preliminary Studies.txt
+  ✓ On the Mating with the Preliminary Studies.txt: 8813 words
+
+  Reading On the Migration af Abraham.txt...
+    Lemmatizing 12428 words from Philo of Alexandria/On the Migration af Abraham.txt...
+    Lemmatization complete for Philo of Alexandria/On the Migration af Abraham.txt
+  ✓ On the Migration af Abraham.txt: 12464 words
+
+  Reading On the Posteriority of Cain and His Exile.txt...
+    Lemmatizing 10935 words from Philo of Alexandria/On the Posteriority of Cain and His Exile.txt...
+    Lemmatization complete for Philo of Alexandria/On the Posteriority of Cain and His Exile.txt
+  ✓ On the Posteriority of Cain and His Exile.txt: 10947 words
+
+  Reading On the Special Laws.txt...
+    Lemmatizing 56853 words from Philo of Alexandria/On the Special Laws.txt...
+    Lemmatization complete for Philo of Alexandria/On the Special Laws.txt
+  ✓ On the Special Laws.txt: 56966 words
+
+  Reading On the Unchangeableness of God.txt...
+    Lemmatizing 8933 words from Philo of Alexandria/On the Unchangeableness of God.txt...
+    Lemmatization complete for Philo of Alexandria/On the Unchangeableness of God.txt
+  ✓ On the Unchangeableness of God.txt: 8954 words
+
+  Reading On the Virtues.txt...
+    Lemmatizing 12281 words from Philo of Alexandria/On the Virtues.txt...
+    Lemmatization complete for Philo of Alexandria/On the Virtues.txt
+  ✓ On the Virtues.txt: 12303 words
+
+  Reading That the Worse is Wont to Attack the Better.txt...
+    Lemmatizing 11197 words from Philo of Alexandria/That the Worse is Wont to Attack the Better.txt...
+    Lemmatization complete for Philo of Alexandria/That the Worse is Wont to Attack the Better.txt
+  ✓ That the Worse is Wont to Attack the Better.txt: 11198 words
+
+  Reading Who is the Heir of Divine Things.txt...
+    Lemmatizing 15545 words from Philo of Alexandria/Who is the Heir of Divine Things.txt...
+    Lemmatization complete for Philo of Alexandria/Who is the Heir of Divine Things.txt
+  ✓ Who is the Heir of Divine Things.txt: 15573 words
+
+Extracting features for Philo of Alexandria (418,260 words)...
+✓ Philo of Alexandria: 1179 features extracted
+
+
+Processing author: Philodemus
+--------------------------------------------------------------------------------
+  Reading On Music.txt...
+    Lemmatizing 12629 words from Philodemus/On Music.txt...
+    Lemmatization complete for Philodemus/On Music.txt
+  ✓ On Music.txt: 12972 words
+
+  Reading On rhetoric.txt...
+    Lemmatizing 9695 words from Philodemus/On rhetoric.txt...
+    Lemmatization complete for Philodemus/On rhetoric.txt
+  ✓ On rhetoric.txt: 9710 words
+
+Extracting features for Philodemus (22,682 words)...
+✓ Philodemus: 1179 features extracted
+
+
+Processing author: Polemon of Laodicea
+--------------------------------------------------------------------------------
+  Reading Declamations.txt...
+    Lemmatizing 6060 words from Polemon of Laodicea/Declamations.txt...
+    Lemmatization complete for Polemon of Laodicea/Declamations.txt
+  ✓ Declamations.txt: 6067 words
+
+Extracting features for Polemon of Laodicea (6,067 words)...
+✓ Polemon of Laodicea: 1179 features extracted
+
+
+Processing author: Scymnus
+--------------------------------------------------------------------------------
+  Reading Periodos to Nicomedes.txt...
+    Lemmatizing 5610 words from Scymnus/Periodos to Nicomedes.txt...
+    Lemmatization complete for Scymnus/Periodos to Nicomedes.txt
+  ✓ Periodos to Nicomedes.txt: 5685 words
+
+Extracting features for Scymnus (5,685 words)...
+✓ Scymnus: 1179 features extracted
+
+
+Processing author: Strabo
+--------------------------------------------------------------------------------
+  Reading Geography.txt...
+    Lemmatizing 285570 words from Strabo/Geography.txt (chunking large text: 1745482 chars)...
+    Lemmatization complete for Strabo/Geography.txt
+  ✓ Geography.txt: 285722 words
+
+Extracting features for Strabo (285,722 words)...
+✓ Strabo: 1179 features extracted
+
+
+Processing author: Theodosius of Bithynia
+--------------------------------------------------------------------------------
+  Reading Spherics.txt...
+    Lemmatizing 27490 words from Theodosius of Bithynia/Spherics.txt...
+    Lemmatization complete for Theodosius of Bithynia/Spherics.txt
+  ✓ Spherics.txt: 27490 words
+
+Extracting features for Theodosius of Bithynia (27,490 words)...
+✓ Theodosius of Bithynia: 1179 features extracted
+
+
+Processing author: Tryphon
+--------------------------------------------------------------------------------
+  Reading On Tropes.txt...
+    Lemmatizing 2945 words from Tryphon/On Tropes.txt...
+    Lemmatization complete for Tryphon/On Tropes.txt
+  ✓ On Tropes.txt: 3032 words
+
+Extracting features for Tryphon (3,032 words)...
+✓ Tryphon: 1179 features extracted
+
+
+Processing author: Xenophon of Ephesus
+--------------------------------------------------------------------------------
+  Reading The Story of Anthia and Habrocomes.txt...
+    Lemmatizing 16476 words from Xenophon of Ephesus/The Story of Anthia and Habrocomes.txt...
+    Lemmatization complete for Xenophon of Ephesus/The Story of Anthia and Habrocomes.txt
+  ✓ The Story of Anthia and Habrocomes.txt: 16503 words
+
+Extracting features for Xenophon of Ephesus (16,503 words)...
+✓ Xenophon of Ephesus: 1179 features extracted
+
+
+Processing author: assets
+--------------------------------------------------------------------------------
+✗ assets: Only 0 words (< 1000)
+
+
+Processing author: pipeline_logs
+--------------------------------------------------------------------------------
+✗ pipeline_logs: Only 0 words (< 1000)
+
+
+================================================================================
+EXTRACTION COMPLETE: 32 authors
+================================================================================
+
+Features saved to: /home/amroknox/100-BC-to-AD-100-discriminators/all_author_features.json
+Summary saved to: /home/amroknox/100-BC-to-AD-100-discriminators/author_features_summary.json
+
+✓ Feature extraction complete!
+
+=== plato_robustness_test ===
+Initializing CLTK for Greek lemmatization...
+‎𐤀 CLTK version '1.5.0'. When using the CLTK in research, please cite: https://aclanthology.org/2021.acl-demo.3/
+
+Pipeline for language 'Ancient Greek' (ISO: 'grc'): `GreekNormalizeProcess`, `GreekSpacyProcess`, `GreekEmbeddingsProcess`, `StopsProcess`.
+
+⸖ ``GreekSpacyProcess`` using OdyCy model by Center for Humanities Computing Aarhus from https://huggingface.co/chcaa . Please cite: https://aclanthology.org/2023.latechclfl-1.14
+⸖ ``LatinEmbeddingsProcess`` using word2vec model by University of Oslo from http://vectors.nlpl.eu/ . Please cite: https://aclanthology.org/W17-0237/
+
+⸎ To suppress these messages, instantiate ``NLP()`` with ``suppress_banner=True``.
+Warning: Could not set max_length: 'list' object has no attribute 'items'
+CLTK initialized.
+
+Using base path: /home/amroknox/100-BC-to-AD-100-discriminators
+
+Loading saved features for 32 original authors...
+✓ Loaded features for 32 authors
+  Authors: Adamantius, Aelius Theon, Aristonicus of Alexandria, Arius Didymus, Asclepiodotus Tacticus, Bion of Phlossa, Brutus, Cebes, Chariton, Chion of Heraclea, Clement of Rome, Comarius, Didymus Chalcenterus, Dionysius of Halicarnassus, Flavius Josephus, Geminus, Heron of Alexandria, Isidorus of Charax, Lesbonax, Longinus, Musonius Rufus, Onasander, Parthenius of Nicaea, Pedianus Discorides, Philo of Alexandria, Philodemus, Polemon of Laodicea, Scymnus, Strabo, Theodosius of Bithynia, Tryphon, Xenophon of Ephesus
+
+Loading perfect discriminators...
+✓ Loaded 1209 discriminators
+
+No perfect discriminator bundles found.
+
+Loading and processing Plato's complete works...
+  Processing Alcibiades 1
+.txt...
+    Lemmatizing 11171 words from Plato/Alcibiades 1
+.txt...
+    Lemmatization complete for Plato/Alcibiades 1
+.txt
+  ✓ Alcibiades 1
+.txt: 11179 words
+
+  Processing Alcibiades 2
+.txt...
+    Lemmatizing 4355 words from Plato/Alcibiades 2
+.txt...
+    Lemmatization complete for Plato/Alcibiades 2
+.txt
+  ✓ Alcibiades 2
+.txt: 4360 words
+
+  Processing Apology.txt...
+    Lemmatizing 8710 words from Plato/Apology.txt...
+    Lemmatization complete for Plato/Apology.txt
+  ✓ Apology.txt: 8717 words
+
+  Processing Charmides.txt...
+    Lemmatizing 8303 words from Plato/Charmides.txt...
+    Lemmatization complete for Plato/Charmides.txt
+  ✓ Charmides.txt: 8317 words
+
+  Processing Cleitophon.txt...
+    Lemmatizing 1554 words from Plato/Cleitophon.txt...
+    Lemmatization complete for Plato/Cleitophon.txt
+  ✓ Cleitophon.txt: 1558 words
+
+  Processing Cratylus.txt...
+    Lemmatizing 18998 words from Plato/Cratylus.txt...
+    Lemmatization complete for Plato/Cratylus.txt
+  ✓ Cratylus.txt: 19022 words
+
+  Processing Critias.txt...
+    Lemmatizing 4962 words from Plato/Critias.txt...
+    Lemmatization complete for Plato/Critias.txt
+  ✓ Critias.txt: 4964 words
+
+  Processing Crito.txt...
+    Lemmatizing 4272 words from Plato/Crito.txt...
+    Lemmatization complete for Plato/Crito.txt
+  ✓ Crito.txt: 4275 words
+
+  Processing Definitions.txt...
+    Lemmatizing 1728 words from Plato/Definitions.txt...
+    Lemmatization complete for Plato/Definitions.txt
+  ✓ Definitions.txt: 1729 words
+
+  Processing Epinomis
+.txt...
+    Lemmatizing 6331 words from Plato/Epinomis
+.txt...
+    Lemmatization complete for Plato/Epinomis
+.txt
+  ✓ Epinomis
+.txt: 6335 words
+
+  Processing Epistles.txt...
+    Lemmatizing 16896 words from Plato/Epistles.txt...
+    Lemmatization complete for Plato/Epistles.txt
+  ✓ Epistles.txt: 16909 words
+
+  Processing Euthydemus.txt...
+    Lemmatizing 12541 words from Plato/Euthydemus.txt...
+    Lemmatization complete for Plato/Euthydemus.txt
+  ✓ Euthydemus.txt: 12562 words
+
+  Processing Euthyphro.txt...
+    Lemmatizing 5403 words from Plato/Euthyphro.txt...
+    Lemmatization complete for Plato/Euthyphro.txt
+  ✓ Euthyphro.txt: 5406 words
+
+  Processing Gorgias.txt...
+    Lemmatizing 27333 words from Plato/Gorgias.txt...
+    Lemmatization complete for Plato/Gorgias.txt
+  ✓ Gorgias.txt: 27349 words
+
+  Processing Hipparchus.txt...
+    Lemmatizing 2398 words from Plato/Hipparchus.txt...
+    Lemmatization complete for Plato/Hipparchus.txt
+  ✓ Hipparchus.txt: 2401 words
+
+  Processing Hippias Major
+.txt...
+    Lemmatizing 8796 words from Plato/Hippias Major
+.txt...
+    Lemmatization complete for Plato/Hippias Major
+.txt
+  ✓ Hippias Major
+.txt: 8804 words
+
+  Processing Hippias Minor
+.txt...
+    Lemmatizing 4407 words from Plato/Hippias Minor
+.txt...
+    Lemmatization complete for Plato/Hippias Minor
+.txt
+  ✓ Hippias Minor
+.txt: 4411 words
+
+  Processing Ion.txt...
+    Lemmatizing 4022 words from Plato/Ion.txt...
+    Lemmatization complete for Plato/Ion.txt
+  ✓ Ion.txt: 4022 words
+
+  Processing Laches.txt...
+    Lemmatizing 7924 words from Plato/Laches.txt...
+    Lemmatization complete for Plato/Laches.txt
+  ✓ Laches.txt: 7938 words
+
+  Processing Laws.txt...
+    Lemmatizing 104807 words from Plato/Laws.txt...
+    Lemmatization complete for Plato/Laws.txt
+  ✓ Laws.txt: 104844 words
+
+  Processing Lovers.txt...
+    Lemmatizing 2387 words from Plato/Lovers.txt...
+    Lemmatization complete for Plato/Lovers.txt
+  ✓ Lovers.txt: 2393 words
+
+  Processing Lysis.txt...
+    Lemmatizing 6937 words from Plato/Lysis.txt...
+    Lemmatization complete for Plato/Lysis.txt
+  ✓ Lysis.txt: 6952 words
+
+  Processing Menexenus.txt...
+    Lemmatizing 4847 words from Plato/Menexenus.txt...
+    Lemmatization complete for Plato/Menexenus.txt
+  ✓ Menexenus.txt: 4848 words
+
+  Processing Meno.txt...
+    Lemmatizing 10246 words from Plato/Meno.txt...
+    Lemmatization complete for Plato/Meno.txt
+  ✓ Meno.txt: 10252 words
+
+  Processing Minos.txt...
+    Lemmatizing 3017 words from Plato/Minos.txt...
+    Lemmatization complete for Plato/Minos.txt
+  ✓ Minos.txt: 3018 words
+
+  Processing Parmenides.txt...
+    Lemmatizing 15254 words from Plato/Parmenides.txt...
+    Lemmatization complete for Plato/Parmenides.txt
+  ✓ Parmenides.txt: 15315 words
+
+  Processing Phaedo.txt...
+    Lemmatizing 22449 words from Plato/Phaedo.txt...
+    Lemmatization complete for Plato/Phaedo.txt
+  ✓ Phaedo.txt: 22513 words
+
+  Processing Phaedrus.txt...
+    Lemmatizing 16992 words from Plato/Phaedrus.txt...
+    Lemmatization complete for Plato/Phaedrus.txt
+  ✓ Phaedrus.txt: 17004 words
+
+  Processing Philebus.txt...
+    Lemmatizing 18845 words from Plato/Philebus.txt...
+    Lemmatization complete for Plato/Philebus.txt
+  ✓ Philebus.txt: 18854 words
+
+  Processing Protagoras.txt...
+    Lemmatizing 17551 words from Plato/Protagoras.txt...
+    Lemmatization complete for Plato/Protagoras.txt
+  ✓ Protagoras.txt: 17569 words
+
+  Processing Republic.txt...
+    Lemmatizing 88141 words from Plato/Republic.txt...
+    Lemmatization complete for Plato/Republic.txt
+  ✓ Republic.txt: 88199 words
+
+  Processing Sophist.txt...
+    Lemmatizing 17211 words from Plato/Sophist.txt...
+    Lemmatization complete for Plato/Sophist.txt
+  ✓ Sophist.txt: 17248 words
+
+  Processing Statesman.txt...
+    Lemmatizing 18312 words from Plato/Statesman.txt...
+    Lemmatization complete for Plato/Statesman.txt
+  ✓ Statesman.txt: 18326 words
+
+  Processing Symposium.txt...
+    Lemmatizing 17272 words from Plato/Symposium.txt...
+    Lemmatization complete for Plato/Symposium.txt
+  ✓ Symposium.txt: 17285 words
+
+  Processing Theaetetus.txt...
+    Lemmatizing 23525 words from Plato/Theaetetus.txt...
+    Lemmatization complete for Plato/Theaetetus.txt
+  ✓ Theaetetus.txt: 23543 words
+
+  Processing Theages.txt...
+    Lemmatizing 3590 words from Plato/Theages.txt...
+    Lemmatization complete for Plato/Theages.txt
+  ✓ Theages.txt: 3593 words
+
+  Processing Timaeus.txt...
+    Lemmatizing 23756 words from Plato/Timaeus.txt...
+    Lemmatization complete for Plato/Timaeus.txt
+  ✓ Timaeus.txt: 23784 words
+
+✓ Plato aggregate corpus: 575,798 words from 37 works
+
+Extracting all features for Plato...
+
+    Lemmatizing 575798 words from  (chunking large text: 3077346 chars)...
+    Lemmatization complete for 
+✓ Extracted 1179 features for Plato
+
+================================================================================
+TESTING DISCRIMINATORS WITH PLATO AS 33RD AUTHOR
+================================================================================
+
+
+          SURVIVING DISCRIMINATORS (all 33 authors have unique values)          
+================================================================================
+1209 discriminators SURVIVE
+
+1. οῖ (char_2grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00046302
+
+2. ερε (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00010209
+
+3. ῖν (char_2grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00065876
+
+4. μβα (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00009968
+
+5. σχ (char_2grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00094654
+
+6. cluster_σχ_freq (phonetic)
+   All 33 values are unique ✓
+   Plato's value: 0.00094654
+
+7. άτο (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00013063
+
+8. νὅς (char_3grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00024357
+
+9. ὑρίσ (char_4grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00007958
+
+10. εὑρί (char_4grams)
+   All 33 values are unique ✓
+   Plato's value: 0.00007838
+
+... and 1199 more surviving discriminators
+
+
+               BROKEN DISCRIMINATORS (some authors share values)                
+================================================================================
+0 discriminators BREAK
+
+
+================================================================================
+                            ROBUSTNESS TEST RESULTS                             
+================================================================================
+Original authors: 32
+With Plato added: 33 authors
+Original perfect discriminators: 66
+Discriminators tested: 1209
+Discriminators that SURVIVE: 1209
+Discriminators that BREAK: 0
+Survival rate: 100.0%
+
+================================================================================
+CONCLUSION: The discriminators are HIGHLY ROBUST ✓✓✓
+================================================================================
+
+No perfect discriminator bundles available for robustness testing.
+
+Results saved to: /home/amroknox/100-BC-to-AD-100-discriminators/discriminators_robustness_test.json
+
+✓ Robustness test complete!
+
+Pipeline complete. Logs stored in /home/amroknox/100-BC-to-AD-100-discriminators/pipeline_logs

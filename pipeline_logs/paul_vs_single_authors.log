@@ -1,0 +1,163 @@
+Loading discriminative features...
+Using 1209 discriminative features
+No perfect discriminator bundles found.
+Finding authors with multiple texts...
+Found 14 authors with multiple texts for comparison:
+  - Heron of Alexandria: 12 texts, 111488 words
+  - Lesbonax: 2 texts, 2133 words
+  - Philodemus: 2 texts, 22388 words
+  - Musonius Rufus: 3 texts, 18009 words
+  - Dionysius of Halicarnassus: 14 texts, 404151 words
+  - Clement of Rome: 4 texts, 15844 words
+  - Bion of Phlossa: 3 texts, 1814 words
+  - Philo of Alexandria: 31 texts, 418833 words
+  - GCP Results: 4 texts, 23281 words
+  - Adamantius: 2 texts, 11602 words
+  - Plato: 37 texts, 575802 words
+  - Flavius Josephus: 4 texts, 467376 words
+  - Chariton: 2 texts, 47544 words
+  - Pedianus Discorides: 2 texts, 125964 words
+
+=== Paul vs Single Authors Analysis ===
+Extracting features from Paul's letters...
+  Processing: Romans.txt
+  Processing: Hebrews.txt
+  Processing: Galatians.txt
+  Processing: 2 Timothy.txt
+  Processing: 1 Corinthians.txt
+  Processing: Titus.txt
+  Processing: Philippians.txt
+  Processing: Colossians.txt
+  Processing: 2 Thessalonians.txt
+  Processing: Philemon.txt
+  Processing: 2 Corinthians.txt
+  Processing: 1 Timothy.txt
+  Processing: Ephesians.txt
+  Processing: 1 Thessalonians.txt
+Extracted features from 14 Paul letters
+Calculated variances for 1179 features from Paul
+
+Comparing Paul to individual authors:
+
+Analyzing Heron of Alexandria...
+  Extracting features for Heron of Alexandria...
+
+Analyzing Lesbonax...
+  Extracting features for Lesbonax...
+
+Analyzing Philodemus...
+  Extracting features for Philodemus...
+
+Analyzing Musonius Rufus...
+  Extracting features for Musonius Rufus...
+
+Analyzing Dionysius of Halicarnassus...
+  Extracting features for Dionysius of Halicarnassus...
+
+Analyzing Clement of Rome...
+  Extracting features for Clement of Rome...
+
+Analyzing Bion of Phlossa...
+  Extracting features for Bion of Phlossa...
+
+Analyzing Philo of Alexandria...
+  Extracting features for Philo of Alexandria...
+
+Analyzing GCP Results...
+  Extracting features for GCP Results...
+
+Analyzing Adamantius...
+  Extracting features for Adamantius...
+
+Analyzing Plato...
+  Extracting features for Plato...
+
+Analyzing Flavius Josephus...
+  Extracting features for Flavius Josephus...
+
+Analyzing Chariton...
+  Extracting features for Chariton...
+
+Analyzing Pedianus Discorides...
+  Extracting features for Pedianus Discorides...
+
+============================================================
+PAUL VS INDIVIDUAL AUTHORS ANALYSIS
+============================================================
+
+Paul's letters analyzed: 14
+Authors compared against: 14
+Average consistency with single authors: 37.2%
+
+INTERPRETATION: Paul's variation is HIGH for a single author
+
+AUTHORS MOST SIMILAR TO PAUL (lowest variance differences):
+  1. GCP Results
+     Consistency: 100.0%
+     Paul higher variance: 0.0% of features
+     Comparisons: 58 features
+  2. Bion of Phlossa
+     Consistency: 65.7%
+     Paul higher variance: 34.3% of features
+     Comparisons: 854 features
+  3. Heron of Alexandria
+     Consistency: 55.3%
+     Paul higher variance: 44.7% of features
+     Comparisons: 1101 features
+  4. Lesbonax
+     Consistency: 44.6%
+     Paul higher variance: 55.4% of features
+     Comparisons: 670 features
+  5. Plato
+     Consistency: 42.8%
+     Paul higher variance: 57.2% of features
+     Comparisons: 1162 features
+
+AUTHORS MOST DIFFERENT FROM PAUL (highest variance differences):
+  14. Philodemus
+     Consistency: 22.5%
+     Paul higher variance: 77.5% of features
+     Comparisons: 999 features
+  13. Chariton
+     Consistency: 18.5%
+     Paul higher variance: 81.5% of features
+     Comparisons: 1106 features
+  12. Philo of Alexandria
+     Consistency: 13.4%
+     Paul higher variance: 86.6% of features
+     Comparisons: 1149 features
+  11. Adamantius
+     Consistency: 12.9%
+     Paul higher variance: 87.1% of features
+     Comparisons: 1014 features
+  10. Flavius Josephus
+     Consistency: 12.8%
+     Paul higher variance: 87.2% of features
+     Comparisons: 1144 features
+
+FEATURES WHERE PAUL SHOWS HIGHEST VARIANCE:
+  • φέ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000012
+  • ήλ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000006
+  • ατά: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000004
+  • τε: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000994
+  • λομ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000015
+  • φρ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000046
+  • ἀδ: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000098
+  • ακο: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000018
+  • αιο: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000035
+  • χή: Paul higher than 13/14 authors (93%)
+    Paul's variance: 0.00000008
+
+============================================================
+Detailed results saved to: paul_vs_authors_analysis.json
+
+No perfect discriminator bundles available for evaluation.

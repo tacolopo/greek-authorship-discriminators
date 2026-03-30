@@ -1,0 +1,234 @@
+(venv) amroknox@instance-20251204-161722:~/100-BC-to-AD-100-discriminators$ cat paul_variance_output.txt
+nohup: ignoring input
+Some weights of RobertaModel were not initialized from the model checkpoint at bowphs/PhilBerta and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+BertSdpaSelfAttention is used but `torch.nn.functional.scaled_dot_product_attention` does not support non-absolute `position_embedding_type` or `output_attentions=True` or `head_mask`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+Some weights of the model checkpoint at lgessler/greek_mpt were not used when initializing BertModel: ['encoder.selector.0.dense.bias', 'encoder.selector.0.dense.weight', 'encoder.selector.1.dense.bias', 'encoder.selector.1.dense.weight', 'encoder.selector.2.dense.bias', 'encoder.selector.2.dense.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of BertModel were not initialized from the model checkpoint at lgessler/greek_mpt and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Some weights of RobertaModel were not initialized from the model checkpoint at wantuta/roberta_classifier_menander2 and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+================================================================================
+PAUL'S VARIANCE ON MULTI-MODEL FEATURES
+================================================================================
+
+Loaded 14 Paul letters
+  Heron of Alexandria: 11 texts
+  Lesbonax: 2 texts
+  Philodemus: 2 texts
+  Musonius Rufus: 3 texts
+  Dionysius of Halicarnassus: 14 texts
+  Clement of Rome: 3 texts
+  Bion of Phlossa: 2 texts
+  Philo of Alexandria: 31 texts
+  Adamantius: 2 texts
+  Flavius Josephus: 4 texts
+  Chariton: 2 texts
+  Pedianus Discorides: 2 texts
+
+Loaded texts for 12 comparison authors
+
+================================================================================
+MODEL: bowphs/GreBerta
+Top features: char_2gram::ςἀ
+================================================================================
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for bowphs/GreBerta:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+
+================================================================================
+MODEL: bowphs/PhilBerta
+Top features: char_2gram::ςἀ, embedding_dim_62, embedding_dim_75
+================================================================================
+  ✓ Loaded bowphs/PhilBerta
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for bowphs/PhilBerta:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+    embedding_dim_62: Paul higher variance than 11/12 authors (91.7%)
+    embedding_dim_75: Paul higher variance than 7/12 authors (58.3%)
+
+================================================================================
+MODEL: nlpaueb/bert-base-greek-uncased-v1
+Top features: char_2gram::ςἀ
+================================================================================
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for nlpaueb/bert-base-greek-uncased-v1:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+
+================================================================================
+MODEL: pranaydeeps/Ancient-Greek-BERT
+Top features: char_2gram::ςἀ
+================================================================================
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for pranaydeeps/Ancient-Greek-BERT:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+
+================================================================================
+MODEL: lgessler/microbert-ancient-greek-mxp
+Top features: char_2gram::ςἀ
+================================================================================
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for lgessler/microbert-ancient-greek-mxp:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+
+================================================================================
+MODEL: lgessler/microbert-ancient-greek-mx
+Top features: char_2gram::ςἀ
+================================================================================
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for lgessler/microbert-ancient-greek-mx:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+
+================================================================================
+MODEL: lgessler/microbert-ancient-greek-m
+Top features: char_2gram::ςἀ, embedding_dim_91, embedding_dim_74
+================================================================================
+  ✓ Loaded lgessler/microbert-ancient-greek-m
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for lgessler/microbert-ancient-greek-m:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+    embedding_dim_91: Paul higher variance than 11/12 authors (91.7%)
+    embedding_dim_74: Paul higher variance than 8/12 authors (66.7%)
+
+================================================================================
+MODEL: lgessler/greek_mpt
+Top features: char_2gram::ςἀ, embedding_dim_53, embedding_dim_34
+================================================================================
+  ✓ Loaded lgessler/greek_mpt
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for lgessler/greek_mpt:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+    embedding_dim_53: Paul higher variance than 11/12 authors (91.7%)
+    embedding_dim_34: Paul higher variance than 6/12 authors (50.0%)
+
+================================================================================
+MODEL: bowphs/SPhilBerta
+Top features: char_2gram::ςἀ, embedding_dim_14
+================================================================================
+  ✓ Loaded bowphs/SPhilBerta
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for bowphs/SPhilBerta:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+    embedding_dim_14: Paul higher variance than 11/12 authors (91.7%)
+
+================================================================================
+MODEL: wantuta/roberta_classifier_menander2
+Top features: char_2gram::ςἀ, embedding_dim_83, embedding_dim_90
+================================================================================
+  ✓ Loaded wantuta/roberta_classifier_menander2
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for wantuta/roberta_classifier_menander2:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+    embedding_dim_83: Paul higher variance than 2/12 authors (16.7%)
+    embedding_dim_90: Paul higher variance than 4/12 authors (33.3%)
+
+================================================================================
+MODEL: cltk_odycy
+Top features: char_2gram::ἀν, particle_γαρ_freq, particle_γαρ_dep_discourse, diphthong_ευ_freq, char_2gram::γέ
+================================================================================
+  ✓ Loaded cltk_odycy
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for cltk_odycy:
+    char_2gram::ἀν: Paul higher variance than 12/12 authors (100.0%)
+    diphthong_ευ_freq: Paul higher variance than 7/12 authors (58.3%)
+    char_2gram::γέ: Paul higher variance than 11/12 authors (91.7%)
+
+================================================================================
+MODEL: stanza_grc_proiel
+Top features: char_2gram::ςἀ
+================================================================================
+
+  Extracting Paul's features...
+  Extracted features from 14 Paul letters
+
+  Results for stanza_grc_proiel:
+    char_2gram::ςἀ: Paul higher variance than 10/12 authors (83.3%)
+
+
+================================================================================
+SUMMARY: PAUL'S VARIANCE ACROSS ALL MODELS
+================================================================================
+
+Feature-by-Feature Analysis:
+------------------------------------------------------------
+  char_2gram::ἀν:
+    Paul higher than 12/12 comparisons (100.0%)
+    Average variance ratio (Paul/Author): 444.67x
+  embedding_dim_62:
+    Paul higher than 11/12 comparisons (91.7%)
+    Average variance ratio (Paul/Author): 94760.12x
+  embedding_dim_91:
+    Paul higher than 11/12 comparisons (91.7%)
+    Average variance ratio (Paul/Author): 7.09x
+  embedding_dim_53:
+    Paul higher than 11/12 comparisons (91.7%)
+    Average variance ratio (Paul/Author): 11.47x
+  embedding_dim_14:
+    Paul higher than 11/12 comparisons (91.7%)
+    Average variance ratio (Paul/Author): 7.15x
+  char_2gram::γέ:
+    Paul higher than 11/12 comparisons (91.7%)
+    Average variance ratio (Paul/Author): 750.74x
+  char_2gram::ςἀ:
+    Paul higher than 110/132 comparisons (83.3%)
+    Average variance ratio (Paul/Author): 182.77x
+  embedding_dim_74:
+    Paul higher than 8/12 comparisons (66.7%)
+    Average variance ratio (Paul/Author): 3.63x
+  embedding_dim_75:
+    Paul higher than 7/12 comparisons (58.3%)
+    Average variance ratio (Paul/Author): 3.87x
+  diphthong_ευ_freq:
+    Paul higher than 7/12 comparisons (58.3%)
+    Average variance ratio (Paul/Author): 137.05x
+  embedding_dim_34:
+    Paul higher than 6/12 comparisons (50.0%)
+    Average variance ratio (Paul/Author): 10.12x
+  embedding_dim_90:
+    Paul higher than 4/12 comparisons (33.3%)
+    Average variance ratio (Paul/Author): 41.56x
+  embedding_dim_83:
+    Paul higher than 2/12 comparisons (16.7%)
+    Average variance ratio (Paul/Author): 19.21x
+
+================================================================================
+OVERALL: Paul has higher variance in 211/276 comparisons (76.4%)
+================================================================================
+
+Detailed results saved to: /home/amroknox/100-BC-to-AD-100-discriminators/paul_multimodel_variance_results.json
+[1]+  Done                    nohup python3 check_paul_multimodel_features.py > paul_variance_output.txt 2>&1

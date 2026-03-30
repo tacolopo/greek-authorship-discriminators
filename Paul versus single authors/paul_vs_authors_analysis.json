@@ -1,0 +1,5006 @@
+{
+  "paul_letters_count": 14,
+  "paul_letters": [
+    "Hebrews",
+    "2 Thessalonians",
+    "Ephesians",
+    "1 Corinthians",
+    "1 Thessalonians",
+    "Colossians",
+    "Titus",
+    "Philemon",
+    "Galatians",
+    "2 Corinthians",
+    "Philippians",
+    "Romans",
+    "1 Timothy",
+    "2 Timothy"
+  ],
+  "authors_compared": 12,
+  "average_consistency": 0.36688311688311687,
+  "interpretation": "Paul's variation is HIGH for a single author",
+  "author_comparisons": {
+    "Philodemus": {
+      "author_name": "Philodemus",
+      "total_comparisons": 66,
+      "paul_higher_count": 43,
+      "paul_higher_percentage": 65.15151515151516,
+      "consistency_score": 0.3484848484848485,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 3.271241356679117e-07,
+          "ratio": 1.6897510491907255,
+          "paul_higher": true
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 1.2260485053707073e-08,
+          "ratio": 173.73812422127375,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 1.9728418644066007e-10,
+          "ratio": 7.78414540458988,
+          "paul_higher": true
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 9.512995665656729e-09,
+          "ratio": 146.77751304594315,
+          "paul_higher": true
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 5.228815748015179e-07,
+          "ratio": 1.4380126148263228,
+          "paul_higher": true
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 1.2958381695783207e-06,
+          "ratio": 22.78952140123374,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 5.921446870956127e-07,
+          "ratio": 3.065279440895005,
+          "paul_higher": true
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 2.873154405562774e-08,
+          "ratio": 55.06784018412183,
+          "paul_higher": true
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 2.7809947565847735e-06,
+          "ratio": 17.494493688504857,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 5.929426091085825e-06,
+          "ratio": 1.9271673297505971,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 8.194615300980173e-06,
+          "ratio": 2.335290567848558,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 7.81836373277473e-06,
+          "ratio": 3.622170882629101,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 2.0848906688702465e-05,
+          "ratio": 0.08287319202319296,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 1.8262430813978434e-05,
+          "ratio": 1.5348446242957554,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 4.71733983563613e-06,
+          "ratio": 12.074527384464293,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 1.3242027264425238e-05,
+          "ratio": 0.3024154975858401,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 5.100187185583141e-05,
+          "ratio": 1.7401392763747416,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 0.00012359019731429243,
+          "ratio": 0.6076924411494943,
+          "paul_higher": false
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 3.591375289861582e-06,
+          "ratio": 0.25020284552986105,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 5.7935690713014514e-06,
+          "ratio": 0.16301467592270347,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 4.771366555469545e-05,
+          "ratio": 0.06741986428509798,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 4.438529113878305e-05,
+          "ratio": 0.2779203708285549,
+          "paul_higher": false
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.00033595644081691064,
+          "ratio": 1.757066882292751,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 4.2588283698028787e-05,
+          "ratio": 0.8122061163253146,
+          "paul_higher": false
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 0.00019825713779557616,
+          "ratio": 0.35062139921271523,
+          "paul_higher": false
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 1.0696035684140657e-05,
+          "ratio": 11.26067978217682,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 1.630083215531474e-05,
+          "ratio": 10.45264571765378,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 9.181582425336614e-05,
+          "ratio": 1.9744112107241332,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 3.245093576915367e-07,
+          "ratio": 347.1402625356631,
+          "paul_higher": true
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 0.00021683603883528808,
+          "ratio": 2.3855402673009545,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.0004687183903928249,
+          "ratio": 0.5273632892737798,
+          "paul_higher": false
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 0.00029017722548774514,
+          "ratio": 0.9072524581903919,
+          "paul_higher": false
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.1671679165320741,
+          "ratio": 0.30765593865924074,
+          "paul_higher": false
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.06203126897165558,
+          "ratio": 0.19053197836193447,
+          "paul_higher": false
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 1.5112061307233168e-07,
+          "ratio": 0.7361154812046028,
+          "paul_higher": false
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 3.5008067605790047e-10,
+          "ratio": 991.0207246719999,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 3.5807151080927095e-07,
+          "ratio": 0.5548164267903356,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 2.2080102869229902e-10,
+          "ratio": 97.99164017390235,
+          "paul_higher": true
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 1.2953783792167174e-07,
+          "ratio": 3.3574458148023645,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 3.404961239036554e-08,
+          "ratio": 8.727753106540264,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 2.0181015114984226e-09,
+          "ratio": 85.252985122616,
+          "paul_higher": true
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 1.947847078938859e-08,
+          "ratio": 40.032078210343855,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.5872733408603558e-06,
+          "ratio": 0.5478279235837239,
+          "paul_higher": false
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 1.7899188025909369e-09,
+          "ratio": 81.98569872513887,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 2.963094906000868e-08,
+          "ratio": 3.4081531835649232,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 2.7627025606066633e-05,
+          "ratio": 0.11421239035258655,
+          "paul_higher": false
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 5.5999761955592394e-08,
+          "ratio": 5.39927089960047,
+          "paul_higher": true
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 4.539757831391204e-06,
+          "ratio": 0.06542576594653043,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 6.852130132804097e-08,
+          "ratio": 14.379700749233015,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 5.4711416063513615e-06,
+          "ratio": 0.3739497735276777,
+          "paul_higher": false
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 3.472219641167769e-05,
+          "ratio": 0.09796169508059667,
+          "paul_higher": false
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 1.4803908219452306e-05,
+          "ratio": 0.13833177791696893,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.886448333980684e-06,
+          "ratio": 3.848679215802331,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 3.2412779468210236e-06,
+          "ratio": 4.345486770368252,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 1.7873994081738473e-11,
+          "ratio": 3328675.8829271956,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 6.585775738027184e-05,
+          "ratio": 0.513631736088481,
+          "paul_higher": false
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 5.4908059837605993e-08,
+          "ratio": 318.9161384289392,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 2.9296402800899997e-06,
+          "ratio": 31.36139486419523,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 0.7230712078581347,
+          "ratio": 3.011294910034877,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.003003396777035568,
+          "ratio": 2.0274953988727327,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.0034848635664834543,
+          "ratio": 2.7712397743421344,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 3.13458285490666e-05,
+          "ratio": 6.81266093213921,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.0004203228572352634,
+          "ratio": 5.492681503513901,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.0037876770780799723,
+          "ratio": 0.6903622930064955,
+          "paul_higher": false
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.0021781483833503445,
+          "ratio": 1.2157029574044544,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.0008433377584709508,
+          "ratio": 2.565511812730968,
+          "paul_higher": true
+        }
+      }
+    },
+    "Flavius Josephus": {
+      "author_name": "Flavius Josephus",
+      "total_comparisons": 66,
+      "paul_higher_count": 55,
+      "paul_higher_percentage": 83.33333333333334,
+      "consistency_score": 0.16666666666666663,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 1.9723142289816736e-06,
+          "ratio": 0.280258765737272,
+          "paul_higher": false
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 1.1501287006090416e-06,
+          "ratio": 1.852065489841306,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 3.9169228326291496e-07,
+          "ratio": 0.003920651130748775,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 8.948574281178169e-06,
+          "ratio": 0.15603534166987942,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 5.043476515690586e-06,
+          "ratio": 0.14908571464258716,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 2.1564573522970683e-06,
+          "ratio": 13.694465910342982,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 8.854267294288977e-06,
+          "ratio": 0.20499594998223328,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 1.1565892244589418e-07,
+          "ratio": 13.679740765685565,
+          "paul_higher": true
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 4.37721304538701e-06,
+          "ratio": 11.114856579373065,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 3.361016895631241e-06,
+          "ratio": 3.3998627801498325,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 3.945739906442454e-07,
+          "ratio": 48.49992212685033,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 1.301621525696404e-05,
+          "ratio": 2.1757053723822137,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 2.0704801261129498e-06,
+          "ratio": 0.8344998948288456,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 1.6574103775716672e-05,
+          "ratio": 1.6911921236112766,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 1.3130534287290756e-06,
+          "ratio": 43.37953641562388,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 4.42931419557713e-06,
+          "ratio": 0.9041115819273301,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 0.00010277226843035268,
+          "ratio": 0.8635633108079991,
+          "paul_higher": false
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 4.3357086794921434e-05,
+          "ratio": 1.7322388163050504,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 5.721008565187699e-07,
+          "ratio": 1.570653682214014,
+          "paul_higher": true
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 9.157181419043747e-07,
+          "ratio": 1.0313618802286748,
+          "paul_higher": true
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 2.1275766904597116e-06,
+          "ratio": 1.5119778622631217,
+          "paul_higher": true
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 3.3211844675762583e-06,
+          "ratio": 3.714210003404672,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 4.414504048207021e-05,
+          "ratio": 13.371783774716247,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 6.590023728610296e-06,
+          "ratio": 5.248913498317722,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 8.076031292667596e-06,
+          "ratio": 8.607345927560427,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 4.1193897830843516e-05,
+          "ratio": 2.9238464704756058,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 1.44906693840736e-05,
+          "ratio": 11.758381818421192,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 6.137050229976915e-06,
+          "ratio": 29.53897816286975,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 5.767201439153575e-05,
+          "ratio": 1.9532916408907783,
+          "paul_higher": true
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 4.8103810844713215e-05,
+          "ratio": 10.753225013989994,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 3.297478006856787e-05,
+          "ratio": 7.496179552575475,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 1.0928778703208595e-05,
+          "ratio": 24.089059563200085,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.0015845280921316577,
+          "ratio": 32.45774090707099,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.0014814873003731847,
+          "ratio": 7.977753433656598,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 8.129034461398671e-09,
+          "ratio": 13.684555446272993,
+          "paul_higher": true
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 3.043948584555236e-08,
+          "ratio": 11.39760398848053,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 6.911219701567091e-08,
+          "ratio": 2.8745136855882403,
+          "paul_higher": true
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 3.2989463980430546e-09,
+          "ratio": 6.558656111077824,
+          "paul_higher": true
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 4.812692998395251e-08,
+          "ratio": 9.036858821738322,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 1.6756158889533985e-08,
+          "ratio": 17.735365979498045,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 2.479858074682813e-07,
+          "ratio": 0.693786390004234,
+          "paul_higher": false
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 1.601635973202792e-07,
+          "ratio": 4.868544907238869,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.336750941260695e-08,
+          "ratio": 65.04971357366321,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 1.211150740749001e-07,
+          "ratio": 1.2116389707273763,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 2.5706176260049344e-08,
+          "ratio": 3.9285038875215745,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 6.822081595599302e-07,
+          "ratio": 4.625199198491552,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 2.84956560386213e-07,
+          "ratio": 1.0610665874882328,
+          "paul_higher": true
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 2.3878736419585366e-07,
+          "ratio": 1.2438561576772367,
+          "paul_higher": true
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 2.332787587772742e-07,
+          "ratio": 4.223769936061751,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 3.9224218894161515e-07,
+          "ratio": 5.215992114855043,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 1.7900803579429771e-07,
+          "ratio": 19.00163421332681,
+          "paul_higher": true
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 1.4104478654589207e-06,
+          "ratio": 1.4519153768580828,
+          "paul_higher": true
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 5.26863869753728e-06,
+          "ratio": 1.3780285404786043,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 2.7092626467994994e-06,
+          "ratio": 5.198805827716965,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 1.8359169801666714e-06,
+          "ratio": 32.407093389410754,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 7.711683910458528e-06,
+          "ratio": 4.386413479972586,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 1.8297826035720796e-05,
+          "ratio": 0.9570025629191979,
+          "paul_higher": false
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 8.01597457428043e-06,
+          "ratio": 11.461813505340562,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 5.3626469132679615,
+          "ratio": 0.40602722555326515,
+          "paul_higher": false
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.0010803998084958156,
+          "ratio": 5.636221978701316,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.0023126220790244865,
+          "ratio": 4.175949287688384,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 2.493345790582724e-05,
+          "ratio": 8.564736682265446,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 8.919667167013966e-05,
+          "ratio": 25.883248110177274,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.00016651343775078828,
+          "ratio": 15.703654120125531,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.00014706241806420275,
+          "ratio": 18.00583361922365,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.00014020632345178332,
+          "ratio": 15.431493588970229,
+          "paul_higher": true
+        }
+      }
+    },
+    "Philo of Alexandria": {
+      "author_name": "Philo of Alexandria",
+      "total_comparisons": 66,
+      "paul_higher_count": 55,
+      "paul_higher_percentage": 83.33333333333334,
+      "consistency_score": 0.16666666666666663,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 4.952946449691494e-07,
+          "ratio": 1.1160192363777584,
+          "paul_higher": true
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 1.7073842296470735e-06,
+          "ratio": 1.2475889365068908,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 2.0860661135479918e-07,
+          "ratio": 0.007361649677863804,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 1.717151033058335e-06,
+          "ratio": 0.8131456223364695,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 5.942760445844301e-07,
+          "ratio": 1.2652542660551596,
+          "paul_higher": true
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 6.574316120427201e-06,
+          "ratio": 4.491954928419494,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 2.808280182469996e-06,
+          "ratio": 0.6463347021852154,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 1.8726518171985933e-06,
+          "ratio": 0.8448896168350416,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 1.3552890040629205e-05,
+          "ratio": 3.5897948755569407,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 2.772420667178205e-06,
+          "ratio": 4.1216675312631725,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 5.02205681409781e-06,
+          "ratio": 3.8105518372086187,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 7.538378786949082e-06,
+          "ratio": 3.756702901648882,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 5.404908621582348e-06,
+          "ratio": 0.31967523754002597,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 5.703749632836635e-06,
+          "ratio": 4.914309983039675,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 5.127804580461831e-06,
+          "ratio": 11.107999170686554,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 4.798760282926503e-06,
+          "ratio": 0.8345060032409526,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 2.5600512372248994e-05,
+          "ratio": 3.466741567296494,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 5.2885533620972055e-05,
+          "ratio": 1.4201393758516752,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 1.2691376097864294e-06,
+          "ratio": 0.7080180352075526,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 2.436711911179756e-06,
+          "ratio": 0.38758655886273674,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 6.696455150882973e-06,
+          "ratio": 0.4803808558051731,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 7.896204277761956e-06,
+          "ratio": 1.5622159886826366,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 4.7772662736378935e-05,
+          "ratio": 12.356395943632965,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 1.3458242363556327e-05,
+          "ratio": 2.5702066859045756,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 1.7749556079643872e-05,
+          "ratio": 3.9163342872284232,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 1.728312517439994e-05,
+          "ratio": 6.96891514482862,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 3.351590997912325e-05,
+          "ratio": 5.083759430329536,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 2.3798406581463577e-05,
+          "ratio": 7.61740884236016,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 9.421413262285892e-05,
+          "ratio": 1.1956832853862884,
+          "paul_higher": true
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 6.538577115161018e-05,
+          "ratio": 7.911065250637104,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 3.8755546901734075e-05,
+          "ratio": 6.378051449703881,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 2.2030115462353587e-05,
+          "ratio": 11.950187078433888,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.013090513136292099,
+          "ratio": 3.9288148400997303,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.010208796907760631,
+          "ratio": 1.157721179513932,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 2.4606440331189293e-08,
+          "ratio": 4.520858007676619,
+          "paul_higher": true
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 6.988095084751918e-08,
+          "ratio": 4.964689247540207,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 1.1039666246171621e-07,
+          "ratio": 1.7995467592284342,
+          "paul_higher": true
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 3.083447714100892e-08,
+          "ratio": 0.7017033191351625,
+          "paul_higher": false
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 6.492419567222493e-08,
+          "ratio": 6.698831880557656,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 7.562755357083885e-08,
+          "ratio": 3.9294753867470438,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 7.528210111793925e-08,
+          "ratio": 2.2853928833118826,
+          "paul_higher": true
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 1.4937972649985253e-07,
+          "ratio": 5.22000999954617,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.3879113482115164e-07,
+          "ratio": 6.2651887644253925,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 2.6881884440790905e-08,
+          "ratio": 5.458982758999031,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 1.437663348095669e-07,
+          "ratio": 0.7024371422189064,
+          "paul_higher": false
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 2.3134564684055555e-07,
+          "ratio": 13.639109600258296,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 2.9889548355289587e-07,
+          "ratio": 1.0115839875441774,
+          "paul_higher": true
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 2.1348661173879524e-07,
+          "ratio": 1.391268196686429,
+          "paul_higher": true
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 2.3948407015576805e-07,
+          "ratio": 4.114327134177949,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 2.9917815684362506e-07,
+          "ratio": 6.838507818277382,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 5.139293006862054e-07,
+          "ratio": 6.6185080571738215,
+          "paul_higher": true
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 8.492913976445276e-07,
+          "ratio": 2.411246540111076,
+          "paul_higher": true
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.4175912918794614e-06,
+          "ratio": 5.121599248151803,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 1.8481043771992328e-06,
+          "ratio": 7.621285145345835,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 4.723897726911063e-06,
+          "ratio": 12.594839361683418,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 4.519851689209593e-06,
+          "ratio": 7.484014207563171,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 3.7756982447961408e-06,
+          "ratio": 4.637835249723431,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 8.923737799441327e-06,
+          "ratio": 10.295865667378305,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 0.4343756479017881,
+          "ratio": 5.012667395913215,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.0015018048144225002,
+          "ratio": 4.0547034394548795,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.0021718386615351107,
+          "ratio": 4.446643617978807,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 2.528816441544379e-05,
+          "ratio": 8.44460270162366,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.00017421935865012577,
+          "ratio": 13.251682254649252,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.0006076570890568429,
+          "ratio": 4.303199090213899,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.00044854608688760434,
+          "ratio": 5.90347683039373,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.0002765988232460128,
+          "ratio": 7.8221337173041245,
+          "paul_higher": true
+        }
+      }
+    },
+    "Pedianus Discorides": {
+      "author_name": "Pedianus Discorides",
+      "total_comparisons": 66,
+      "paul_higher_count": 43,
+      "paul_higher_percentage": 65.15151515151516,
+      "consistency_score": 0.3484848484848485,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 1.9874411036461613e-07,
+          "ratio": 2.781256513445214,
+          "paul_higher": true
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 1.9993685706056336e-08,
+          "ratio": 106.53931979278795,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 1.069400076157652e-08,
+          "ratio": 0.1436028318604612,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 3.8528371650327214e-05,
+          "ratio": 0.03624066592002138,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 9.970474285928494e-07,
+          "ratio": 0.7541369438021825,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 1.033301850730612e-06,
+          "ratio": 28.579772384284386,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 6.108806152713977e-06,
+          "ratio": 0.2971266218003975,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 6.035678796802995e-05,
+          "ratio": 0.026213854805136782,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 0.0006904268592962921,
+          "ratio": 0.07046668964533823,
+          "paul_higher": false
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 0.0003346180026383874,
+          "ratio": 0.034149376772355654,
+          "paul_higher": false
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 1.230838572330991e-05,
+          "ratio": 1.55477803911237,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 4.818254937908181e-05,
+          "ratio": 0.5877532390379229,
+          "paul_higher": false
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 1.0688018871410018e-06,
+          "ratio": 1.6165909400743126,
+          "paul_higher": true
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 3.114144146072635e-05,
+          "ratio": 0.9000865870887076,
+          "paul_higher": false
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 4.492993320122863e-06,
+          "ratio": 12.677439063197882,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 1.8842145227721064e-06,
+          "ratio": 2.1253388166888523,
+          "paul_higher": true
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 0.0012536833377820018,
+          "ratio": 0.0707916885471092,
+          "paul_higher": false
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 0.0007827505586783427,
+          "ratio": 0.09594988834614557,
+          "paul_higher": false
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 4.974213783345442e-07,
+          "ratio": 1.8064609926850717,
+          "paul_higher": true
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 1.0209647375421745e-06,
+          "ratio": 0.9250434905985095,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 2.9579588540964455e-07,
+          "ratio": 10.875231924836083,
+          "paul_higher": true
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 3.1200934298342226e-06,
+          "ratio": 3.9535920478122906,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 5.552025075473932e-05,
+          "ratio": 10.632119416390593,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 3.414895482937487e-06,
+          "ratio": 10.129289366590514,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 6.741129276847433e-06,
+          "ratio": 10.311802696995844,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 9.323264804521093e-06,
+          "ratio": 12.918718421409398,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 0.00022955915124975827,
+          "ratio": 0.7422349424748671,
+          "paul_higher": false
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 1.6975035167234314e-05,
+          "ratio": 10.679341217368362,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.0004211520424188509,
+          "ratio": 0.26748122359165644,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 3.4655187736588346e-05,
+          "ratio": 14.926224205603924,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 7.100009343190967e-05,
+          "ratio": 3.481472490423219,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 0.0017486573444172862,
+          "ratio": 0.15055208041479,
+          "paul_higher": false
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.05703625920793486,
+          "ratio": 0.9017106484295855,
+          "paul_higher": false
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.0007884174379536031,
+          "ratio": 14.990714091950794,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 5.9380843011101565e-08,
+          "ratio": 1.873368870678995,
+          "paul_higher": true
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 1.7314177185208449e-07,
+          "ratio": 2.003775296795239,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 4.503771853036775e-07,
+          "ratio": 0.441105727921504,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 5.724039853517811e-10,
+          "ratio": 37.799623181075624,
+          "paul_higher": true
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 1.921321128460977e-09,
+          "ratio": 226.36313385937822,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 2.7799646262762396e-08,
+          "ratio": 10.689942149176646,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 3.427731878932134e-07,
+          "ratio": 0.5019330105518743,
+          "paul_higher": false
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 3.1608245867240644e-06,
+          "ratio": 0.24669627961444815,
+          "paul_higher": false
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.3137897725776544e-07,
+          "ratio": 6.618659062760608,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 9.072492433281149e-09,
+          "ratio": 16.1750196840461,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 1.7898076341915502e-07,
+          "ratio": 0.5642327781026257,
+          "paul_higher": false
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 8.931531936321609e-07,
+          "ratio": 3.5328190676553697,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 1.3176355463034388e-07,
+          "ratio": 2.294700427289121,
+          "paul_higher": true
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 7.169020618899437e-07,
+          "ratio": 0.41430642917599325,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 1.6313816227509258e-07,
+          "ratio": 6.039762826209591,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 6.184572590333065e-07,
+          "ratio": 3.3081221616363385,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 1.2116858693460878e-06,
+          "ratio": 2.8072005323005214,
+          "paul_higher": true
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 5.32345334102136e-06,
+          "ratio": 0.3846846798367103,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 6.039809739736928e-06,
+          "ratio": 1.2020800004525682,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 7.901600121410227e-06,
+          "ratio": 1.7825415384957926,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 1.0034713147182786e-05,
+          "ratio": 5.929091560347174,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 9.923830960846002e-06,
+          "ratio": 3.408626607162532,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 7.398358123857616e-05,
+          "ratio": 0.23668854790316496,
+          "paul_higher": false
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 1.1382642864968777e-05,
+          "ratio": 8.071728747347114,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 0.194070420525092,
+          "ratio": 11.219538979328647,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 3.616396672061364e-11,
+          "ratio": 168382334.64466265,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.0001282789726080963,
+          "ratio": 75.28429895598657,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 5.26087617234597e-06,
+          "ratio": 40.59181295014834,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.0005857285970064921,
+          "ratio": 3.9415859072604853,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 2.99157352204895e-08,
+          "ratio": 87407.82780429511,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 6.582316851716926e-05,
+          "ratio": 40.22871415881549,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.00027056778352378187,
+          "ratio": 7.996491501321365,
+          "paul_higher": true
+        }
+      }
+    },
+    "Lesbonax": {
+      "author_name": "Lesbonax",
+      "total_comparisons": 66,
+      "paul_higher_count": 43,
+      "paul_higher_percentage": 65.15151515151516,
+      "consistency_score": 0.3484848484848485,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 1.4232567121994511e-08,
+          "ratio": 38.83757207835329,
+          "paul_higher": true
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 1.4232567121994511e-08,
+          "ratio": 149.6647552768064,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 9.171163074468658e-08,
+          "ratio": 0.016744755063351536,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 1.2418209571247489e-05,
+          "ratio": 0.11243922381973978,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 6.48518711205971e-06,
+          "ratio": 0.11594273035339268,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 9.451182516365923e-08,
+          "ratio": 312.46388107523154,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 5.1302951464605946e-05,
+          "ratio": 0.03537981507051543,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 1.4232567121994511e-08,
+          "ratio": 111.16645807721588,
+          "paul_higher": true
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 4.305351554403343e-05,
+          "ratio": 1.1300376891888884,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 3.0317894461053187e-09,
+          "ratio": 3769.059972680714,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 5.013906012870214e-06,
+          "ratio": 3.8167464189404683,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 0.00017053217698090683,
+          "ratio": 0.16606513775890344,
+          "paul_higher": false
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 8.145491861576524e-06,
+          "ratio": 0.21211922826131954,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 0.00010791688219961372,
+          "ratio": 0.2597368751773324,
+          "paul_higher": false
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 8.421637350292627e-07,
+          "ratio": 67.63488696795233,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 5.055087819513144e-06,
+          "ratio": 0.7921908396444242,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 2.697922054990333e-05,
+          "ratio": 3.2895820774659765,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 4.2445262786408046e-06,
+          "ratio": 17.694513775544426,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 2.3656379316971977e-07,
+          "ratio": 3.798435529161167,
+          "paul_higher": true
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 2.852610689840517e-05,
+          "ratio": 0.03310780499973537,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 1.2776487078222312e-05,
+          "ratio": 0.25177882124776557,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 3.504748599697776e-06,
+          "ratio": 3.5196751554983683,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.00016518201604273275,
+          "ratio": 3.573621088990872,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 7.640583121286415e-05,
+          "ratio": 0.4527202172170441,
+          "paul_higher": false
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 0.00039876250734339157,
+          "ratio": 0.1743222940413809,
+          "paul_higher": false
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 8.438489046630571e-05,
+          "ratio": 1.427324632552995,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 1.436470261202057e-05,
+          "ratio": 11.861493274483923,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 1.2547902786442027e-05,
+          "ratio": 14.447210487126004,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.0006939235689522994,
+          "ratio": 0.16233814308166708,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 8.480691976802228e-05,
+          "ratio": 6.099397354113763,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.00018596625910366772,
+          "ratio": 1.3291920442561438,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 0.0005560243103236679,
+          "ratio": 0.47347570285438695,
+          "paul_higher": false
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.0006682981055523822,
+          "ratio": 76.95697750313866,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.013988960354158541,
+          "ratio": 0.8448762522911408,
+          "paul_higher": false
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 1.3129824209247802e-08,
+          "ratio": 8.472483792534113,
+          "paul_higher": true
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 1.9292269501296762e-07,
+          "ratio": 1.7983224071032402,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 4.5190719404652134e-07,
+          "ratio": 0.4396122893811808,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 4.215754676267494e-09,
+          "ratio": 5.132332551380745,
+          "paul_higher": true
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 2.9002841698429615e-07,
+          "ratio": 1.4995643403184618,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 6.74520748202799e-08,
+          "ratio": 4.405744539486822,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 2.6975449954445697e-08,
+          "ratio": 6.3779910409742495,
+          "paul_higher": true
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 5.27200862278984e-09,
+          "ratio": 147.9063715275312,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.6863018705069976e-08,
+          "ratio": 51.56565818324642,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 5.434185354735643e-07,
+          "ratio": 0.2700455249723824,
+          "paul_higher": false
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 5.835032996300621e-07,
+          "ratio": 0.17306982400089896,
+          "paul_higher": false
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 4.215754676267494e-09,
+          "ratio": 748.4659035223178,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 1.7365342520373573e-06,
+          "ratio": 0.17411570474734236,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 1.4879008710803312e-07,
+          "ratio": 1.996215870986567,
+          "paul_higher": true
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 4.128997696166881e-06,
+          "ratio": 0.238633169730262,
+          "paul_higher": false
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 8.316507274589247e-06,
+          "ratio": 0.24600858233891168,
+          "paul_higher": false
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 1.8078634493579112e-06,
+          "ratio": 1.8814724190687244,
+          "paul_higher": true
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 3.0873764554839367e-06,
+          "ratio": 0.6632981023350691,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 3.237281021196874e-06,
+          "ratio": 2.2427260553339705,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 5.7256890954555204e-05,
+          "ratio": 0.24599537631507687,
+          "paul_higher": false
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 2.928457426304174e-05,
+          "ratio": 2.031674850282985,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 1.5711719572583308e-05,
+          "ratio": 2.1529555757315015,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 1.3672451369178312e-07,
+          "ratio": 128.075543581815,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 1.0777831022970875e-06,
+          "ratio": 85.24684181644204,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 0.0002133886626286294,
+          "ratio": 10203.825362575013,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.00012309747303813039,
+          "ratio": 49.46789723735904,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 5.5407846995978935e-06,
+          "ratio": 1742.9647689244434,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 7.83422814510971e-08,
+          "ratio": 2725.8397073240894,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 3.514484012474705e-05,
+          "ratio": 65.69099689301437,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.00022666898508828958,
+          "ratio": 11.536070679334086,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 5.942241417825265e-05,
+          "ratio": 44.561996814223185,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 1.4058195844422461e-08,
+          "ratio": 153902.60638157764,
+          "paul_higher": true
+        }
+      }
+    },
+    "Chariton": {
+      "author_name": "Chariton",
+      "total_comparisons": 66,
+      "paul_higher_count": 44,
+      "paul_higher_percentage": 66.66666666666666,
+      "consistency_score": 0.33333333333333337,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 5.008259663878124e-06,
+          "ratio": 0.11036934754945134,
+          "paul_higher": false
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 2.1322742279666772e-05,
+          "ratio": 0.09989867378856293,
+          "paul_higher": false
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 6.760264451462456e-07,
+          "ratio": 0.0022716401174928884,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 7.5643866532859496e-06,
+          "ratio": 0.18458784689640167,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 8.012918842081202e-07,
+          "ratio": 0.9383725399489283,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 1.9310236878626237e-06,
+          "ratio": 15.293200121655687,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 4.405442582405055e-06,
+          "ratio": 0.4120105758814541,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 9.238224081721752e-07,
+          "ratio": 1.712649598345192,
+          "paul_higher": true
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 0.00020087760237704594,
+          "ratio": 0.24219770965564272,
+          "paul_higher": false
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 1.764401708426035e-06,
+          "ratio": 6.476414181839032,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 7.902578407566404e-06,
+          "ratio": 2.4215903762756397,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 2.1901295243591567e-06,
+          "ratio": 12.93049070736874,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 8.013489270268991e-07,
+          "ratio": 2.1561337255381057,
+          "paul_higher": true
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 1.0345150037576257e-05,
+          "ratio": 2.7094816082508015,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 9.685552272073838e-06,
+          "ratio": 5.880888092612268,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 1.1791246997709307e-07,
+          "ratio": 33.96243217527709,
+          "paul_higher": true
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 0.0003035432451573318,
+          "ratio": 0.2923812728527788,
+          "paul_higher": false
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 1.3262342653725909e-05,
+          "ratio": 5.6630137426716365,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 1.599166133001773e-06,
+          "ratio": 0.561900542004538,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 9.191496168659751e-06,
+          "ratio": 0.10275114815521012,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 1.2841932731847612e-05,
+          "ratio": 0.2504956943330214,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 2.617326276728301e-06,
+          "ratio": 4.713045019378946,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.0006776239589854811,
+          "ratio": 0.8711290801112098,
+          "paul_higher": false
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 1.8204808146302293e-05,
+          "ratio": 1.9000730040850542,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 6.177124984334267e-05,
+          "ratio": 1.1253325007035568,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 6.149754914298038e-05,
+          "ratio": 1.9585273633883122,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 2.1562270260601755e-05,
+          "ratio": 7.902081801366334,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 3.225590376447088e-05,
+          "ratio": 5.62012442904796,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 2.834189490780195e-07,
+          "ratio": 397.469061228186,
+          "paul_higher": true
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 3.923152506545767e-05,
+          "ratio": 13.185087787960018,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 2.448247339621249e-06,
+          "ratio": 100.96401131550377,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 8.706470887501683e-08,
+          "ratio": 3023.7739784158157,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.0088974980888937,
+          "ratio": 5.780299333650052,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.02251640754666848,
+          "ratio": 0.5249034675258196,
+          "paul_higher": false
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 2.1439196221764175e-07,
+          "ratio": 0.5188731035482831,
+          "paul_higher": false
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 3.408619782468574e-08,
+          "ratio": 10.178231290710489,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 1.0949742328525248e-07,
+          "ratio": 1.814325398736333,
+          "paul_higher": true
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 2.5118397559451235e-09,
+          "ratio": 8.613867545663592,
+          "paul_higher": true
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 6.817598864727829e-08,
+          "ratio": 6.3793174168516655,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 2.907755287785657e-08,
+          "ratio": 10.220138247700126,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 1.088782357828463e-08,
+          "ratio": 15.801980707957993,
+          "paul_higher": true
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 1.5869918652847444e-06,
+          "ratio": 0.4913469836335891,
+          "paul_higher": false
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.9352054908785922e-07,
+          "ratio": 4.49333501058096,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 5.8865153191699796e-09,
+          "ratio": 24.929476224037728,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 6.750859322452222e-08,
+          "ratio": 1.4959104989057246,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 9.762492773563732e-08,
+          "ratio": 32.32113668084333,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 1.9391121808827675e-06,
+          "ratio": 0.1559259377009004,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 1.0737221694408123e-09,
+          "ratio": 276.62382484401354,
+          "paul_higher": true
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 7.78245328595095e-07,
+          "ratio": 1.266073526999468,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 2.685211892380456e-06,
+          "ratio": 0.7619257796520541,
+          "paul_higher": false
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 7.750742620652305e-06,
+          "ratio": 0.43885410519838564,
+          "paul_higher": false
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 1.7410170653574198e-06,
+          "ratio": 1.1762382947671202,
+          "paul_higher": true
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.5112154453854946e-05,
+          "ratio": 0.48043014097333825,
+          "paul_higher": false
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 2.3519981734800088e-07,
+          "ratio": 59.88495482612179,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 5.398713499491645e-06,
+          "ratio": 11.020539066773711,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 2.754983895948907e-07,
+          "ratio": 122.78341919843416,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 2.096296385321587e-05,
+          "ratio": 0.83533352128297,
+          "paul_higher": false
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 0.00017091593561833658,
+          "ratio": 0.5375602064345893,
+          "paul_higher": false
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 2.8947882083526926,
+          "ratio": 0.7521726948912202,
+          "paul_higher": false
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.004969164785325053,
+          "ratio": 1.225431920553723,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.006800729859189673,
+          "ratio": 1.4200523654891126,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 7.060643648808599e-05,
+          "ratio": 3.0244905728643277,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 5.131316825907569e-07,
+          "ratio": 4499.234137685327,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 1.2112728879723779e-05,
+          "ratio": 215.8778140546528,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 5.935098846469069e-06,
+          "ratio": 446.1562477396804,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 7.83947852364523e-05,
+          "ratio": 27.5986849757099,
+          "paul_higher": true
+        }
+      }
+    },
+    "Dionysius of Halicarnassus": {
+      "author_name": "Dionysius of Halicarnassus",
+      "total_comparisons": 66,
+      "paul_higher_count": 46,
+      "paul_higher_percentage": 69.6969696969697,
+      "consistency_score": 0.303030303030303,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 4.675199304219038e-06,
+          "ratio": 0.11823204006760472,
+          "paul_higher": false
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 3.884009875013237e-07,
+          "ratio": 5.484315807170212,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 2.4249035908068547e-06,
+          "ratio": 0.0006332989068523491,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 1.4540638228882697e-05,
+          "ratio": 0.09602699850192356,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 2.6981079831616367e-06,
+          "ratio": 0.2786805811025212,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 6.710875726509743e-06,
+          "ratio": 4.400548140309511,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 5.077331928778476e-06,
+          "ratio": 0.3574887284995898,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 1.8692431091573036e-06,
+          "ratio": 0.8464303377914538,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 2.6734404144986508e-05,
+          "ratio": 1.819830917232585,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 9.252927331571587e-06,
+          "ratio": 1.2349601199094842,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 7.023372651527329e-06,
+          "ratio": 2.724731944184239,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 1.540804601601932e-05,
+          "ratio": 1.8379650108272683,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 5.366276202602562e-06,
+          "ratio": 0.3219766151150601,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 1.5822849304860257e-05,
+          "ratio": 1.7714883850153378,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 2.4714927440410597e-05,
+          "ratio": 2.3046658406967366,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 6.085060302748091e-06,
+          "ratio": 0.6581026423695248,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 7.326020093349902e-05,
+          "ratio": 1.2114403080265332,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 5.960265194143248e-05,
+          "ratio": 1.260092064055648,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 5.477013691040897e-07,
+          "ratio": 1.6406245585232875,
+          "paul_higher": true
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 1.754319998688565e-06,
+          "ratio": 0.5383492095512873,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 4.2560633971895625e-06,
+          "ratio": 0.7558272882791942,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 2.4023065171170015e-05,
+          "ratio": 0.513488869331622,
+          "paul_higher": false
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.00019665497798325104,
+          "ratio": 3.001693331671541,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 1.8084578021387944e-05,
+          "ratio": 1.9127050939440133,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 4.796855716713903e-05,
+          "ratio": 1.449140836477216,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 2.4646596799373583e-05,
+          "ratio": 4.88686668420306,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 0.00012773274853578428,
+          "ratio": 1.3339321777352176,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 5.448772680793635e-05,
+          "ratio": 3.3270279996580516,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.0001453698581129747,
+          "ratio": 0.774921741594966,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 0.00012788575822628514,
+          "ratio": 4.044790516300785,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.00022032897336997313,
+          "ratio": 1.1218900007562902,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 5.439801348182425e-05,
+          "ratio": 4.839588512227337,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.008322002385431912,
+          "ratio": 6.180027341065901,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.00814812783847875,
+          "ratio": 1.450509936976812,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 1.5843441490813785e-07,
+          "ratio": 0.7021342103997644,
+          "paul_higher": false
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 1.0361940591580318e-07,
+          "ratio": 3.3481875543898694,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 2.1019344048552724e-07,
+          "ratio": 0.9451482201524536,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 2.3673425711571937e-08,
+          "ratio": 0.9139638351143631,
+          "paul_higher": false
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 7.64179736806812e-08,
+          "ratio": 5.691282441039293,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 1.458828033368257e-07,
+          "ratio": 2.0370914427135047,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 8.802737899510608e-08,
+          "ratio": 1.954496204473713,
+          "paul_higher": true
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 6.963923215987472e-07,
+          "ratio": 1.119718931231974,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.4064185683049484e-07,
+          "ratio": 6.182744440947876,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 5.0637817167226986e-08,
+          "ratio": 2.8979871546804676,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 8.222566662640461e-08,
+          "ratio": 1.2281665508381465,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 4.003346903251116e-07,
+          "ratio": 7.8817766959903715,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 4.451330793280115e-07,
+          "ratio": 0.6792527878804999,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 3.672600115870335e-07,
+          "ratio": 0.8087380165540897,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 2.8202053930738135e-07,
+          "ratio": 3.493773221145894,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 2.1172843069688868e-06,
+          "ratio": 0.9663001600205084,
+          "paul_higher": false
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 7.625766041595969e-06,
+          "ratio": 0.44604636424139255,
+          "paul_higher": false
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 1.4837831045850725e-06,
+          "ratio": 1.3801551842640314,
+          "paul_higher": true
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 4.892436989102145e-06,
+          "ratio": 1.483991415903509,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 5.637432716051383e-06,
+          "ratio": 2.49846537358988,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 4.055223011134502e-06,
+          "ratio": 14.671630356235646,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 2.102211299712723e-05,
+          "ratio": 1.6090977278423708,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 9.121211886803484e-06,
+          "ratio": 1.919817961620795,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 1.7111438232306444e-05,
+          "ratio": 5.369367810385968,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 4.35422932810178,
+          "ratio": 0.5000610863013956,
+          "paul_higher": false
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.004398203712593665,
+          "ratio": 1.3845136661116235,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.007529245222899912,
+          "ratio": 1.2826508152798828,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 9.453223154450192e-05,
+          "ratio": 2.2590020150029995,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.0004124296855007957,
+          "ratio": 5.597801672876409,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.0004920842648591922,
+          "ratio": 5.3138651640073595,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.000464851527985361,
+          "ratio": 5.696402554125055,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.00037853324316285093,
+          "ratio": 5.715727800816873,
+          "paul_higher": true
+        }
+      }
+    },
+    "Adamantius": {
+      "author_name": "Adamantius",
+      "total_comparisons": 66,
+      "paul_higher_count": 56,
+      "paul_higher_percentage": 84.84848484848484,
+      "consistency_score": 0.1515151515151515,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 4.8214249513307175e-08,
+          "ratio": 11.464626267964645,
+          "paul_higher": true
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 2.797010682897684e-10,
+          "ratio": 7615.679440549173,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 3.770591528710853e-09,
+          "ratio": 0.40728060347745,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 3.791066812328212e-07,
+          "ratio": 3.6831158999395837,
+          "paul_higher": true
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 6.642105235561514e-07,
+          "ratio": 1.132036114994301,
+          "paul_higher": true
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 2.804496545626553e-06,
+          "ratio": 10.530065278273698,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 2.6327556076026343e-06,
+          "ratio": 0.6894255319969453,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 2.430511311380289e-06,
+          "ratio": 0.6509675840182947,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 9.834409601278059e-06,
+          "ratio": 4.947129231887463,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 4.34770815623686e-06,
+          "ratio": 2.628280426440117,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 1.7394472825087034e-06,
+          "ratio": 11.001660131904986,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 5.459124097600668e-06,
+          "ratio": 5.187544550435598,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 1.1117335985677989e-05,
+          "ratio": 0.15541632003497471,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 1.9748983627494178e-07,
+          "ratio": 141.93132310052204,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 4.8097549624565186e-06,
+          "ratio": 11.842526172709919,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 9.65521450433129e-06,
+          "ratio": 0.414759740699699,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 6.114460093314557e-05,
+          "ratio": 1.4514831895297158,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 2.8863384364839454e-05,
+          "ratio": 2.6020797754944005,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 2.705344106770543e-06,
+          "ratio": 0.33214714336715273,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 9.17963496690321e-07,
+          "ratio": 1.0288391510110495,
+          "paul_higher": true
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 7.034148798129878e-09,
+          "ratio": 457.31885243845903,
+          "paul_higher": true
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 1.524110190080457e-07,
+          "ratio": 80.93625154473096,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 1.645230334314619e-05,
+          "ratio": 35.87934915497705,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 2.846769857722284e-05,
+          "ratio": 1.2150776575600208,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 2.237984009689833e-08,
+          "ratio": 3106.0630798442116,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 5.128007020834952e-06,
+          "ratio": 23.487610740094794,
+          "paul_higher": true
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 1.298840236753496e-05,
+          "ratio": 13.118381968850336,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 2.4203863774386868e-05,
+          "ratio": 7.489803876667006,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 5.6694089775000364e-05,
+          "ratio": 1.9869842530568915,
+          "paul_higher": true
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 2.0955814589732814e-05,
+          "ratio": 24.683893810410378,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 9.785251316736865e-05,
+          "ratio": 2.5260963065698934,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 1.7015249122172343e-05,
+          "ratio": 15.472239004221727,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.006326834887067536,
+          "ratio": 8.12889907709012,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 6.22169908817362e-05,
+          "ratio": 189.96322756811867,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 2.557828913394996e-09,
+          "ratio": 43.49087705949131,
+          "paul_higher": true
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 6.048153298808344e-09,
+          "ratio": 57.362501930782834,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 9.558308662821358e-09,
+          "ratio": 20.784425693988464,
+          "paul_higher": true
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 6.6059660472453195e-09,
+          "ratio": 3.275320339054076,
+          "paul_higher": true
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 3.6238542464990725e-08,
+          "ratio": 12.00148356432456,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 3.561520979011188e-11,
+          "ratio": 8344.092652207602,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 3.647312864410466e-08,
+          "ratio": 4.717148885540234,
+          "paul_higher": true
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 1.4947599772219377e-06,
+          "ratio": 0.5216648009989668,
+          "paul_higher": false
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.4225382696081462e-09,
+          "ratio": 611.2683764373221,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 4.6267364470194246e-08,
+          "ratio": 3.1717333669657752,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 6.741592601919173e-10,
+          "ratio": 149.7966716976788,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 5.976605142758912e-07,
+          "ratio": 5.279499912461039,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 3.3734663503179964e-07,
+          "ratio": 0.8962824991062445,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 9.890759608045996e-07,
+          "ratio": 0.3002975960399545,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 4.661167772568274e-08,
+          "ratio": 21.138818770780894,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 5.8022863723267235e-08,
+          "ratio": 35.26079261428328,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 6.022153232524456e-06,
+          "ratio": 0.5648220970264964,
+          "paul_higher": false
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 2.8805095252690235e-07,
+          "ratio": 7.109335782964333,
+          "paul_higher": true
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 6.35704308473131e-08,
+          "ratio": 114.20930136708775,
+          "paul_higher": true
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 1.3615425621246132e-06,
+          "ratio": 10.344833006922942,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 3.7843834231527283e-06,
+          "ratio": 15.721645081591708,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 1.0562270421997759e-06,
+          "ratio": 32.0259119551353,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 5.867708116489625e-06,
+          "ratio": 2.9843110912119606,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 3.591287982959529e-06,
+          "ratio": 25.58346923719522,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 0.08258430042082875,
+          "ratio": 26.365551766141866,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.0005619267547128061,
+          "ratio": 10.83659586477781,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.0009422008355092783,
+          "ratio": 10.249823773903492,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 4.799678516953962e-05,
+          "ratio": 4.449225105128187,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.000134999222022622,
+          "ratio": 17.101576948742515,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 7.557924862931892e-06,
+          "ratio": 345.9771670417301,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 1.3779399962485194e-08,
+          "ratio": 192169.57476479016,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 2.461436496756078e-06,
+          "ratio": 878.996059549241,
+          "paul_higher": true
+        }
+      }
+    },
+    "Musonius Rufus": {
+      "author_name": "Musonius Rufus",
+      "total_comparisons": 66,
+      "paul_higher_count": 37,
+      "paul_higher_percentage": 56.060606060606055,
+      "consistency_score": 0.43939393939393945,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 1.4235424364308606e-05,
+          "ratio": 0.03882977685205872,
+          "paul_higher": false
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 2.0913859014018494e-06,
+          "ratio": 1.0185177560230376,
+          "paul_higher": true
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 3.307949459144553e-06,
+          "ratio": 0.00046424191549693494,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 2.5469273173316432e-05,
+          "ratio": 0.054822681272459546,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 8.769428682044608e-07,
+          "ratio": 0.8574222197215328,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 4.622948198076199e-06,
+          "ratio": 6.388029982778087,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 4.515042455785723e-06,
+          "ratio": 0.4020092730387225,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 1.628393730298346e-05,
+          "ratio": 0.0971622554705172,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 2.8028293857614132e-05,
+          "ratio": 1.7358207910903807,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 9.86041696530399e-06,
+          "ratio": 1.1588755614615232,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 1.1033471014480117e-05,
+          "ratio": 1.73443223754444,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 4.73189137796994e-06,
+          "ratio": 5.9848054827517005,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 1.8484795262488893e-05,
+          "ratio": 0.09347225235395056,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 5.4029875400633935e-06,
+          "ratio": 5.187869406243176,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 1.932697809148676e-05,
+          "ratio": 2.9471575306593114,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 1.4161214489141321e-05,
+          "ratio": 0.28278607511291504,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 0.00018502580175398895,
+          "ratio": 0.4796647794179895,
+          "paul_higher": false
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 5.3437924891809465e-05,
+          "ratio": 1.4054593036710807,
+          "paul_higher": true
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 1.893298303794753e-06,
+          "ratio": 0.47460683564126244,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 7.1848700653008735e-06,
+          "ratio": 0.13144799780794017,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 3.7175832704442238e-06,
+          "ratio": 0.8653064698824439,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 2.290527521841669e-05,
+          "ratio": 0.5385474068744521,
+          "paul_higher": false
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.00013675221431714085,
+          "ratio": 4.316551209060378,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 6.027583171714752e-05,
+          "ratio": 0.573869551326261,
+          "paul_higher": false
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 0.00015167875290697077,
+          "ratio": 0.45829223754514636,
+          "paul_higher": false
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 0.00012500830787945527,
+          "ratio": 0.963493025551458,
+          "paul_higher": false
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 1.6577943599207943e-05,
+          "ratio": 10.277922735277272,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 2.3348451183172485e-05,
+          "ratio": 7.764206340948866,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.00017988951755637381,
+          "ratio": 0.6262191658222502,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 5.2918981539879536e-05,
+          "ratio": 9.774774324668357,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.00016894950432097192,
+          "ratio": 1.4630695313024864,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 0.00020502787863519893,
+          "ratio": 1.2840400187871213,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.0013258938620859602,
+          "ratio": 38.789079386394015,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.010467875569726174,
+          "ratio": 1.1290677194952545,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 3.008322880941356e-07,
+          "ratio": 0.3697815268315362,
+          "paul_higher": false
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 1.4124093066813061e-07,
+          "ratio": 2.456350320260574,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 3.2880919399369514e-07,
+          "ratio": 0.6041922178320418,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 2.470091715143458e-08,
+          "ratio": 0.8759454080589328,
+          "paul_higher": false
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 2.2464341365141047e-07,
+          "ratio": 1.9360294820997663,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 3.591692650953239e-07,
+          "ratio": 0.8273998896805209,
+          "paul_higher": false
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 3.856022124088575e-07,
+          "ratio": 0.44618306793654644,
+          "paul_higher": false
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 2.5197345286808915e-07,
+          "ratio": 3.0946262678986147,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 2.6855689445068085e-07,
+          "ratio": 3.2378712907816194,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 6.805829164697721e-08,
+          "ratio": 2.156206689008181,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 1.428928638711837e-08,
+          "ratio": 7.067309775662214,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 1.1016792376564713e-07,
+          "ratio": 28.641264398457295,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 2.5537149810704487e-07,
+          "ratio": 1.183992291045116,
+          "paul_higher": true
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 6.894215647123794e-06,
+          "ratio": 0.043082077575342805,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 2.2260111449926283e-07,
+          "ratio": 4.4263741008741215,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 9.760489365231749e-07,
+          "ratio": 2.096136871908132,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 2.2961200149352433e-08,
+          "ratio": 148.1388252915555,
+          "paul_higher": true
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 7.34340424964516e-06,
+          "ratio": 0.27886942819679594,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.873156655818457e-05,
+          "ratio": 0.38759889473868175,
+          "paul_higher": false
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 4.723726155569981e-06,
+          "ratio": 2.981741526313689,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 2.336059959856051e-05,
+          "ratio": 2.5468838152224698,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 3.993007658957996e-05,
+          "ratio": 0.8471467411848216,
+          "paul_higher": false
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 6.3442036689914516e-06,
+          "ratio": 2.760167757164422,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 2.5700961379289844e-05,
+          "ratio": 3.5748703823970613,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 2.210836518930956,
+          "ratio": 0.9848673247304773,
+          "paul_higher": false
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.008137795356393189,
+          "ratio": 0.7482829046130897,
+          "paul_higher": false
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.013513371028534452,
+          "ratio": 0.7146545819842034,
+          "paul_higher": false
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 0.00014382434143434762,
+          "ratio": 1.4847869241886273,
+          "paul_higher": true
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 5.7776621311302676e-05,
+          "ratio": 39.959061832309,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 3.58507510631285e-05,
+          "ratio": 72.93764719704166,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 1.8671069002513882e-05,
+          "ratio": 141.8227007220754,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 6.0296776479181456e-05,
+          "ratio": 35.882398824857574,
+          "paul_higher": true
+        }
+      }
+    },
+    "Heron of Alexandria": {
+      "author_name": "Heron of Alexandria",
+      "total_comparisons": 66,
+      "paul_higher_count": 14,
+      "paul_higher_percentage": 21.21212121212121,
+      "consistency_score": 0.7878787878787878,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 1.0875446009881723e-06,
+          "ratio": 0.5082626964983431,
+          "paul_higher": false
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 8.394164147970196e-06,
+          "ratio": 0.2537612605287347,
+          "paul_higher": false
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 2.1084438044593825e-06,
+          "ratio": 0.0007283517777577558,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 2.5630297139034512e-06,
+          "ratio": 0.544782543037864,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 6.701137900769579e-07,
+          "ratio": 1.122063613313322,
+          "paul_higher": true
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 9.265601310218007e-06,
+          "ratio": 3.1872223625220775,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 5.311070128939494e-06,
+          "ratio": 0.34175578392368566,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 7.157752574005275e-06,
+          "ratio": 0.22104481259164546,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 6.579028070558125e-05,
+          "ratio": 0.7395027760188606,
+          "paul_higher": false
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 9.270668996597012e-05,
+          "ratio": 0.12325967253394444,
+          "paul_higher": false
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 2.25297294844712e-05,
+          "ratio": 0.8494024676468785,
+          "paul_higher": false
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 0.000171873214401027,
+          "ratio": 0.16476941774407622,
+          "paul_higher": false
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 2.2953768191334395e-05,
+          "ratio": 0.07527371685049794,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 0.0001776539561582022,
+          "ratio": 0.15777860717296402,
+          "paul_higher": false
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 1.2791431778848737e-05,
+          "ratio": 4.452953352837195,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 3.515761871487925e-05,
+          "ratio": 0.11390402452147909,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 0.00013470300819277593,
+          "ratio": 0.6588595279026843,
+          "paul_higher": false
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 0.00037133569339161315,
+          "ratio": 0.20225588340861156,
+          "paul_higher": false
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 2.367998746591549e-06,
+          "ratio": 0.37946486170332,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 3.785653774173006e-06,
+          "ratio": 0.24947785532772895,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 9.358614910622376e-06,
+          "ratio": 0.3437312985910852,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 4.342917451405192e-05,
+          "ratio": 0.2840389372041291,
+          "paul_higher": false
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.0007439352878698689,
+          "ratio": 0.7934802202252769,
+          "paul_higher": false
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 6.564122691606167e-05,
+          "ratio": 0.526962491843259,
+          "paul_higher": false
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 6.04194714180015e-05,
+          "ratio": 1.1505098178843403,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 0.00013485117494409354,
+          "ratio": 0.893167099417401,
+          "paul_higher": false
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 9.843582793919392e-05,
+          "ratio": 1.7309431635775494,
+          "paul_higher": true
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 0.00034756575879911104,
+          "ratio": 0.5215766747394177,
+          "paul_higher": false
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.000550270964879039,
+          "ratio": 0.2047178041623227,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 0.00030781814117097493,
+          "ratio": 1.6804438493321272,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.0005589951987741761,
+          "ratio": 0.44219498243048416,
+          "paul_higher": false
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 0.00023461372644475274,
+          "ratio": 1.1221167879817906,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.0689812398702649,
+          "ratio": 0.7455679597976377,
+          "paul_higher": false
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.024986334134202502,
+          "ratio": 0.4730161829258691,
+          "paul_higher": false
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 1.0214716706132868e-06,
+          "ratio": 0.10890387468590756,
+          "paul_higher": false
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 2.7395406538975074e-07,
+          "ratio": 1.2664064860179436,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 3.686269607542518e-06,
+          "ratio": 0.05389295339552164,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 4.610593719231554e-07,
+          "ratio": 0.04692813175750699,
+          "paul_higher": false
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 8.109472511713936e-07,
+          "ratio": 0.5363064874570298,
+          "paul_higher": false
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 7.674945198452817e-07,
+          "ratio": 0.38720355993735595,
+          "paul_higher": false
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 1.3069689919040194e-06,
+          "ratio": 0.13163983170332075,
+          "paul_higher": false
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 4.469830104461102e-06,
+          "ratio": 0.17445040366980868,
+          "paul_higher": false
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.1060951397570147e-06,
+          "ratio": 0.7861463514561244,
+          "paul_higher": false
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 1.4323623569340208e-06,
+          "ratio": 0.10245155004338162,
+          "paul_higher": false
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 1.7628931898037913e-06,
+          "ratio": 0.05728470332462876,
+          "paul_higher": false
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 5.153854252927109e-06,
+          "ratio": 0.6122308621763838,
+          "paul_higher": false
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 2.1512973292441462e-06,
+          "ratio": 0.14054676729302515,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 2.2619233040704292e-06,
+          "ratio": 0.1313117614536418,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 6.462762334271932e-07,
+          "ratio": 1.5246047387819555,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 1.2797245749896081e-05,
+          "ratio": 0.15987285112888924,
+          "paul_higher": false
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 9.532709696046305e-06,
+          "ratio": 0.35681829467859577,
+          "paul_higher": false
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 1.1324057635427266e-05,
+          "ratio": 0.18084073836835432,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.0389327409113931e-05,
+          "ratio": 0.6988262289536991,
+          "paul_higher": false
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 3.756009155559879e-05,
+          "ratio": 0.3749972338631746,
+          "paul_higher": false
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 0.00014351812323753354,
+          "ratio": 0.41455902355268825,
+          "paul_higher": false
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 4.3596661495816084e-05,
+          "ratio": 0.775899646842667,
+          "paul_higher": false
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 0.00016309780095780866,
+          "ratio": 0.10736543539642401,
+          "paul_higher": false
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 4.689211513556523e-05,
+          "ratio": 1.9593401869021174,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 7.766008779670759,
+          "ratio": 0.2803731890589341,
+          "paul_higher": false
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.0012574857687564162,
+          "ratio": 4.8424986570232615,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.0037823114180538407,
+          "ratio": 2.553304436408325,
+          "paul_higher": true
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 0.00022403001535216378,
+          "ratio": 0.9532137968480365,
+          "paul_higher": false
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.001959805138001166,
+          "ratio": 1.178025069265265,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.003783211187148906,
+          "ratio": 0.6911772310448373,
+          "paul_higher": false
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.003223303158392142,
+          "ratio": 0.821511753993881,
+          "paul_higher": false
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.002044488001939784,
+          "ratio": 1.0582566292521605,
+          "paul_higher": true
+        }
+      }
+    },
+    "Clement of Rome": {
+      "author_name": "Clement of Rome",
+      "total_comparisons": 66,
+      "paul_higher_count": 34,
+      "paul_higher_percentage": 51.515151515151516,
+      "consistency_score": 0.48484848484848486,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 1.2527424936581732e-06,
+          "ratio": 0.4412386059056206,
+          "paul_higher": false
+        },
+        "particle_ουν_freq": {
+          "paul_variance": 2.1301136752740294e-06,
+          "author_variance": 2.0730841142301657e-05,
+          "ratio": 0.10275095258568616,
+          "paul_higher": false
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 8.328921585147692e-07,
+          "ratio": 0.0018438026791112907,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 3.97998445406903e-06,
+          "ratio": 0.3508289696946925,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 8.237599339854661e-06,
+          "ratio": 0.09127784316809254,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 1.637280540040272e-05,
+          "ratio": 1.8036940509544142,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 6.5192896273679996e-06,
+          "ratio": 0.27841820798536665,
+          "paul_higher": false
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 4.179933086322077e-06,
+          "ratio": 0.3785189962671215,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 7.2940838298013184e-06,
+          "ratio": 6.670076236039454,
+          "paul_higher": true
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 9.505812882152193e-06,
+          "ratio": 1.202106162679296,
+          "paul_higher": true
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 2.1593299259899886e-05,
+          "ratio": 0.8862382533207757,
+          "paul_higher": false
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 2.1161523166626787e-05,
+          "ratio": 1.3382519414917053,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 1.613390577205578e-05,
+          "ratio": 0.10709219899369185,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 1.6179415504853147e-06,
+          "ratio": 17.324478596275704,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 3.981399005333666e-05,
+          "ratio": 1.4306440763889012,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 1.620572057572971e-05,
+          "ratio": 0.2471099168656436,
+          "paul_higher": false
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 3.418708865085884e-05,
+          "ratio": 2.59601983928322,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 9.60817406494452e-05,
+          "ratio": 0.7816763955400273,
+          "paul_higher": false
+        },
+        "length_14_freq": {
+          "paul_variance": 8.985723168889973e-07,
+          "author_variance": 5.58047731173321e-06,
+          "ratio": 0.16102069172465008,
+          "paul_higher": false
+        },
+        "length_13_freq": {
+          "paul_variance": 9.444367845940042e-07,
+          "author_variance": 4.187320583954919e-06,
+          "ratio": 0.22554680628297746,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 2.0512562240644954e-05,
+          "ratio": 0.15682335626838678,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 2.8050306110818772e-05,
+          "ratio": 0.439766201619676,
+          "paul_higher": false
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 0.0001638579001443943,
+          "ratio": 3.6024990893460616,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 4.465284313291366e-05,
+          "ratio": 0.7746531256783512,
+          "paul_higher": false
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 6.031834530272532e-05,
+          "ratio": 1.1524386935503723,
+          "paul_higher": true
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 0.000154925829473815,
+          "ratio": 0.7774341643799405,
+          "paul_higher": false
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 0.00018777725597039877,
+          "ratio": 0.9073879716790805,
+          "paul_higher": false
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 9.975331887661862e-05,
+          "ratio": 1.8173048753590288,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.0003444092086679186,
+          "ratio": 0.327082612163653,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 0.00014831998661487536,
+          "ratio": 3.487534713623922,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.00016606603609577825,
+          "ratio": 1.4884733682576035,
+          "paul_higher": true
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 3.77826100324935e-05,
+          "ratio": 6.9678616937319635,
+          "paul_higher": true
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.023158252752074997,
+          "ratio": 2.2208153104200266,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.018414847400005638,
+          "ratio": 0.6418158207201434,
+          "paul_higher": false
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 7.00936250219901e-08,
+          "ratio": 1.5870519291415532,
+          "paul_higher": true
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 2.7840824025957117e-07,
+          "ratio": 1.24614560602481,
+          "paul_higher": true
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 2.9170731690549496e-07,
+          "ratio": 0.6810386460994338,
+          "paul_higher": false
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 7.365320248484197e-08,
+          "ratio": 0.29376393997390865,
+          "paul_higher": false
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 1.1499052023372366e-07,
+          "ratio": 3.7821924007707413,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 4.416290326119587e-07,
+          "ratio": 0.6729100407165071,
+          "paul_higher": false
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 3.0360883592806696e-07,
+          "ratio": 0.5666804051001563,
+          "paul_higher": false
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 5.841603893981135e-07,
+          "ratio": 1.3348451559033772,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.3807513497393628e-07,
+          "ratio": 6.297677410545135,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 5.7872071068315235e-08,
+          "ratio": 2.5357264909087687,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 1.2175731272677168e-07,
+          "ratio": 0.829410662154947,
+          "paul_higher": false
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 4.515362061690449e-06,
+          "ratio": 0.6988030172755838,
+          "paul_higher": false
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 2.7619267824814105e-06,
+          "ratio": 0.10947353384934222,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 1.459600427165517e-07,
+          "ratio": 2.0349208441061117,
+          "paul_higher": true
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 1.7762785231496603e-06,
+          "ratio": 0.5547079442801067,
+          "paul_higher": false
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 2.918195831698556e-07,
+          "ratio": 7.010948828071273,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 2.4058636510433334e-06,
+          "ratio": 1.413814625751662,
+          "paul_higher": true
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 2.1703742475705397e-06,
+          "ratio": 0.9435473842397357,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.301599253138877e-05,
+          "ratio": 0.5578010648951821,
+          "paul_higher": false
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 1.1227392204982082e-05,
+          "ratio": 1.2545148668403188,
+          "paul_higher": true
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 1.2996435425187635e-05,
+          "ratio": 4.5779270303732,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 1.563592273011808e-05,
+          "ratio": 2.163392262930909,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 6.628231028202103e-06,
+          "ratio": 2.641891379091576,
+          "paul_higher": true
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 1.9864482455018212e-05,
+          "ratio": 4.625220206063997,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 1.0013764117229296,
+          "ratio": 2.174387794964787,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.003822429869752144,
+          "ratio": 1.5930634057188495,
+          "paul_higher": true
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.009814517881998998,
+          "ratio": 0.9839905168757753,
+          "paul_higher": false
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 0.0006000737686007134,
+          "ratio": 0.35587041579858536,
+          "paul_higher": false
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.0006764481595461315,
+          "ratio": 3.4129734124626587,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.0017291502132342508,
+          "ratio": 1.5122280370891017,
+          "paul_higher": true
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.0018553526726300027,
+          "ratio": 1.4272119098258413,
+          "paul_higher": true
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.0014750078386699384,
+          "ratio": 1.4668349040302466,
+          "paul_higher": true
+        }
+      }
+    },
+    "Bion of Phlossa": {
+      "author_name": "Bion of Phlossa",
+      "total_comparisons": 63,
+      "paul_higher_count": 30,
+      "paul_higher_percentage": 47.61904761904761,
+      "consistency_score": 0.5238095238095238,
+      "feature_comparisons": {
+        "particle_αν_freq": {
+          "paul_variance": 5.52758351460463e-07,
+          "author_variance": 6.430041152263375e-07,
+          "ratio": 0.859649788191312,
+          "paul_higher": false
+        },
+        "particle_δη_freq": {
+          "paul_variance": 1.5356887932803172e-09,
+          "author_variance": 4.4344580449272684e-07,
+          "ratio": 0.003463081119996265,
+          "paul_higher": false
+        },
+        "particle_τε_freq": {
+          "paul_variance": 1.3962938454219311e-06,
+          "author_variance": 7.095132871883629e-06,
+          "ratio": 0.1967960108196311,
+          "paul_higher": false
+        },
+        "accusative_sg_fem_freq": {
+          "paul_variance": 7.519103006248363e-07,
+          "author_variance": 8.9277643111536e-06,
+          "ratio": 0.08422156705967951,
+          "paul_higher": false
+        },
+        "particle_γαρ_freq": {
+          "paul_variance": 2.953153169814069e-05,
+          "author_variance": 8.9277643111536e-06,
+          "ratio": 3.307830568650482,
+          "paul_higher": true
+        },
+        "particle_μεν_freq": {
+          "paul_variance": 1.8150889353893872e-06,
+          "author_variance": 9.502180913453353e-07,
+          "ratio": 1.9101814119530733,
+          "paul_higher": true
+        },
+        "genitive_sg_masc_freq": {
+          "paul_variance": 1.5821840762983639e-06,
+          "author_variance": 5.787037037037037e-06,
+          "ratio": 0.2734014083843573,
+          "paul_higher": false
+        },
+        "particle_δε_freq": {
+          "paul_variance": 4.865209521683742e-05,
+          "author_variance": 0.00012206696470832895,
+          "ratio": 0.3985688948118635,
+          "paul_higher": false
+        },
+        "accusative_sg_masc_freq": {
+          "paul_variance": 1.142699624691139e-05,
+          "author_variance": 1.523606305936563e-05,
+          "ratio": 0.7499966495535865,
+          "paul_higher": false
+        },
+        "accusative_pl_freq": {
+          "paul_variance": 1.9136807819526472e-05,
+          "author_variance": 9.72084858966983e-06,
+          "ratio": 1.9686355201399612,
+          "paul_higher": true
+        },
+        "nominative_pl_freq": {
+          "paul_variance": 2.8319449462659997e-05,
+          "author_variance": 7.727478299014773e-06,
+          "ratio": 3.664772435047877,
+          "paul_higher": true
+        },
+        "genitive_pl_freq": {
+          "paul_variance": 1.7278154474864714e-06,
+          "author_variance": 2.8724278423881094e-06,
+          "ratio": 0.6015174417923695,
+          "paul_higher": false
+        },
+        "infinitive_freq": {
+          "paul_variance": 2.8029993761407957e-05,
+          "author_variance": 8.184307119489354e-06,
+          "ratio": 3.4248462761936094,
+          "paul_higher": true
+        },
+        "genitive_sg_fem_freq": {
+          "paul_variance": 5.695964902721273e-05,
+          "author_variance": 1.046076976571223e-05,
+          "ratio": 5.445072428026485,
+          "paul_higher": true
+        },
+        "participle_nom_sg_freq": {
+          "paul_variance": 4.004594264216419e-06,
+          "author_variance": 2.912538964336839e-07,
+          "ratio": 13.749495932076677,
+          "paul_higher": true
+        },
+        "aorist_3sg_freq": {
+          "paul_variance": 8.875036038496376e-05,
+          "author_variance": 4.940895793912697e-05,
+          "ratio": 1.7962402788236569,
+          "paul_higher": true
+        },
+        "dative_sg_freq": {
+          "paul_variance": 7.510482870807004e-05,
+          "author_variance": 0.0005210808959504741,
+          "ratio": 0.14413276190268995,
+          "paul_higher": false
+        },
+        "length_12_freq": {
+          "paul_variance": 3.216848856242122e-06,
+          "author_variance": 4.652432287820105e-06,
+          "ratio": 0.6914337828545538,
+          "paul_higher": false
+        },
+        "length_11_freq": {
+          "paul_variance": 1.2335576572623958e-05,
+          "author_variance": 8.410083810060114e-06,
+          "ratio": 1.466760242967874,
+          "paul_higher": true
+        },
+        "length_1_freq": {
+          "paul_variance": 0.0005902979360523383,
+          "author_variance": 8.221039729927033e-05,
+          "ratio": 7.180331873394043,
+          "paul_higher": true
+        },
+        "length_10_freq": {
+          "paul_variance": 3.4590464503336666e-05,
+          "author_variance": 1.1675946551311504e-05,
+          "ratio": 2.96254049736561,
+          "paul_higher": true
+        },
+        "length_9_freq": {
+          "paul_variance": 6.951319505779301e-05,
+          "author_variance": 0.0001267112817390969,
+          "ratio": 0.5485951535154003,
+          "paul_higher": false
+        },
+        "length_7_freq": {
+          "paul_variance": 0.00012044463277784453,
+          "author_variance": 0.00026559575107303594,
+          "ratio": 0.45348855277704936,
+          "paul_higher": false
+        },
+        "length_6_freq": {
+          "paul_variance": 0.00017038682342244364,
+          "author_variance": 0.0018768658692226523,
+          "ratio": 0.09078263194855438,
+          "paul_higher": false
+        },
+        "length_8_freq": {
+          "paul_variance": 0.00018128219272772286,
+          "author_variance": 8.39542296352761e-06,
+          "ratio": 21.592979116748545,
+          "paul_higher": true
+        },
+        "length_4_freq": {
+          "paul_variance": 0.00011265026362431945,
+          "author_variance": 0.00032487950814834293,
+          "ratio": 0.3467447493576059,
+          "paul_higher": false
+        },
+        "length_5_freq": {
+          "paul_variance": 0.0005172711020436133,
+          "author_variance": 5.838260703997258e-05,
+          "ratio": 8.860020616918586,
+          "paul_higher": true
+        },
+        "length_3_freq": {
+          "paul_variance": 0.0002471848721006718,
+          "author_variance": 0.0007691789981860981,
+          "ratio": 0.3213619621487207,
+          "paul_higher": false
+        },
+        "length_2_freq": {
+          "paul_variance": 0.00026326400113462444,
+          "author_variance": 0.0012329188506973786,
+          "ratio": 0.21352905828774849,
+          "paul_higher": false
+        },
+        "avg_length": {
+          "paul_variance": 0.05143020227438486,
+          "author_variance": 0.014217074945676499,
+          "ratio": 3.61749533366743,
+          "paul_higher": true
+        },
+        "std_length": {
+          "paul_variance": 0.011818940397470818,
+          "author_variance": 0.004213006652260155,
+          "ratio": 2.8053457715596775,
+          "paul_higher": true
+        },
+        "cluster_σχ_freq": {
+          "paul_variance": 1.1124222281167403e-07,
+          "author_variance": 1.6242144679229553e-07,
+          "ratio": 0.6848986079648123,
+          "paul_higher": false
+        },
+        "cluster_νθ_freq": {
+          "paul_variance": 3.469372052805642e-07,
+          "author_variance": 5.402411765497242e-07,
+          "ratio": 0.6421894893245551,
+          "paul_higher": false
+        },
+        "cluster_κτ_freq": {
+          "paul_variance": 1.9866395616261676e-07,
+          "author_variance": 3.851875675611698e-08,
+          "ratio": 5.1575900390676,
+          "paul_higher": true
+        },
+        "cluster_χθ_freq": {
+          "paul_variance": 2.1636654953643256e-08,
+          "author_variance": 4.00492872604659e-07,
+          "ratio": 0.05402506869329877,
+          "paul_higher": false
+        },
+        "cluster_σπ_freq": {
+          "paul_variance": 4.349162717886638e-07,
+          "author_variance": 9.38262959735109e-08,
+          "ratio": 4.635334553880819,
+          "paul_higher": true
+        },
+        "diphthong_αυ_freq": {
+          "paul_variance": 2.9717661031650477e-07,
+          "author_variance": 6.5025968805685e-08,
+          "ratio": 4.570121995483805,
+          "paul_higher": true
+        },
+        "cluster_πτ_freq": {
+          "paul_variance": 1.7204917813570388e-07,
+          "author_variance": 2.2466747684198e-07,
+          "ratio": 0.7657947672449038,
+          "paul_higher": false
+        },
+        "diphthong_οι_freq": {
+          "paul_variance": 7.797636660587023e-07,
+          "author_variance": 2.7863218023316167e-07,
+          "ratio": 2.798541307777837,
+          "paul_higher": true
+        },
+        "cluster_σκ_freq": {
+          "paul_variance": 8.695526584833291e-07,
+          "author_variance": 1.2783026238524707e-07,
+          "ratio": 6.802400638611882,
+          "paul_higher": true
+        },
+        "cluster_μπ_freq": {
+          "paul_variance": 1.4674774369168187e-07,
+          "author_variance": 9.517629678583012e-08,
+          "ratio": 1.5418517913330887,
+          "paul_higher": true
+        },
+        "diphthong_ευ_freq": {
+          "paul_variance": 1.0098681337091865e-07,
+          "author_variance": 5.5618992694714646e-08,
+          "ratio": 1.8156893621792474,
+          "paul_higher": true
+        },
+        "cluster_στ_freq": {
+          "paul_variance": 3.1553486328009864e-06,
+          "author_variance": 6.183979141402566e-07,
+          "ratio": 5.102456784945321,
+          "paul_higher": true
+        },
+        "cluster_ντ_freq": {
+          "paul_variance": 3.0235788511138353e-07,
+          "author_variance": 1.9445917868833165e-06,
+          "ratio": 0.15548655874762585,
+          "paul_higher": false
+        },
+        "diphthong_ου_freq": {
+          "paul_variance": 2.970171333305295e-07,
+          "author_variance": 9.267204082173533e-07,
+          "ratio": 0.32050349889442276,
+          "paul_higher": false
+        },
+        "diphthong_ει_freq": {
+          "paul_variance": 9.85315808045252e-07,
+          "author_variance": 2.6804930070571135e-07,
+          "ratio": 3.6758753164106195,
+          "paul_higher": true
+        },
+        "diphthong_αι_freq": {
+          "paul_variance": 2.0459321646329466e-06,
+          "author_variance": 1.2636435087751905e-06,
+          "ratio": 1.6190738530489535,
+          "paul_higher": true
+        },
+        "vowel_η_freq": {
+          "paul_variance": 3.4014452174093577e-06,
+          "author_variance": 3.12085534438029e-05,
+          "ratio": 0.10899080034370463,
+          "paul_higher": false
+        },
+        "vowel_υ_freq": {
+          "paul_variance": 2.0478509441164673e-06,
+          "author_variance": 2.5985638186532204e-05,
+          "ratio": 0.07880702907569244,
+          "paul_higher": false
+        },
+        "vowel_ω_freq": {
+          "paul_variance": 7.260334494676393e-06,
+          "author_variance": 1.4154342213174905e-05,
+          "ratio": 0.5129404380175612,
+          "paul_higher": false
+        },
+        "vowel_ι_freq": {
+          "paul_variance": 1.4084930436997128e-05,
+          "author_variance": 8.627784201073414e-05,
+          "ratio": 0.16325084295971115,
+          "paul_higher": false
+        },
+        "vowel_ε_freq": {
+          "paul_variance": 5.9496733031466284e-05,
+          "author_variance": 3.651145512483941e-05,
+          "ratio": 1.6295360682842128,
+          "paul_higher": true
+        },
+        "vowel_α_freq": {
+          "paul_variance": 3.3826634258122996e-05,
+          "author_variance": 2.1111094277305392e-05,
+          "ratio": 1.6023155320038014,
+          "paul_higher": true
+        },
+        "vowel_ο_freq": {
+          "paul_variance": 1.751106641203443e-05,
+          "author_variance": 8.979749356623786e-05,
+          "ratio": 0.19500618242888526,
+          "paul_higher": false
+        },
+        "vowel_ratio": {
+          "paul_variance": 9.187760563395399e-05,
+          "author_variance": 5.9679360227914015e-05,
+          "ratio": 1.5395206195756064,
+          "paul_higher": true
+        },
+        "avg_word_freq": {
+          "paul_variance": 2.177380647815972,
+          "author_variance": 0.13368363912928782,
+          "ratio": 16.28756265162851,
+          "paul_higher": true
+        },
+        "hapax_ratio": {
+          "paul_variance": 0.006089373146428809,
+          "author_variance": 0.017228368963318478,
+          "ratio": 0.3534503561767168,
+          "paul_higher": false
+        },
+        "ttr_simple": {
+          "paul_variance": 0.009657392523594734,
+          "author_variance": 0.018242831601064956,
+          "ratio": 0.5293801277555491,
+          "paul_higher": false
+        },
+        "dis_ratio": {
+          "paul_variance": 0.00021354850154175996,
+          "author_variance": 0.00040783659328791816,
+          "ratio": 0.5236129005005745,
+          "paul_higher": false
+        },
+        "top10_ratio": {
+          "paul_variance": 0.0023086995834402453,
+          "author_variance": 0.0017569941790624368,
+          "ratio": 1.3140052545149628,
+          "paul_higher": true
+        },
+        "mattr_200": {
+          "paul_variance": 0.0026148694327914326,
+          "author_variance": 0.009541539834592497,
+          "ratio": 0.2740510942805396,
+          "paul_higher": false
+        },
+        "mattr_100": {
+          "paul_variance": 0.002647981431304745,
+          "author_variance": 0.0042031834314313656,
+          "ratio": 0.6299942589950192,
+          "paul_higher": false
+        },
+        "mattr_50": {
+          "paul_variance": 0.0021635929814792804,
+          "author_variance": 0.002584659394247474,
+          "ratio": 0.8370901737747973,
+          "paul_higher": false
+        }
+      }
+    }
+  },
+  "paul_variances": {
+    "particle_αν_freq": 5.52758351460463e-07,
+    "particle_ουν_freq": 2.1301136752740294e-06,
+    "particle_δη_freq": 1.5356887932803172e-09,
+    "particle_τε_freq": 1.3962938454219311e-06,
+    "accusative_sg_fem_freq": 7.519103006248363e-07,
+    "particle_γαρ_freq": 2.953153169814069e-05,
+    "particle_μεν_freq": 1.8150889353893872e-06,
+    "genitive_sg_masc_freq": 1.5821840762983639e-06,
+    "particle_δε_freq": 4.865209521683742e-05,
+    "accusative_sg_masc_freq": 1.142699624691139e-05,
+    "accusative_pl_freq": 1.9136807819526472e-05,
+    "nominative_pl_freq": 2.8319449462659997e-05,
+    "genitive_pl_freq": 1.7278154474864714e-06,
+    "infinitive_freq": 2.8029993761407957e-05,
+    "genitive_sg_fem_freq": 5.695964902721273e-05,
+    "participle_nom_sg_freq": 4.004594264216419e-06,
+    "aorist_3sg_freq": 8.875036038496376e-05,
+    "dative_sg_freq": 7.510482870807004e-05,
+    "length_14_freq": 8.985723168889973e-07,
+    "length_13_freq": 9.444367845940042e-07,
+    "length_12_freq": 3.216848856242122e-06,
+    "length_11_freq": 1.2335576572623958e-05,
+    "length_1_freq": 0.0005902979360523383,
+    "length_10_freq": 3.4590464503336666e-05,
+    "length_9_freq": 6.951319505779301e-05,
+    "length_7_freq": 0.00012044463277784453,
+    "length_6_freq": 0.00017038682342244364,
+    "length_8_freq": 0.00018128219272772286,
+    "length_4_freq": 0.00011265026362431945,
+    "length_5_freq": 0.0005172711020436133,
+    "length_3_freq": 0.0002471848721006718,
+    "length_2_freq": 0.00026326400113462444,
+    "avg_length": 0.05143020227438486,
+    "std_length": 0.011818940397470818,
+    "cluster_σχ_freq": 1.1124222281167403e-07,
+    "cluster_νθ_freq": 3.469372052805642e-07,
+    "cluster_κτ_freq": 1.9866395616261676e-07,
+    "cluster_χθ_freq": 2.1636654953643256e-08,
+    "cluster_σπ_freq": 4.349162717886638e-07,
+    "diphthong_αυ_freq": 2.9717661031650477e-07,
+    "cluster_πτ_freq": 1.7204917813570388e-07,
+    "diphthong_οι_freq": 7.797636660587023e-07,
+    "cluster_σκ_freq": 8.695526584833291e-07,
+    "cluster_μπ_freq": 1.4674774369168187e-07,
+    "diphthong_ευ_freq": 1.0098681337091865e-07,
+    "cluster_στ_freq": 3.1553486328009864e-06,
+    "cluster_ντ_freq": 3.0235788511138353e-07,
+    "diphthong_ου_freq": 2.970171333305295e-07,
+    "diphthong_ει_freq": 9.85315808045252e-07,
+    "diphthong_αι_freq": 2.0459321646329466e-06,
+    "vowel_η_freq": 3.4014452174093577e-06,
+    "vowel_υ_freq": 2.0478509441164673e-06,
+    "vowel_ω_freq": 7.260334494676393e-06,
+    "vowel_ι_freq": 1.4084930436997128e-05,
+    "vowel_ε_freq": 5.9496733031466284e-05,
+    "vowel_α_freq": 3.3826634258122996e-05,
+    "vowel_ο_freq": 1.751106641203443e-05,
+    "vowel_ratio": 9.187760563395399e-05,
+    "avg_word_freq": 2.177380647815972,
+    "hapax_ratio": 0.006089373146428809,
+    "ttr_simple": 0.009657392523594734,
+    "dis_ratio": 0.00021354850154175996,
+    "top10_ratio": 0.0023086995834402453,
+    "mattr_200": 0.0026148694327914326,
+    "mattr_100": 0.002647981431304745,
+    "mattr_50": 0.0021635929814792804
+  },
+  "ranked_authors": [
+    [
+      "Heron of Alexandria",
+      0.7878787878787878
+    ],
+    [
+      "Bion of Phlossa",
+      0.5238095238095238
+    ],
+    [
+      "Clement of Rome",
+      0.48484848484848486
+    ],
+    [
+      "Musonius Rufus",
+      0.43939393939393945
+    ],
+    [
+      "Philodemus",
+      0.3484848484848485
+    ],
+    [
+      "Pedianus Discorides",
+      0.3484848484848485
+    ],
+    [
+      "Lesbonax",
+      0.3484848484848485
+    ],
+    [
+      "Chariton",
+      0.33333333333333337
+    ],
+    [
+      "Dionysius of Halicarnassus",
+      0.303030303030303
+    ],
+    [
+      "Flavius Josephus",
+      0.16666666666666663
+    ],
+    [
+      "Philo of Alexandria",
+      0.16666666666666663
+    ],
+    [
+      "Adamantius",
+      0.1515151515151515
+    ]
+  ],
+  "problematic_features": {
+    "particle_γαρ_freq": 12,
+    "genitive_sg_fem_freq": 12,
+    "length_5_freq": 12,
+    "top10_ratio": 12,
+    "length_8_freq": 11,
+    "cluster_νθ_freq": 11,
+    "cluster_σπ_freq": 11,
+    "vowel_ε_freq": 11,
+    "vowel_ratio": 11,
+    "mattr_50": 11,
+    "accusative_pl_freq": 10,
+    "length_1_freq": 10,
+    "cluster_μπ_freq": 10,
+    "diphthong_ει_freq": 10,
+    "hapax_ratio": 10,
+    "mattr_100": 10,
+    "cluster_σκ_freq": 10,
+    "accusative_sg_masc_freq": 9,
+    "nominative_pl_freq": 9,
+    "infinitive_freq": 9
+  }
+}

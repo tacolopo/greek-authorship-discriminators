@@ -1,0 +1,1 @@
+{"fixed_bigram": 38, "empirical_bigram": 46, "fixed_floor": 0.05, "empirical_floor": 0.33301396218613977, "fixed_best": 50, "fixed_passing": {"char_2gram::όν": 44, "particle_γαρ_freq": 46, "embedding_dim_12": 45, "embedding_dim_56": 45, "embedding_dim_77": 47, "embedding_dim_93": 50}, "empirical_best": 46, "empirical_passing": {"char_2gram::ςἀ": 46}}

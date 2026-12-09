@@ -1,0 +1,12 @@
+{
+  "bowphs/PhilBerta": "acfe65d43b93aeba226528904be120a9d30ef8aa",
+  "lgessler/greek_mpt": "9a35daa798792524fa975b9a510d31ceaa66a35e",
+  "wantuta/roberta_classifier_menander2": "d08b9cf483386d948a9312b9d93908639f74d33e",
+  "pranaydeeps/Ancient-Greek-BERT": "5e3e29ece1d63029baa226f11105b1e8277c4f07",
+  "lgessler/microbert-ancient-greek-m": "235345eed2e2eddd20027265f2677bdf01b898a0",
+  "bowphs/GreBerta": "3dce05464f1f429d68acd9b09e117632490c92d4",
+  "nlpaueb/bert-base-greek-uncased-v1": "ec2b8f88dd215b5246f2f850413d5bff90d7540d",
+  "lgessler/microbert-ancient-greek-mxp": "7bc67e4bb6dd5c4f5611e369847498d3c11129d0",
+  "bowphs/SPhilBerta": "5d0736d2df4063b862e186e7224e3066cd16ad2c",
+  "lgessler/microbert-ancient-greek-mx": "b56f76995ec9a679da8bd8229fbd92e1522ca53f"
+}

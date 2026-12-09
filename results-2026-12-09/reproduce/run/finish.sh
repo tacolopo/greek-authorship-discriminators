@@ -6,5 +6,5 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ~/venv/bin/python -u finalize.py > ~/study/logs/verification.log 2>&1
 grep -q '^Verified both' ~/study/logs/verification.log
 cd ~
-tar -czf openth-results.tar.gz run/*.py run/*.sh setup.sh study/cache study/*.json study/*manifest.csv study/environment.txt study/m1-measurements-*.npz study/logs/verification.log
+tar -czf openth-results.tar.gz run/*.py run/*.sh setup.sh study/cache study/*.json study/*manifest.csv study/environment.txt study/*.npz study/logs/verification.log
 sha256sum openth-results.tar.gz > openth-results.sha256

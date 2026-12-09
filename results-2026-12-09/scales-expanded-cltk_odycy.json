@@ -1,0 +1,1 @@
+{"fixed_bigram": 38, "empirical_bigram": 46, "fixed_floor": 0.05, "empirical_floor": 0.3480002485144512, "fixed_best": 49, "fixed_passing": {"char_2gram::όν": 44, "particle_γαρ_freq": 46, "particle_γαρ_headnumber_Sing": 46, "particle_γαρ_headpos_VERB": 49, "particle_γαρ_nextcase_Acc": 44}, "empirical_best": 46, "empirical_passing": {"char_2gram::ςἀ": 46}}

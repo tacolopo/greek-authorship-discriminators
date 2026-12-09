@@ -1,0 +1,737 @@
+[
+  {
+    "author": "Adamantius",
+    "file": "Physiognomonica epitome Matritensis.txt",
+    "status": "excluded",
+    "reason": "The physiognomic text belongs to late antiquity.",
+    "sha256": "e6395cba260472914d00421ed7b160977e9f664702e17bfc32dc3e9c98362049"
+  },
+  {
+    "author": "Adamantius",
+    "file": "Physiognomonica.txt",
+    "status": "excluded",
+    "reason": "The physiognomic text belongs to late antiquity.",
+    "sha256": "8193e1757191a3e068ffefe46167837e26f64fa2e314ea57c9e69b30aeb19c47"
+  },
+  {
+    "author": "Aelius Theon",
+    "file": "Progymnasmata.txt",
+    "status": "expanded",
+    "reason": "Dating of the rhetorical handbook is uncertain.",
+    "sha256": "9e13133cfd04dad0650efb994f8dd3a97b40595f76c41b42b6e67c2c0a878fd3"
+  },
+  {
+    "author": "Anubio",
+    "file": "Fragmenta.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "a4c7fcb8ee17f71f7fd22c27a37c9012e2d934d97c60db267ceece9a992349f5"
+  },
+  {
+    "author": "Aristonicus of Alexandria",
+    "file": "On the critical signs of the Odyssey.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e1973d786ec0482b6418d1ded4f384b07af9a271a63229f33c818f12b4884523"
+  },
+  {
+    "author": "Arius Didymus",
+    "file": "Epitome of On Sects.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "99cbb04adc8c061d4953a4a04cd902e9c4e1a66ea51fc9eb988e31e525abe9aa"
+  },
+  {
+    "author": "Asclepiodotus Tacticus",
+    "file": "Tactics.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "482d593dce8fe856ceeed9fb1f6d426cebc399e4906f31c8c01797341d806136"
+  },
+  {
+    "author": "Bion of Phlossa",
+    "file": "Fragments.txt",
+    "status": "expanded",
+    "reason": "Bion is dated around the lower boundary of the date window. The Fragments file collects excerpts.",
+    "sha256": "d87e53439391537e945101cee0786190e53b015556f0ae666444003378357f59"
+  },
+  {
+    "author": "Bion of Phlossa",
+    "file": "Lament for Adonis.txt",
+    "status": "expanded",
+    "reason": "Bion is dated around the lower boundary of the date window. The Fragments file collects excerpts.",
+    "sha256": "c4c4db90391f7b90b620c9d200aebdbf21dc0d08c757d7f6ea40ccfd1204a676"
+  },
+  {
+    "author": "Bion of Phlossa",
+    "file": "Wedding Song of Achilles and Deidamia.txt",
+    "status": "excluded",
+    "reason": "Anonymous epithalamium.",
+    "sha256": "cd47142a96e004e54ed92adc7effd478956116f26d868ac3cf5296b08710454c"
+  },
+  {
+    "author": "Brutus",
+    "file": "Epistulae.txt",
+    "status": "excluded",
+    "reason": "Pseudonymous correspondence with multiple speaking parties.",
+    "sha256": "35a2ede00e0e099420dba00df04301a6c82b6eedecd01c3f000c1311e29384f2"
+  },
+  {
+    "author": "Cebes",
+    "file": "Tabula.txt",
+    "status": "expanded",
+    "reason": "The Tablet is an anonymous work attributed to Cebes.",
+    "sha256": "b43424635a0522314898c358b931af4e96d3134991689d6a878fd95cdab43225"
+  },
+  {
+    "author": "Chariton",
+    "file": "Chaereas and Callirhoë.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "94ce2f8753079766c4dd6ea6109cbe6a1be8b517ffe611d7b65ce443d609529e"
+  },
+  {
+    "author": "Chariton",
+    "file": "On the sublime.txt",
+    "status": "excluded",
+    "reason": "Byte-identical to the Longinus file. No separate Chariton work.",
+    "sha256": "8d1e793f25927262b07d12ed85be52685c86dc97fc3d616e3f985f48c769bed2"
+  },
+  {
+    "author": "Chion of Heraclea",
+    "file": "Letters.txt",
+    "status": "excluded",
+    "reason": "Fictional correspondence attributed to Chion.",
+    "sha256": "42e21325f150ae5cfc2ffdd66dd4b97839acdafe8dede49d2b6ddbee0f7c328b"
+  },
+  {
+    "author": "Clement of Rome",
+    "file": "Epistle of Clement to James.txt",
+    "status": "excluded",
+    "reason": "Second Clement or a later pseudo-Clementine work.",
+    "sha256": "29d5ba85b5125a77d55cf56c14688c59aa68c3c4b4684adcda6c995e1f17cab2"
+  },
+  {
+    "author": "Clement of Rome",
+    "file": "Epistle of Peter to James.txt",
+    "status": "excluded",
+    "reason": "Second Clement or a later pseudo-Clementine work.",
+    "sha256": "f4d53e45aad8f2e7e3831722f6a06afd7ab05f4df0d820c42663e98dac84a21f"
+  },
+  {
+    "author": "Clement of Rome",
+    "file": "First Epistle of Clement.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "acf400675b41b643e06ddeac11daa82cc1c1f367d4b19dd8ac4fe79c1e427429"
+  },
+  {
+    "author": "Clement of Rome",
+    "file": "Second Epistle of Clement.txt",
+    "status": "excluded",
+    "reason": "Second Clement or a later pseudo-Clementine work.",
+    "sha256": "f5992bc73e8b694aaf2b8ca85ec278095ce2a03bbba20ffb744fbc2da771df8a"
+  },
+  {
+    "author": "Comarius",
+    "file": "The Philosopher's Stone.txt",
+    "status": "expanded",
+    "reason": "Date and authorial attribution of the alchemical work are uncertain.",
+    "sha256": "4c9dfaff04fd2bea47613f719e3bc55fd918a8e86ffb3c71ec59595d77ee303b"
+  },
+  {
+    "author": "Crateuas",
+    "file": "Fragmenta.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "dbd4c6180810bb0f71ddd31f7e90e10b3fed49be421e9bf56cf820b184bfdac5"
+  },
+  {
+    "author": "Didymus Chalcenterus",
+    "file": "On all types of marble and wood.txt",
+    "status": "expanded",
+    "reason": "The identification of the Didymus named in the mensuration text is uncertain.",
+    "sha256": "cb67c7c1c9586266fa29b66921987bc657848785b4edf2c03b9be2a03375af6e"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Dinarchus.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "5801108843924fd936a97bb700cec1511231ecd1cca0388f496b97cfef2ca9e1"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Isaeus.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "fd27941cd219826d3480d90ac4e890070a9628c1cc1377e2eb9fb6f72a94d1f4"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Isocrates.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "fde12ebf7bd1fcf26a3a8166ad19a3ad543678ecb9221bad6c8ed571a96b7f50"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Letter 1 to Ammaeus.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "736b3664087d4f1e533e181b0920ec631388e6d0249fef28064344b073716301"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Letter to Gn. Pompeius.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "db5191033f68fc0e2087c0ad6be8ce7515617f33ada4988808c8401dbaca57dd"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Lysias.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "64ce3bb26ad9a6c2f4439b187bdcdd1d3036cf6e44c6b9ca190cd13cc772a266"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "On Imitation.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "d9bad39a442d2b3564bd4d7ca216b00e35cc5cdfb7ea39c5588a62f2438a75c4"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "On the Characteristics of Thycidides' Style.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "32d8ad8e9f7c9dc5896d6f4888c438f18b65ba58e07aae894053ef770fb666d3"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "On the Style of Demosthenes.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "ef18f81af89ef64f22bb80cca80f699f26af6e8f5c29b6528a0cfc67711accaf"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Roman Antiquities.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "6593f8d0d08d8e13f5b68d92dfbae5c5bd03ba46d2f904bd8084b7968df302c7"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "The Ancient Orators.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "5cf3005f2117b7ac1d6af07cc1e876c3142bccbe051f59cc8af286ddb73ab5e3"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "The Arrangement of Words.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "f410ee1b4f0c73424efd3ae6f6e3eb9b61b3078cdab241cd438acad3cfe84f9f"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "The Art of Rhetoric.txt",
+    "status": "excluded",
+    "reason": "Pseudo-Dionysian collection.",
+    "sha256": "26ac5e071018cd092926dbdfbd9808be2474c00ef238434a8e6b71ebcc5c30ee"
+  },
+  {
+    "author": "Dionysius of Halicarnassus",
+    "file": "Thucydides.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "f04eccb53b79fb2dfd8d6fbb0c4a44cae31c42946bb024e9618c2226c12845f8"
+  },
+  {
+    "author": "Dorotheus of Sidon",
+    "file": "Fragmenta alia antiqua.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "1af70305501333fab0e9c940211a8a885bf16ac5ff881cf3d1de5d9209906589"
+  },
+  {
+    "author": "Flavius Josephus",
+    "file": "Against Apion.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "6bf0f66305f68f7a213af166670a9341109be820ce581ee83cc2dd671bc0c834"
+  },
+  {
+    "author": "Flavius Josephus",
+    "file": "Jewish Antiquitites.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "0ddb1006af63cf0a57addf9658a0808cb477211b32922fcd5bb36b9affd192f1"
+  },
+  {
+    "author": "Flavius Josephus",
+    "file": "Life of Josephus.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "21e45863750382bb66ef113061c28dd9ba0ae6c004ca430235d1bfeea53fd209"
+  },
+  {
+    "author": "Flavius Josephus",
+    "file": "The Jewish War.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e04debadc8e13e0e0938cff42adc5a4f4d7cb5bdf71d394669f3d87f531fb5d9"
+  },
+  {
+    "author": "Geminus",
+    "file": "Introduction to the Phenomena.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "9b464010916f25d27910908775a8b83f696b2174a27dc3056a8da4f10cf286e2"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Automata.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "f08134c2809163237700160d33da08d8b49baa0e3c024ff4f9265ee34fd05d3d"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Belopoeica.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "beaceaae4ad5dda69e86a5169a6660a9597ea8cae0fa62f5d62bedf4ae824876"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Catoptrica.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "fc78e6ac2311f104cdc755cdd7df1d75b65043d7450e54470bd2b3fe908b407d"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Fragmenta Heroniana.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "70c10a1f8bdc9497f8f9d18b5fdad80e81b76a2163d2ba6b4778afe689c480d5"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Geodaesia.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "17fdbb4362ac206973c2f9a701365cadbb26b795954867f498adbb0cdeccee1f"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Liber geeponicus.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "f2a1830b8721cc22181db77ce97cd71c89c9df34813b30f8d935cebe74f45c42"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Mechanics.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "bad2cf0ae8171cebe6884bb0b37160b51395ab7eb8313975071530ed6fa7f076"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Mensuration.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "f9fb63aa0bd3682d4f5f0285287928824dc31092a207ffc183f79ca927246433"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Metrica.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "a57c4df41782af4c8ac9acb9f2a6c96f57e63ca0163791577b3b02a88b638a16"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "On the Dioptra.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "51d6a2c20e91a75a117ebf282f2872a6a83660160e242530afc61f8197ec8fd6"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "Stereometrica.txt",
+    "status": "expanded",
+    "reason": "Additional items transmitted in the Heronian collection, including extracts and works with uncertain transmission.",
+    "sha256": "30b72a9107e09e386750b5d0a5c4d8fff5d3a35442b9c0ed5f6ce1ab9ec025d4"
+  },
+  {
+    "author": "Heron of Alexandria",
+    "file": "The Pneumatics.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "86da438f4123e6f80a7dc5ffaf93c422ec8c83443a7bc31c18f071ad8fa3f789"
+  },
+  {
+    "author": "Isidorus of Charax",
+    "file": "The Parthian Stations.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "a740fdf1fba838d939fd381cd53370fee0ebfd1c6198d3985566ed048aadbf91"
+  },
+  {
+    "author": "Lesbonax",
+    "file": "Protrepticus A.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e550d7254deda793d1893c8715b06a49efead49b71af27a27391ca343e9a24a9"
+  },
+  {
+    "author": "Lesbonax",
+    "file": "Protrepticus B.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "c151127064962abdea8c9229ea30ebfab9001c98b01ae826483fc4453d528601"
+  },
+  {
+    "author": "Longinus",
+    "file": "On the sublime.txt",
+    "status": "expanded",
+    "reason": "On the Sublime survives under disputed historical attribution.",
+    "sha256": "8d1e793f25927262b07d12ed85be52685c86dc97fc3d616e3f985f48c769bed2"
+  },
+  {
+    "author": "Mithridates IV of Pontus",
+    "file": "Letter of Mithridates to King Arsaces.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "f127ea8eba5d2a71781a6d81345d7a3d8da604a6295c8ed0eb5ddc7badc46d9e"
+  },
+  {
+    "author": "Musonius Rufus",
+    "file": "Discourses.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "b5eb61f8e40582a68dd8351cefe00740ec1c4bc6b47652ac8ff10b316d272096"
+  },
+  {
+    "author": "Musonius Rufus",
+    "file": "Minor Fragments.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "40c701b9b06c361a4ad3b37189b271b927070ff022649088239bd717d64ea10f"
+  },
+  {
+    "author": "Musonius Rufus",
+    "file": "Spurious Letters.txt",
+    "status": "excluded",
+    "reason": "Explicitly spurious correspondence in the source edition.",
+    "sha256": "db6703579647022b3538f6c2da4c6d887deec393d3c8884a7e32bd20c98ee0ed"
+  },
+  {
+    "author": "Onasander",
+    "file": "The General.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "bd2e7990322604ef19dbb6d57b6c4a820788a2806b8b096ab8d58aa1cb926cd5"
+  },
+  {
+    "author": "Parthenius of Nicaea",
+    "file": "Of the Sorrows of Love.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "ba747407787495168793ef0234c661964ea92949a60e65034b26473c8017fd3b"
+  },
+  {
+    "author": "Pedianus Discorides",
+    "file": "On Medical Material.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "c255d3a59002c3d173e9ea0ceb932ce38bce828fae14dfa00a1f003a5d493896"
+  },
+  {
+    "author": "Pedianus Discorides",
+    "file": "On Simples.txt",
+    "status": "expanded",
+    "reason": "Disputed attribution to Dioscorides.",
+    "sha256": "73d87afe7d931fe158f87bc9373ab2d530a16dbc9a044d4392b38d6c4dbe3c1f"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "Allegorical Interpretation of Genesis.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "6ebcf5f63a3bf49d733f13d8388cf39c2e48f640a1055f9a1cd45497bf61d5c6"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "Concerning Noah's Work as a Planter.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "323168dff915896a40e388e7428f600774d146d8dcc02f9b8e48d0a64f12a4ea"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "Every Good Man Is Free.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e08e8b7ca76a4a2a7d8aacb9984a0ca3d3850dde18272f4e626e1e142623dfbc"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "Flaccus.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "8234e5b87fbe004447590681db12cac9f024002271a5b527956f4136ee7f1abf"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "Moses 1 and 2.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "8fa50838f332d217491e4437551618e8c0fc17cc5ab8c9fc73a6543c17ed78eb"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Abraham.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e6f1e7c95f17f1960421b3beba216fe497dc6e1ee652c460291bbd84a3891910"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Cherubim.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "116cee054c80805af0a182bffc90af5090c92887b51a21e76e406b0f0e93cd27"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Dreams.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "2cfc5287a0a826d0be91954e38fa16eabfd475eae54c479d7eb44db39d23a350"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Drunkenness.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "d59da30566bd41ad2fe5a98c75e973cfcbd26bc5cc00f017ebd5910f31753296"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Flight and Finding.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "fb74c540f3633be33a241c2c69e9a51cb53684e5b21e3048cc16e06937dfc774"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Husbandry.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "3bcc3dfac6729fb7e19fd5c3ee669c0bd9e6b9e6c189465b54b93061fb607f58"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Joseph.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "18641170a58f41512108219f5cff12746bd9320538aae943d096c98653214d80"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Rewards and Punishments and Curses.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "8d3830205c9d22fd0c9ca07fe5e180b578d527b2712cc6435e4ea870219f7d6c"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On Sobriety.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "034854d0e398c9d757406bc50a141c8f596c8e0f228ed23765c6123456104599"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e9f8b8feaad8b3bd64038a1b822e979db7085629e9ffa82af9a6403a91d1e8a8"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Change of Names.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e6936191e45bd277f760fbbcba566d646c7d1de40d2b54910e79bb28bbf028d9"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Completative Life or Suppliants.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "4f7790d93c4757e87868bc5f77941d93575bec47ac099f4f2cd1cc033b49089a"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Confusion of Tongues.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "d883f0a419eafddf8ad3cfadb41676303ed0a8f452cf9ee812adf186997e7bd7"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Creation of the World.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "2d47d55a4d116cf90d130694449522383a26e1b8f53a62e06432cc778c3da24b"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Decalogue.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "e0fe776da931045efd8bfaabb565a8f04e019c8cdb65589955cb93a35513806b"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Embassy to Gaius.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "fbe30e493f2e38102bdc312d840759e8898279faeca1e4761c65ed337ce6fe88"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Eternity of the World.txt",
+    "status": "expanded",
+    "reason": "Disputed attribution in the Philonic tradition.",
+    "sha256": "86608b63ab58bd3b8c6f51186887f73488fd5641e4e9c657c42a85156adcb67b"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Giants.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "f42e6efab9f4e834c92f2458128d51b53fec31ea3d4b7470433d091c820484a8"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Mating with the Preliminary Studies.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "40fb37d5a85e09ded86733790beb6ebbae14cadff630c81ebe7b68dba38087e9"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Migration af Abraham.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "4e242e703a18a1c6a20993f1e7fb16fc8fd6d2347b7449623c2c0256b6d559bb"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Posteriority of Cain and His Exile.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "d43f7baddf8d1482fe8300c0b008f099986be4c6fc3471f703a1987fbefdacc5"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Special Laws.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "3428c012558eec9f9e2594ef175e92c1bfb4649594ca713cf168ca11b6ccbcf6"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Unchangeableness of God.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "3d7576b24fea91d31f39f1628714c8d6f9936bfacd21e3f8bf0a68b2b716b7d0"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "On the Virtues.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "93ce9645a450a0a07da38f171ee218dd9f9c5b8a0e29d7c949bd680c48bba7ea"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "That the Worse is Wont to Attack the Better.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "abad4b56e70df811fe88c98a735f51545faa2aedcb6d02ae8c3b1a8b5e9fe929"
+  },
+  {
+    "author": "Philo of Alexandria",
+    "file": "Who is the Heir of Divine Things.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "8cf63ca537b294b6022d848b2558b60d5443c6d6f14be07e9ecc0a9c2ee5bd5d"
+  },
+  {
+    "author": "Philodemus",
+    "file": "On Music.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "abac6db02a056e2f0ddd395888a407f0be8080ee8d5a33e83ef63870c43d9953"
+  },
+  {
+    "author": "Philodemus",
+    "file": "On rhetoric.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "b30ebf6eb708b02cd4afeeec03bf8832446b8b4183bb9f12d7bd0120162c9b9c"
+  },
+  {
+    "author": "Polemon of Laodicea",
+    "file": "Declamations.txt",
+    "status": "excluded",
+    "reason": "The surviving declamations belong to the second-century sophist.",
+    "sha256": "25bb06e20bbf9fb13bc7c763ee3a72741c1c28e874a6428838475f90dd62ec59"
+  },
+  {
+    "author": "Scymnus",
+    "file": "Periodos to Nicomedes.txt",
+    "status": "excluded",
+    "reason": "The Periegesis addressed to Nicomedes is transmitted under a disputed historical attribution.",
+    "sha256": "a5e8a68f46cbaea734de793714de4a9de1cabfa285a21953b2656a10c6f38dfa"
+  },
+  {
+    "author": "Strabo",
+    "file": "Geography.txt",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
+    "sha256": "99d8a387b54473d466332324354636f9f5716d8b22105bea0a0f8be0b6b85151"
+  },
+  {
+    "author": "Theodosius of Bithynia",
+    "file": "Spherics.txt",
+    "status": "expanded",
+    "reason": "Dating lies near the early boundary of the study.",
+    "sha256": "4b7496d4af96a3c0e4fa451b50365e7a47e9cf88cb9aaf2844553ead608366c2"
+  },
+  {
+    "author": "Tryphon",
+    "file": "On Tropes.txt",
+    "status": "expanded",
+    "reason": "Authorship of the transmitted treatise on tropes is disputed.",
+    "sha256": "425191bd1c7b3ddbd35c068f3bb0553ed045a457792403273c6bb2eb7f94af26"
+  },
+  {
+    "author": "Xenophon of Ephesus",
+    "file": "The Story of Anthia and Habrocomes.txt",
+    "status": "excluded",
+    "reason": "The Ephesiaca is generally dated to the second century AD.",
+    "sha256": "6aa1c0bd6ad720e83f59dd55903d6457fc8577926469a3cbbc89df949000cc51"
+  }
+]

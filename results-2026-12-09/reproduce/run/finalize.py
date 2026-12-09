@@ -9,10 +9,18 @@ from method1 import rosters
 import multi_model_analysis as mm
 
 models = [c["name"] for c in mm.ANCIENT_GREEK_MODELS]
-from scalecheck import run as verify_scales
+from concurrent.futures import ThreadPoolExecutor
 
-for model in models:
-    verify_scales(model)
+
+def verify_scales(model):
+    subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("scalecheck.py")), model],
+        check=True,
+    )
+
+
+with ThreadPoolExecutor(max_workers=4) as pool:
+    list(pool.map(verify_scales, models))
 results = {}
 
 

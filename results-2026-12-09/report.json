@@ -1,0 +1,2675 @@
+{
+  "core": {
+    "distinct_measurements": 50,
+    "n": 18,
+    "texts": 69,
+    "single": 11,
+    "multi": 7,
+    "multitexts": 58,
+    "raw_words": 1877222,
+    "lemmas": 1879620,
+    "features": 2272,
+    "plato": 2272,
+    "groups": {
+      "char_2grams": 506,
+      "char_3grams": 1046,
+      "char_4grams": 596,
+      "word_frequencies": 62,
+      "word_lengths": 11,
+      "word_2grams": 12,
+      "morphological": 17,
+      "phonetic": 17,
+      "vocabulary": 5
+    },
+    "m1": {
+      "surface": {
+        "with": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2083,
+              "higher": 1335,
+              "consistency": 0.35909745559289485,
+              "positive_reference": 2083,
+              "positive_higher": 1335
+            },
+            "Flavius Josephus": {
+              "n": 2086,
+              "higher": 1756,
+              "consistency": 0.15819750719079573,
+              "positive_reference": 2086,
+              "positive_higher": 1756
+            },
+            "Heron of Alexandria": {
+              "n": 1889,
+              "higher": 1188,
+              "consistency": 0.3710958178930651,
+              "positive_reference": 1889,
+              "positive_higher": 1188
+            },
+            "Lesbonax": {
+              "n": 1073,
+              "higher": 546,
+              "consistency": 0.4911463187325257,
+              "positive_reference": 1073,
+              "positive_higher": 546
+            },
+            "Musonius Rufus": {
+              "n": 1795,
+              "higher": 1255,
+              "consistency": 0.3008356545961003,
+              "positive_reference": 1795,
+              "positive_higher": 1255
+            },
+            "Philo of Alexandria": {
+              "n": 2109,
+              "higher": 1685,
+              "consistency": 0.20104314841156945,
+              "positive_reference": 2109,
+              "positive_higher": 1685
+            },
+            "Philodemus": {
+              "n": 1707,
+              "higher": 1332,
+              "consistency": 0.2196836555360281,
+              "positive_reference": 1707,
+              "positive_higher": 1332
+            }
+          },
+          "consistency": 0.30015707970756844,
+          "eligible": 2272,
+          "above": 622,
+          "below": 17,
+          "inside": 1633
+        },
+        "without": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2083,
+              "higher": 1316,
+              "consistency": 0.36821891502640425,
+              "positive_reference": 2083,
+              "positive_higher": 1316
+            },
+            "Flavius Josephus": {
+              "n": 2086,
+              "higher": 1714,
+              "consistency": 0.17833173537871527,
+              "positive_reference": 2086,
+              "positive_higher": 1714
+            },
+            "Heron of Alexandria": {
+              "n": 1889,
+              "higher": 1171,
+              "consistency": 0.38009528851244045,
+              "positive_reference": 1889,
+              "positive_higher": 1171
+            },
+            "Lesbonax": {
+              "n": 1073,
+              "higher": 545,
+              "consistency": 0.49207828518173347,
+              "positive_reference": 1073,
+              "positive_higher": 545
+            },
+            "Musonius Rufus": {
+              "n": 1795,
+              "higher": 1229,
+              "consistency": 0.3153203342618385,
+              "positive_reference": 1795,
+              "positive_higher": 1229
+            },
+            "Philo of Alexandria": {
+              "n": 2109,
+              "higher": 1649,
+              "consistency": 0.218112849691797,
+              "positive_reference": 2109,
+              "positive_higher": 1649
+            },
+            "Philodemus": {
+              "n": 1707,
+              "higher": 1321,
+              "consistency": 0.22612770943175164,
+              "positive_reference": 1707,
+              "positive_higher": 1321
+            }
+          },
+          "consistency": 0.31118358821209724,
+          "eligible": 2272,
+          "above": 622,
+          "below": 21,
+          "inside": 1629
+        }
+      },
+      "lemma": {
+        "with": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2272,
+              "higher": 1471,
+              "consistency": 0.3525528169014085,
+              "positive_reference": 2272,
+              "positive_higher": 1471
+            },
+            "Flavius Josephus": {
+              "n": 2272,
+              "higher": 1976,
+              "consistency": 0.13028169014084512,
+              "positive_reference": 2272,
+              "positive_higher": 1976
+            },
+            "Heron of Alexandria": {
+              "n": 2272,
+              "higher": 1470,
+              "consistency": 0.3529929577464789,
+              "positive_reference": 2272,
+              "positive_higher": 1470
+            },
+            "Lesbonax": {
+              "n": 2004,
+              "higher": 987,
+              "consistency": 0.5074850299401197,
+              "positive_reference": 2004,
+              "positive_higher": 987
+            },
+            "Musonius Rufus": {
+              "n": 2268,
+              "higher": 1546,
+              "consistency": 0.31834215167548496,
+              "positive_reference": 2268,
+              "positive_higher": 1546
+            },
+            "Philo of Alexandria": {
+              "n": 2272,
+              "higher": 1916,
+              "consistency": 0.15669014084507038,
+              "positive_reference": 2272,
+              "positive_higher": 1916
+            },
+            "Philodemus": {
+              "n": 2272,
+              "higher": 1780,
+              "consistency": 0.21654929577464788,
+              "positive_reference": 2272,
+              "positive_higher": 1780
+            }
+          },
+          "consistency": 0.2906991547177222,
+          "eligible": 2272,
+          "above": 588,
+          "below": 75,
+          "inside": 1609
+        },
+        "without": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2272,
+              "higher": 1478,
+              "consistency": 0.3494718309859155,
+              "positive_reference": 2272,
+              "positive_higher": 1478
+            },
+            "Flavius Josephus": {
+              "n": 2272,
+              "higher": 1967,
+              "consistency": 0.13424295774647887,
+              "positive_reference": 2272,
+              "positive_higher": 1967
+            },
+            "Heron of Alexandria": {
+              "n": 2272,
+              "higher": 1455,
+              "consistency": 0.35959507042253525,
+              "positive_reference": 2272,
+              "positive_higher": 1455
+            },
+            "Lesbonax": {
+              "n": 2004,
+              "higher": 984,
+              "consistency": 0.5089820359281437,
+              "positive_reference": 2004,
+              "positive_higher": 984
+            },
+            "Musonius Rufus": {
+              "n": 2268,
+              "higher": 1539,
+              "consistency": 0.3214285714285714,
+              "positive_reference": 2268,
+              "positive_higher": 1539
+            },
+            "Philo of Alexandria": {
+              "n": 2272,
+              "higher": 1900,
+              "consistency": 0.16373239436619713,
+              "positive_reference": 2272,
+              "positive_higher": 1900
+            },
+            "Philodemus": {
+              "n": 2272,
+              "higher": 1773,
+              "consistency": 0.21963028169014087,
+              "positive_reference": 2272,
+              "positive_higher": 1773
+            }
+          },
+          "consistency": 0.2938690203668547,
+          "eligible": 2272,
+          "above": 599,
+          "below": 84,
+          "inside": 1589
+        }
+      }
+    },
+    "m1_including_constant_comparators": {
+      "surface": {
+        "with": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2272,
+              "higher": 1363,
+              "consistency": 0.40008802816901406,
+              "positive_reference": 2083,
+              "positive_higher": 1335
+            },
+            "Flavius Josephus": {
+              "n": 2272,
+              "higher": 1781,
+              "consistency": 0.21610915492957747,
+              "positive_reference": 2086,
+              "positive_higher": 1756
+            },
+            "Heron of Alexandria": {
+              "n": 2272,
+              "higher": 1325,
+              "consistency": 0.4168133802816901,
+              "positive_reference": 1889,
+              "positive_higher": 1188
+            },
+            "Lesbonax": {
+              "n": 2272,
+              "higher": 1426,
+              "consistency": 0.37235915492957744,
+              "positive_reference": 1073,
+              "positive_higher": 546
+            },
+            "Musonius Rufus": {
+              "n": 2272,
+              "higher": 1452,
+              "consistency": 0.3609154929577465,
+              "positive_reference": 1795,
+              "positive_higher": 1255
+            },
+            "Philo of Alexandria": {
+              "n": 2272,
+              "higher": 1700,
+              "consistency": 0.2517605633802817,
+              "positive_reference": 2109,
+              "positive_higher": 1685
+            },
+            "Philodemus": {
+              "n": 2272,
+              "higher": 1612,
+              "consistency": 0.2904929577464789,
+              "positive_reference": 1707,
+              "positive_higher": 1332
+            }
+          },
+          "consistency": 0.32979124748490946,
+          "eligible": 2272,
+          "above": 622,
+          "below": 17,
+          "inside": 1633
+        },
+        "without": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2272,
+              "higher": 1342,
+              "consistency": 0.40933098591549294,
+              "positive_reference": 2083,
+              "positive_higher": 1316
+            },
+            "Flavius Josephus": {
+              "n": 2272,
+              "higher": 1739,
+              "consistency": 0.23459507042253522,
+              "positive_reference": 2086,
+              "positive_higher": 1714
+            },
+            "Heron of Alexandria": {
+              "n": 2272,
+              "higher": 1297,
+              "consistency": 0.429137323943662,
+              "positive_reference": 1889,
+              "positive_higher": 1171
+            },
+            "Lesbonax": {
+              "n": 2272,
+              "higher": 1398,
+              "consistency": 0.3846830985915493,
+              "positive_reference": 1073,
+              "positive_higher": 545
+            },
+            "Musonius Rufus": {
+              "n": 2272,
+              "higher": 1419,
+              "consistency": 0.37544014084507044,
+              "positive_reference": 1795,
+              "positive_higher": 1229
+            },
+            "Philo of Alexandria": {
+              "n": 2272,
+              "higher": 1663,
+              "consistency": 0.2680457746478873,
+              "positive_reference": 2109,
+              "positive_higher": 1649
+            },
+            "Philodemus": {
+              "n": 2272,
+              "higher": 1580,
+              "consistency": 0.3045774647887324,
+              "positive_reference": 1707,
+              "positive_higher": 1321
+            }
+          },
+          "consistency": 0.3436871227364185,
+          "eligible": 2272,
+          "above": 622,
+          "below": 21,
+          "inside": 1629
+        }
+      },
+      "lemma": {
+        "with": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2272,
+              "higher": 1471,
+              "consistency": 0.35255281690140844,
+              "positive_reference": 2272,
+              "positive_higher": 1471
+            },
+            "Flavius Josephus": {
+              "n": 2272,
+              "higher": 1976,
+              "consistency": 0.13028169014084506,
+              "positive_reference": 2272,
+              "positive_higher": 1976
+            },
+            "Heron of Alexandria": {
+              "n": 2272,
+              "higher": 1470,
+              "consistency": 0.3529929577464789,
+              "positive_reference": 2272,
+              "positive_higher": 1470
+            },
+            "Lesbonax": {
+              "n": 2272,
+              "higher": 1249,
+              "consistency": 0.45026408450704225,
+              "positive_reference": 2004,
+              "positive_higher": 987
+            },
+            "Musonius Rufus": {
+              "n": 2272,
+              "higher": 1549,
+              "consistency": 0.3182218309859155,
+              "positive_reference": 2268,
+              "positive_higher": 1546
+            },
+            "Philo of Alexandria": {
+              "n": 2272,
+              "higher": 1916,
+              "consistency": 0.15669014084507044,
+              "positive_reference": 2272,
+              "positive_higher": 1916
+            },
+            "Philodemus": {
+              "n": 2272,
+              "higher": 1780,
+              "consistency": 0.21654929577464788,
+              "positive_reference": 2272,
+              "positive_higher": 1780
+            }
+          },
+          "consistency": 0.2825075452716298,
+          "eligible": 2272,
+          "above": 588,
+          "below": 75,
+          "inside": 1609
+        },
+        "without": {
+          "authors": {
+            "Dionysius of Halicarnassus": {
+              "n": 2272,
+              "higher": 1478,
+              "consistency": 0.3494718309859155,
+              "positive_reference": 2272,
+              "positive_higher": 1478
+            },
+            "Flavius Josephus": {
+              "n": 2272,
+              "higher": 1967,
+              "consistency": 0.13424295774647887,
+              "positive_reference": 2272,
+              "positive_higher": 1967
+            },
+            "Heron of Alexandria": {
+              "n": 2272,
+              "higher": 1455,
+              "consistency": 0.3595950704225352,
+              "positive_reference": 2272,
+              "positive_higher": 1455
+            },
+            "Lesbonax": {
+              "n": 2272,
+              "higher": 1242,
+              "consistency": 0.4533450704225352,
+              "positive_reference": 2004,
+              "positive_higher": 984
+            },
+            "Musonius Rufus": {
+              "n": 2272,
+              "higher": 1541,
+              "consistency": 0.3217429577464789,
+              "positive_reference": 2268,
+              "positive_higher": 1539
+            },
+            "Philo of Alexandria": {
+              "n": 2272,
+              "higher": 1900,
+              "consistency": 0.1637323943661972,
+              "positive_reference": 2272,
+              "positive_higher": 1900
+            },
+            "Philodemus": {
+              "n": 2272,
+              "higher": 1773,
+              "consistency": 0.21963028169014084,
+              "positive_reference": 2272,
+              "positive_higher": 1773
+            }
+          },
+          "consistency": 0.28596579476861167,
+          "eligible": 2272,
+          "above": 599,
+          "below": 84,
+          "inside": 1589
+        }
+      }
+    },
+    "top_features": [
+      {
+        "group": "char_2grams",
+        "feature": "ὐφ",
+        "score": 2.365063528613655,
+        "values": [
+          0.0,
+          1.403863432165319e-05,
+          1.6870554345327596e-05,
+          2.1617882312248693e-05,
+          3.3967391304347826e-05,
+          3.826010773824541e-05,
+          4.300058050783686e-05,
+          7.398744174603231e-05,
+          7.983075879136232e-05,
+          9.892175289346128e-05,
+          0.00010129044020825315,
+          0.00010579911393242081,
+          0.00012652622255962547,
+          0.00014206647527155415,
+          0.00014430834086858268,
+          0.00014684445042699614,
+          0.00032491795821555056,
+          0.0018184823937840966
+        ],
+        "plato": 0.00011206703838501423,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "όλι",
+        "score": 2.200699651954383,
+        "values": [
+          0.0,
+          1.4038683592639519e-05,
+          3.5850003585000356e-05,
+          8.103317295517852e-05,
+          0.00012900451515803052,
+          0.00020537210182132627,
+          0.00022619015939753586,
+          0.0002599371818477201,
+          0.0002860408982398032,
+          0.0003306266035390272,
+          0.0003957261574990107,
+          0.0004853966637858572,
+          0.0005860755347939255,
+          0.0006642836807642426,
+          0.0008089594374812524,
+          0.0011506296223800915,
+          0.0012509398683851565,
+          0.006779100529100529
+        ],
+        "plato": 0.0004283192985420715,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "οτα",
+        "score": 2.125568877158527,
+        "values": [
+          0.0,
+          1.3225064141561087e-05,
+          2.3677886038334496e-05,
+          3.8606379879758674e-05,
+          4.332286364128669e-05,
+          5.064573309698658e-05,
+          6.79370902544244e-05,
+          7.532459775996235e-05,
+          8.435294961176555e-05,
+          9.636671972784815e-05,
+          0.00010147251591954062,
+          0.00010750376263169211,
+          0.00012066261010463172,
+          0.00014635833843369968,
+          0.00015132681186834568,
+          0.00015816278113434345,
+          0.0006870003415811755,
+          0.0016534391534391533
+        ],
+        "plato": 2.522976690042339e-05,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "έτε",
+        "score": 1.9867232401835897,
+        "values": [
+          0.0,
+          2.4567696287119156e-05,
+          2.7414708623823803e-05,
+          5.171254718769931e-05,
+          8.879207264375436e-05,
+          9.518217023024106e-05,
+          0.00010190563538163661,
+          0.00010830715910321672,
+          0.00011574203903820915,
+          0.00012900451515803052,
+          0.00013225064141561085,
+          0.00014051775387774956,
+          0.0001823246391491517,
+          0.00018979533736121216,
+          0.0002041341170062885,
+          0.0002101534619317262,
+          0.00030602198036137207,
+          0.001780767708745548
+        ],
+        "plato": 0.00016487359300044124,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "ύρι",
+        "score": 1.970444381210804,
+        "values": [
+          0.0,
+          1.0830715910321672e-05,
+          3.39685451272122e-05,
+          3.967519242468326e-05,
+          4.323623196238448e-05,
+          7.983182096383618e-05,
+          9.27882445729421e-05,
+          9.489766868060608e-05,
+          0.00010129146619397316,
+          0.00010342509437539862,
+          0.00010529012694479638,
+          0.00011838943019167248,
+          0.00016669467196583383,
+          0.00017270958307906645,
+          0.00019074615014383591,
+          0.00019786307874950534,
+          0.00023097420125246142,
+          0.001483551924317351
+        ],
+        "plato": 4.283192985420715e-05,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_4grams",
+        "feature": "ιςδέ",
+        "score": 1.969920737726579,
+        "values": [
+          0.0,
+          1.3305480527429248e-05,
+          3.1633556877135266e-05,
+          3.396969902846661e-05,
+          3.826015016831694e-05,
+          5.2147821691889274e-05,
+          5.833750395313349e-05,
+          6.077549532028686e-05,
+          6.895125146521409e-05,
+          7.935143427717456e-05,
+          8.158033342902026e-05,
+          9.125176361581603e-05,
+          9.894132779261898e-05,
+          0.00010655111789881196,
+          0.00011890092310353028,
+          0.0001732933314559889,
+          0.0005504041569221231,
+          0.001157598809326939
+        ],
+        "plato": 3.872478121965459e-05,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "ιαν",
+        "score": 1.892211245262265,
+        "values": [
+          0.0,
+          1.7548354490799398e-05,
+          3.2492147730965014e-05,
+          3.39685451272122e-05,
+          3.991591048191809e-05,
+          4.323623196238448e-05,
+          4.735577207666899e-05,
+          5.171254718769931e-05,
+          5.272059350735347e-05,
+          8.261969875416148e-05,
+          8.600301010535368e-05,
+          9.257544899092761e-05,
+          9.893153937475267e-05,
+          0.00013504942675306858,
+          0.00014990378624331934,
+          0.000168103994196958,
+          0.00017219549252975438,
+          0.000992063492063492
+        ],
+        "plato": 0.00011030688784371157,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_2grams",
+        "feature": "εἶ",
+        "score": 1.890345411650093,
+        "values": [
+          0.0,
+          9.728047040511912e-05,
+          0.00010424493122884257,
+          0.0001372779039625178,
+          0.00018412017632214533,
+          0.0002214208894793446,
+          0.00023514712488769093,
+          0.00025322610052063284,
+          0.00025800348304702114,
+          0.000264497784831052,
+          0.00031969260561710616,
+          0.00033319344832022,
+          0.00042619942581466244,
+          0.0004481676836625642,
+          0.000624056814500839,
+          0.00078125,
+          0.0008648332202397584,
+          0.004132914531327492
+        ],
+        "plato": 0.00046469682932424747,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_4grams",
+        "feature": "μεῖς",
+        "score": 1.884461648165464,
+        "values": [
+          0.0,
+          2.74147664367341e-05,
+          3.4475625732607044e-05,
+          6.326711375427053e-05,
+          0.00020381819417079964,
+          0.0002140906761755684,
+          0.00023335001581253396,
+          0.00029272057160344345,
+          0.0003032633300479806,
+          0.00035691395875196366,
+          0.0004431761679313401,
+          0.0005165917102224383,
+          0.0005651575889343214,
+          0.0006348114742173965,
+          0.0007576968383915517,
+          0.0010535403669536547,
+          0.004353418422875235,
+          0.004644262400825647
+        ],
+        "plato": 0.001322509952562143,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "ἐντ",
+        "score": 1.842076480395293,
+        "values": [
+          3.39685451272122e-05,
+          9.728152191536507e-05,
+          0.0001624607386548251,
+          0.0001669028813758564,
+          0.0001983759621234163,
+          0.0002136383892379279,
+          0.00022142789358808084,
+          0.00025672762313454624,
+          0.00027950978284239946,
+          0.000296794618124258,
+          0.0003579864316123077,
+          0.0003966045911421028,
+          0.00042542415801468726,
+          0.0004365265142408867,
+          0.00047899092578301713,
+          0.0005171254718769931,
+          0.0006401768546130729,
+          0.0038029100529100527
+        ],
+        "plato": 0.0002610987504811258,
+        "distinct_with_plato": true
+      }
+    ],
+    "roster": {
+      "Aristonicus of Alexandria": [
+        "On the critical signs of the Odyssey.txt"
+      ],
+      "Arius Didymus": [
+        "Epitome of On Sects.txt"
+      ],
+      "Asclepiodotus Tacticus": [
+        "Tactics.txt"
+      ],
+      "Chariton": [
+        "Chaereas and Callirhoë.txt"
+      ],
+      "Clement of Rome": [
+        "First Epistle of Clement.txt"
+      ],
+      "Dionysius of Halicarnassus": [
+        "Dinarchus.txt",
+        "Isaeus.txt",
+        "Isocrates.txt",
+        "Letter 1 to Ammaeus.txt",
+        "Letter to Gn. Pompeius.txt",
+        "Lysias.txt",
+        "On Imitation.txt",
+        "On the Characteristics of Thycidides' Style.txt",
+        "On the Style of Demosthenes.txt",
+        "Roman Antiquities.txt",
+        "The Ancient Orators.txt",
+        "The Arrangement of Words.txt",
+        "Thucydides.txt"
+      ],
+      "Flavius Josephus": [
+        "Against Apion.txt",
+        "Jewish Antiquitites.txt",
+        "Life of Josephus.txt",
+        "The Jewish War.txt"
+      ],
+      "Geminus": [
+        "Introduction to the Phenomena.txt"
+      ],
+      "Heron of Alexandria": [
+        "Automata.txt",
+        "Belopoeica.txt",
+        "Metrica.txt",
+        "On the Dioptra.txt",
+        "The Pneumatics.txt"
+      ],
+      "Isidorus of Charax": [
+        "The Parthian Stations.txt"
+      ],
+      "Lesbonax": [
+        "Protrepticus A.txt",
+        "Protrepticus B.txt"
+      ],
+      "Musonius Rufus": [
+        "Discourses.txt",
+        "Minor Fragments.txt"
+      ],
+      "Onasander": [
+        "The General.txt"
+      ],
+      "Parthenius of Nicaea": [
+        "Of the Sorrows of Love.txt"
+      ],
+      "Pedianus Discorides": [
+        "On Medical Material.txt"
+      ],
+      "Philo of Alexandria": [
+        "Allegorical Interpretation of Genesis.txt",
+        "Concerning Noah's Work as a Planter.txt",
+        "Every Good Man Is Free.txt",
+        "Flaccus.txt",
+        "Moses 1 and 2.txt",
+        "On Abraham.txt",
+        "On Cherubim.txt",
+        "On Dreams.txt",
+        "On Drunkenness.txt",
+        "On Flight and Finding.txt",
+        "On Husbandry.txt",
+        "On Joseph.txt",
+        "On Rewards and Punishments and Curses.txt",
+        "On Sobriety.txt",
+        "On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt",
+        "On the Change of Names.txt",
+        "On the Completative Life or Suppliants.txt",
+        "On the Confusion of Tongues.txt",
+        "On the Creation of the World.txt",
+        "On the Decalogue.txt",
+        "On the Embassy to Gaius.txt",
+        "On the Giants.txt",
+        "On the Mating with the Preliminary Studies.txt",
+        "On the Migration af Abraham.txt",
+        "On the Posteriority of Cain and His Exile.txt",
+        "On the Special Laws.txt",
+        "On the Unchangeableness of God.txt",
+        "On the Virtues.txt",
+        "That the Worse is Wont to Attack the Better.txt",
+        "Who is the Heir of Divine Things.txt"
+      ],
+      "Philodemus": [
+        "On Music.txt",
+        "On rhetoric.txt"
+      ],
+      "Strabo": [
+        "Geography.txt"
+      ]
+    },
+    "model_rows": [
+      {
+        "fixed_passing": 30,
+        "fixed_best": 46,
+        "fixed_embeddings": 9,
+        "lemma_inside": 10,
+        "lemma_above": 1,
+        "lemma_below": 1,
+        "distinct_plato": 12,
+        "comparison_pairs": 84,
+        "surface_higher": 60,
+        "lemma_higher": 53,
+        "paul_inside": 11,
+        "paul_above": 1,
+        "paul_below": 0,
+        "model": "bowphs/GreBerta",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 12,
+        "embedding": 3,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.4817395467618281,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 32,
+        "fixed_best": 46,
+        "fixed_embeddings": 11,
+        "lemma_inside": 9,
+        "lemma_above": 1,
+        "lemma_below": 1,
+        "distinct_plato": 11,
+        "comparison_pairs": 77,
+        "surface_higher": 56,
+        "lemma_higher": 50,
+        "paul_inside": 11,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "bowphs/PhilBerta",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 11,
+        "embedding": 2,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.4767803608368723,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 35,
+        "fixed_best": 46,
+        "fixed_embeddings": 14,
+        "lemma_inside": 11,
+        "lemma_above": 2,
+        "lemma_below": 1,
+        "distinct_plato": 14,
+        "comparison_pairs": 98,
+        "surface_higher": 72,
+        "lemma_higher": 63,
+        "paul_inside": 13,
+        "paul_above": 1,
+        "paul_below": 0,
+        "model": "nlpaueb/bert-base-greek-uncased-v1",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 14,
+        "embedding": 5,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.4771252532752854,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 31,
+        "fixed_best": 46,
+        "fixed_embeddings": 10,
+        "lemma_inside": 9,
+        "lemma_above": 1,
+        "lemma_below": 1,
+        "distinct_plato": 11,
+        "comparison_pairs": 77,
+        "surface_higher": 48,
+        "lemma_higher": 49,
+        "paul_inside": 11,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "pranaydeeps/Ancient-Greek-BERT",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 11,
+        "embedding": 2,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.48217112787672717,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 32,
+        "fixed_best": 46,
+        "fixed_embeddings": 11,
+        "lemma_inside": 10,
+        "lemma_above": 3,
+        "lemma_below": 1,
+        "distinct_plato": 14,
+        "comparison_pairs": 98,
+        "surface_higher": 72,
+        "lemma_higher": 71,
+        "paul_inside": 12,
+        "paul_above": 2,
+        "paul_below": 0,
+        "model": "lgessler/microbert-ancient-greek-mxp",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 14,
+        "embedding": 5,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.4741806938881699,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 29,
+        "fixed_best": 46,
+        "fixed_embeddings": 8,
+        "lemma_inside": 12,
+        "lemma_above": 2,
+        "lemma_below": 1,
+        "distinct_plato": 15,
+        "comparison_pairs": 105,
+        "surface_higher": 76,
+        "lemma_higher": 69,
+        "paul_inside": 14,
+        "paul_above": 1,
+        "paul_below": 0,
+        "model": "lgessler/microbert-ancient-greek-mx",
+        "best": 44,
+        "top": "embedding_dim_67",
+        "passing": 15,
+        "embedding": 6,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.39670329670329674,
+        "floor": 0.470615364665658,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 31,
+        "fixed_best": 47,
+        "fixed_embeddings": 10,
+        "lemma_inside": 9,
+        "lemma_above": 2,
+        "lemma_below": 1,
+        "distinct_plato": 12,
+        "comparison_pairs": 84,
+        "surface_higher": 62,
+        "lemma_higher": 58,
+        "paul_inside": 10,
+        "paul_above": 2,
+        "paul_below": 0,
+        "model": "lgessler/microbert-ancient-greek-m",
+        "best": 47,
+        "top": "embedding_dim_3",
+        "passing": 12,
+        "embedding": 3,
+        "heldout": 35,
+        "majority": 30,
+        "macro": 0.37967032967032965,
+        "floor": 0.4708012908287246,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 30,
+        "fixed_best": 46,
+        "fixed_embeddings": 9,
+        "lemma_inside": 8,
+        "lemma_above": 2,
+        "lemma_below": 1,
+        "distinct_plato": 11,
+        "comparison_pairs": 77,
+        "surface_higher": 51,
+        "lemma_higher": 54,
+        "paul_inside": 11,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "lgessler/greek_mpt",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 11,
+        "embedding": 2,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.4766296902144439,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 29,
+        "fixed_best": 46,
+        "fixed_embeddings": 8,
+        "lemma_inside": 7,
+        "lemma_above": 3,
+        "lemma_below": 1,
+        "distinct_plato": 11,
+        "comparison_pairs": 77,
+        "surface_higher": 58,
+        "lemma_higher": 55,
+        "paul_inside": 9,
+        "paul_above": 2,
+        "paul_below": 0,
+        "model": "bowphs/SPhilBerta",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 11,
+        "embedding": 2,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.4809396209391997,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 42,
+        "fixed_best": 48,
+        "fixed_embeddings": 21,
+        "lemma_inside": 16,
+        "lemma_above": 1,
+        "lemma_below": 2,
+        "distinct_plato": 19,
+        "comparison_pairs": 133,
+        "surface_higher": 79,
+        "lemma_higher": 78,
+        "paul_inside": 18,
+        "paul_above": 1,
+        "paul_below": 0,
+        "model": "wantuta/roberta_classifier_menander2",
+        "best": 46,
+        "top": "embedding_dim_56",
+        "passing": 19,
+        "embedding": 10,
+        "heldout": 35,
+        "majority": 30,
+        "macro": 0.47783882783882786,
+        "floor": 0.48350066908053707,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 44,
+        "fixed_best": 46,
+        "fixed_embeddings": 0,
+        "lemma_inside": 7,
+        "lemma_above": 1,
+        "lemma_below": 1,
+        "distinct_plato": 9,
+        "comparison_pairs": 63,
+        "surface_higher": 44,
+        "lemma_higher": 41,
+        "paul_inside": 9,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "cltk_odycy",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 9,
+        "embedding": 0,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.47593651551211996,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 43,
+        "fixed_best": 46,
+        "fixed_embeddings": 0,
+        "lemma_inside": 7,
+        "lemma_above": 2,
+        "lemma_below": 1,
+        "distinct_plato": 10,
+        "comparison_pairs": 70,
+        "surface_higher": 51,
+        "lemma_higher": 48,
+        "paul_inside": 9,
+        "paul_above": 1,
+        "paul_below": 0,
+        "model": "stanza_grc_proiel",
+        "best": 42,
+        "top": "char_2gram::ςἀ",
+        "passing": 10,
+        "embedding": 0,
+        "heldout": 30,
+        "majority": 30,
+        "macro": 0.2948717948717949,
+        "floor": 0.47929587234100646,
+        "combos": 0
+      }
+    ],
+    "passed": [
+      "char_2gram::μω",
+      "char_2gram::νἀ",
+      "char_2gram::ρε",
+      "char_2gram::ςἀ",
+      "char_2gram::σθ",
+      "char_2gram::φύ",
+      "char_3gram::ειε",
+      "char_3gram::κότ",
+      "char_4gram::ρόπο",
+      "embedding_dim_13",
+      "embedding_dim_14",
+      "embedding_dim_16",
+      "embedding_dim_19",
+      "embedding_dim_20",
+      "embedding_dim_22",
+      "embedding_dim_3",
+      "embedding_dim_38",
+      "embedding_dim_39",
+      "embedding_dim_41",
+      "embedding_dim_43",
+      "embedding_dim_46",
+      "embedding_dim_50",
+      "embedding_dim_51",
+      "embedding_dim_53",
+      "embedding_dim_54",
+      "embedding_dim_55",
+      "embedding_dim_56",
+      "embedding_dim_62",
+      "embedding_dim_63",
+      "embedding_dim_66",
+      "embedding_dim_67",
+      "embedding_dim_69",
+      "embedding_dim_7",
+      "embedding_dim_75",
+      "embedding_dim_80",
+      "embedding_dim_83",
+      "embedding_dim_86",
+      "embedding_dim_93",
+      "embedding_dim_94",
+      "embedding_dim_95",
+      "embedding_dim_98",
+      "embedding_mean",
+      "embedding_min",
+      "embedding_std",
+      "particle_γαρ_prevperson_3"
+    ],
+    "model_pass_count": 12,
+    "embedding_models": 10,
+    "distinct_embeddings": 35,
+    "best_range": [
+      42,
+      47
+    ],
+    "heldout_range": [
+      30,
+      35
+    ],
+    "floor_range": [
+      0.470615364665658,
+      0.48350066908053707
+    ]
+  },
+  "expanded": {
+    "distinct_measurements": 8,
+    "n": 26,
+    "texts": 87,
+    "single": 17,
+    "multi": 9,
+    "multitexts": 70,
+    "raw_words": 2023247,
+    "lemmas": 2027316,
+    "features": 425,
+    "plato": 425,
+    "groups": {
+      "char_4grams": 62,
+      "char_3grams": 142,
+      "word_frequencies": 15,
+      "char_2grams": 177,
+      "morphological": 8,
+      "phonetic": 8,
+      "vocabulary": 5,
+      "word_lengths": 7,
+      "word_2grams": 1
+    },
+    "m1": {
+      "surface": {
+        "with": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 309,
+              "higher": 145,
+              "consistency": 0.5307443365695793,
+              "positive_reference": 309,
+              "positive_higher": 145
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 409,
+              "higher": 281,
+              "consistency": 0.31295843520782396,
+              "positive_reference": 409,
+              "positive_higher": 281
+            },
+            "Flavius Josephus": {
+              "n": 411,
+              "higher": 361,
+              "consistency": 0.12165450121654497,
+              "positive_reference": 411,
+              "positive_higher": 361
+            },
+            "Heron of Alexandria": {
+              "n": 396,
+              "higher": 171,
+              "consistency": 0.5681818181818181,
+              "positive_reference": 396,
+              "positive_higher": 171
+            },
+            "Lesbonax": {
+              "n": 251,
+              "higher": 147,
+              "consistency": 0.4143426294820717,
+              "positive_reference": 251,
+              "positive_higher": 147
+            },
+            "Musonius Rufus": {
+              "n": 366,
+              "higher": 266,
+              "consistency": 0.27322404371584696,
+              "positive_reference": 366,
+              "positive_higher": 266
+            },
+            "Pedianus Discorides": {
+              "n": 391,
+              "higher": 291,
+              "consistency": 0.25575447570332477,
+              "positive_reference": 391,
+              "positive_higher": 291
+            },
+            "Philo of Alexandria": {
+              "n": 411,
+              "higher": 364,
+              "consistency": 0.11435523114355228,
+              "positive_reference": 411,
+              "positive_higher": 364
+            },
+            "Philodemus": {
+              "n": 363,
+              "higher": 289,
+              "consistency": 0.20385674931129472,
+              "positive_reference": 363,
+              "positive_higher": 289
+            }
+          },
+          "consistency": 0.3105635800590952,
+          "eligible": 425,
+          "above": 54,
+          "below": 0,
+          "inside": 371
+        },
+        "without": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 309,
+              "higher": 146,
+              "consistency": 0.5275080906148868,
+              "positive_reference": 309,
+              "positive_higher": 146
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 409,
+              "higher": 275,
+              "consistency": 0.32762836185819066,
+              "positive_reference": 409,
+              "positive_higher": 275
+            },
+            "Flavius Josephus": {
+              "n": 411,
+              "higher": 355,
+              "consistency": 0.13625304136253036,
+              "positive_reference": 411,
+              "positive_higher": 355
+            },
+            "Heron of Alexandria": {
+              "n": 396,
+              "higher": 170,
+              "consistency": 0.5707070707070707,
+              "positive_reference": 396,
+              "positive_higher": 170
+            },
+            "Lesbonax": {
+              "n": 251,
+              "higher": 146,
+              "consistency": 0.4183266932270916,
+              "positive_reference": 251,
+              "positive_higher": 146
+            },
+            "Musonius Rufus": {
+              "n": 366,
+              "higher": 266,
+              "consistency": 0.27322404371584696,
+              "positive_reference": 366,
+              "positive_higher": 266
+            },
+            "Pedianus Discorides": {
+              "n": 391,
+              "higher": 292,
+              "consistency": 0.2531969309462916,
+              "positive_reference": 391,
+              "positive_higher": 292
+            },
+            "Philo of Alexandria": {
+              "n": 411,
+              "higher": 355,
+              "consistency": 0.13625304136253036,
+              "positive_reference": 411,
+              "positive_higher": 355
+            },
+            "Philodemus": {
+              "n": 363,
+              "higher": 286,
+              "consistency": 0.21212121212121215,
+              "positive_reference": 363,
+              "positive_higher": 286
+            }
+          },
+          "consistency": 0.31724649843507235,
+          "eligible": 425,
+          "above": 55,
+          "below": 1,
+          "inside": 369
+        }
+      },
+      "lemma": {
+        "with": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 404,
+              "higher": 226,
+              "consistency": 0.44059405940594054,
+              "positive_reference": 404,
+              "positive_higher": 226
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 425,
+              "higher": 292,
+              "consistency": 0.3129411764705883,
+              "positive_reference": 425,
+              "positive_higher": 292
+            },
+            "Flavius Josephus": {
+              "n": 425,
+              "higher": 374,
+              "consistency": 0.12,
+              "positive_reference": 425,
+              "positive_higher": 374
+            },
+            "Heron of Alexandria": {
+              "n": 425,
+              "higher": 177,
+              "consistency": 0.5835294117647059,
+              "positive_reference": 425,
+              "positive_higher": 177
+            },
+            "Lesbonax": {
+              "n": 412,
+              "higher": 255,
+              "consistency": 0.3810679611650486,
+              "positive_reference": 412,
+              "positive_higher": 255
+            },
+            "Musonius Rufus": {
+              "n": 425,
+              "higher": 306,
+              "consistency": 0.28,
+              "positive_reference": 425,
+              "positive_higher": 306
+            },
+            "Pedianus Discorides": {
+              "n": 425,
+              "higher": 331,
+              "consistency": 0.2211764705882353,
+              "positive_reference": 425,
+              "positive_higher": 331
+            },
+            "Philo of Alexandria": {
+              "n": 425,
+              "higher": 389,
+              "consistency": 0.08470588235294119,
+              "positive_reference": 425,
+              "positive_higher": 389
+            },
+            "Philodemus": {
+              "n": 425,
+              "higher": 324,
+              "consistency": 0.23764705882352943,
+              "positive_reference": 425,
+              "positive_higher": 324
+            }
+          },
+          "consistency": 0.2957402245078877,
+          "eligible": 425,
+          "above": 55,
+          "below": 1,
+          "inside": 369
+        },
+        "without": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 404,
+              "higher": 226,
+              "consistency": 0.44059405940594054,
+              "positive_reference": 404,
+              "positive_higher": 226
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 425,
+              "higher": 291,
+              "consistency": 0.31529411764705884,
+              "positive_reference": 425,
+              "positive_higher": 291
+            },
+            "Flavius Josephus": {
+              "n": 425,
+              "higher": 372,
+              "consistency": 0.12470588235294122,
+              "positive_reference": 425,
+              "positive_higher": 372
+            },
+            "Heron of Alexandria": {
+              "n": 425,
+              "higher": 177,
+              "consistency": 0.5835294117647059,
+              "positive_reference": 425,
+              "positive_higher": 177
+            },
+            "Lesbonax": {
+              "n": 412,
+              "higher": 253,
+              "consistency": 0.38592233009708743,
+              "positive_reference": 412,
+              "positive_higher": 253
+            },
+            "Musonius Rufus": {
+              "n": 425,
+              "higher": 306,
+              "consistency": 0.28,
+              "positive_reference": 425,
+              "positive_higher": 306
+            },
+            "Pedianus Discorides": {
+              "n": 425,
+              "higher": 331,
+              "consistency": 0.2211764705882353,
+              "positive_reference": 425,
+              "positive_higher": 331
+            },
+            "Philo of Alexandria": {
+              "n": 425,
+              "higher": 386,
+              "consistency": 0.09176470588235297,
+              "positive_reference": 425,
+              "positive_higher": 386
+            },
+            "Philodemus": {
+              "n": 425,
+              "higher": 323,
+              "consistency": 0.24,
+              "positive_reference": 425,
+              "positive_higher": 323
+            }
+          },
+          "consistency": 0.2981096641931469,
+          "eligible": 425,
+          "above": 56,
+          "below": 4,
+          "inside": 365
+        }
+      }
+    },
+    "m1_including_constant_comparators": {
+      "surface": {
+        "with": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 425,
+              "higher": 227,
+              "consistency": 0.46588235294117647,
+              "positive_reference": 309,
+              "positive_higher": 145
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 425,
+              "higher": 282,
+              "consistency": 0.33647058823529413,
+              "positive_reference": 409,
+              "positive_higher": 281
+            },
+            "Flavius Josephus": {
+              "n": 425,
+              "higher": 363,
+              "consistency": 0.14588235294117646,
+              "positive_reference": 411,
+              "positive_higher": 361
+            },
+            "Heron of Alexandria": {
+              "n": 425,
+              "higher": 178,
+              "consistency": 0.5811764705882353,
+              "positive_reference": 396,
+              "positive_higher": 171
+            },
+            "Lesbonax": {
+              "n": 425,
+              "higher": 287,
+              "consistency": 0.3247058823529412,
+              "positive_reference": 251,
+              "positive_higher": 147
+            },
+            "Musonius Rufus": {
+              "n": 425,
+              "higher": 291,
+              "consistency": 0.31529411764705884,
+              "positive_reference": 366,
+              "positive_higher": 266
+            },
+            "Pedianus Discorides": {
+              "n": 425,
+              "higher": 304,
+              "consistency": 0.2847058823529412,
+              "positive_reference": 391,
+              "positive_higher": 291
+            },
+            "Philo of Alexandria": {
+              "n": 425,
+              "higher": 365,
+              "consistency": 0.1411764705882353,
+              "positive_reference": 411,
+              "positive_higher": 364
+            },
+            "Philodemus": {
+              "n": 425,
+              "higher": 318,
+              "consistency": 0.25176470588235295,
+              "positive_reference": 363,
+              "positive_higher": 289
+            }
+          },
+          "consistency": 0.31633986928104574,
+          "eligible": 425,
+          "above": 54,
+          "below": 0,
+          "inside": 371
+        },
+        "without": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 425,
+              "higher": 226,
+              "consistency": 0.4682352941176471,
+              "positive_reference": 309,
+              "positive_higher": 146
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 425,
+              "higher": 276,
+              "consistency": 0.35058823529411764,
+              "positive_reference": 409,
+              "positive_higher": 275
+            },
+            "Flavius Josephus": {
+              "n": 425,
+              "higher": 357,
+              "consistency": 0.16,
+              "positive_reference": 411,
+              "positive_higher": 355
+            },
+            "Heron of Alexandria": {
+              "n": 425,
+              "higher": 176,
+              "consistency": 0.5858823529411765,
+              "positive_reference": 396,
+              "positive_higher": 170
+            },
+            "Lesbonax": {
+              "n": 425,
+              "higher": 283,
+              "consistency": 0.3341176470588235,
+              "positive_reference": 251,
+              "positive_higher": 146
+            },
+            "Musonius Rufus": {
+              "n": 425,
+              "higher": 289,
+              "consistency": 0.32,
+              "positive_reference": 366,
+              "positive_higher": 266
+            },
+            "Pedianus Discorides": {
+              "n": 425,
+              "higher": 304,
+              "consistency": 0.2847058823529412,
+              "positive_reference": 391,
+              "positive_higher": 292
+            },
+            "Philo of Alexandria": {
+              "n": 425,
+              "higher": 356,
+              "consistency": 0.1623529411764706,
+              "positive_reference": 411,
+              "positive_higher": 355
+            },
+            "Philodemus": {
+              "n": 425,
+              "higher": 313,
+              "consistency": 0.2635294117647059,
+              "positive_reference": 363,
+              "positive_higher": 286
+            }
+          },
+          "consistency": 0.3254901960784314,
+          "eligible": 425,
+          "above": 55,
+          "below": 1,
+          "inside": 369
+        }
+      },
+      "lemma": {
+        "with": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 425,
+              "higher": 246,
+              "consistency": 0.4211764705882353,
+              "positive_reference": 404,
+              "positive_higher": 226
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 425,
+              "higher": 292,
+              "consistency": 0.3129411764705882,
+              "positive_reference": 425,
+              "positive_higher": 292
+            },
+            "Flavius Josephus": {
+              "n": 425,
+              "higher": 374,
+              "consistency": 0.12,
+              "positive_reference": 425,
+              "positive_higher": 374
+            },
+            "Heron of Alexandria": {
+              "n": 425,
+              "higher": 177,
+              "consistency": 0.5835294117647059,
+              "positive_reference": 425,
+              "positive_higher": 177
+            },
+            "Lesbonax": {
+              "n": 425,
+              "higher": 268,
+              "consistency": 0.36941176470588233,
+              "positive_reference": 412,
+              "positive_higher": 255
+            },
+            "Musonius Rufus": {
+              "n": 425,
+              "higher": 306,
+              "consistency": 0.28,
+              "positive_reference": 425,
+              "positive_higher": 306
+            },
+            "Pedianus Discorides": {
+              "n": 425,
+              "higher": 331,
+              "consistency": 0.2211764705882353,
+              "positive_reference": 425,
+              "positive_higher": 331
+            },
+            "Philo of Alexandria": {
+              "n": 425,
+              "higher": 389,
+              "consistency": 0.08470588235294117,
+              "positive_reference": 425,
+              "positive_higher": 389
+            },
+            "Philodemus": {
+              "n": 425,
+              "higher": 324,
+              "consistency": 0.2376470588235294,
+              "positive_reference": 425,
+              "positive_higher": 324
+            }
+          },
+          "consistency": 0.2922875816993464,
+          "eligible": 425,
+          "above": 55,
+          "below": 1,
+          "inside": 369
+        },
+        "without": {
+          "authors": {
+            "Bion of Phlossa": {
+              "n": 425,
+              "higher": 246,
+              "consistency": 0.4211764705882353,
+              "positive_reference": 404,
+              "positive_higher": 226
+            },
+            "Dionysius of Halicarnassus": {
+              "n": 425,
+              "higher": 291,
+              "consistency": 0.31529411764705884,
+              "positive_reference": 425,
+              "positive_higher": 291
+            },
+            "Flavius Josephus": {
+              "n": 425,
+              "higher": 372,
+              "consistency": 0.12470588235294118,
+              "positive_reference": 425,
+              "positive_higher": 372
+            },
+            "Heron of Alexandria": {
+              "n": 425,
+              "higher": 177,
+              "consistency": 0.5835294117647059,
+              "positive_reference": 425,
+              "positive_higher": 177
+            },
+            "Lesbonax": {
+              "n": 425,
+              "higher": 266,
+              "consistency": 0.37411764705882355,
+              "positive_reference": 412,
+              "positive_higher": 253
+            },
+            "Musonius Rufus": {
+              "n": 425,
+              "higher": 306,
+              "consistency": 0.28,
+              "positive_reference": 425,
+              "positive_higher": 306
+            },
+            "Pedianus Discorides": {
+              "n": 425,
+              "higher": 331,
+              "consistency": 0.2211764705882353,
+              "positive_reference": 425,
+              "positive_higher": 331
+            },
+            "Philo of Alexandria": {
+              "n": 425,
+              "higher": 386,
+              "consistency": 0.09176470588235294,
+              "positive_reference": 425,
+              "positive_higher": 386
+            },
+            "Philodemus": {
+              "n": 425,
+              "higher": 323,
+              "consistency": 0.24,
+              "positive_reference": 425,
+              "positive_higher": 323
+            }
+          },
+          "consistency": 0.294640522875817,
+          "eligible": 425,
+          "above": 56,
+          "below": 4,
+          "inside": 365
+        }
+      }
+    },
+    "top_features": [
+      {
+        "group": "char_4grams",
+        "feature": "ςἐπί",
+        "score": 1.4776889475819495,
+        "values": [
+          0.0,
+          6.61261952309788e-05,
+          0.00013875398917718884,
+          0.000165371258475277,
+          0.00019788265558523795,
+          0.00020578583110398684,
+          0.00023700052140114707,
+          0.0002857289604003596,
+          0.0003078143405965679,
+          0.0003155890031293306,
+          0.00038491147036181676,
+          0.00041123623940275846,
+          0.0004283200948137959,
+          0.0004481831345238916,
+          0.00046569181846002367,
+          0.0004755757863985325,
+          0.0004867130024576332,
+          0.0005082448610797379,
+          0.0005262156885468518,
+          0.0005510009851229734,
+          0.0006235352297404804,
+          0.0006809780141384007,
+          0.0006964273278083432,
+          0.0009857415963039668,
+          0.0010577269796868342,
+          0.0038800705467372134
+        ],
+        "plato": 0.0001883432541137746,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "εῖο",
+        "score": 1.4561981988079902,
+        "values": [
+          0.0,
+          0.00013873473917869035,
+          0.0001716646737779251,
+          0.00018959143046734286,
+          0.00019786307874950534,
+          0.00020705882352941177,
+          0.0002377798158904854,
+          0.00024132522020926345,
+          0.00025127621868966066,
+          0.0002785515320334262,
+          0.0003010105353687379,
+          0.0003172376945167969,
+          0.00033068783068783067,
+          0.00035875802076471464,
+          0.000384907571537098,
+          0.0003991591048191809,
+          0.00040514828025920574,
+          0.00042155326163324867,
+          0.00047821364559225957,
+          0.0005523665114264053,
+          0.0005693860120836365,
+          0.000654732875967763,
+          0.0009113041045836193,
+          0.0011842380724728704,
+          0.002068761698354842,
+          0.003146376191092569
+        ],
+        "plato": 0.0003796199810366031,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "κος",
+        "score": 1.4466923256601771,
+        "values": [
+          0.0,
+          9.893153937475267e-05,
+          0.00014219357285050717,
+          0.00016534391534391533,
+          0.00016941176470588237,
+          0.00017329145456514676,
+          0.00020891364902506963,
+          0.00021271207900734363,
+          0.0002269902178025185,
+          0.00028413463246001395,
+          0.00036850540391483385,
+          0.00037922534604312825,
+          0.00038402457757296467,
+          0.0003962341266781451,
+          0.0004099769883883937,
+          0.00044193221414138726,
+          0.0004730165555794453,
+          0.0004925623091321052,
+          0.0005772338065575909,
+          0.0007133394476714562,
+          0.0007591813494448486,
+          0.0008382341201202799,
+          0.0008938210522175066,
+          0.0009092698656717817,
+          0.0009711431742508325,
+          0.003703050608358314
+        ],
+        "plato": 0.00026285896677650416,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "word_frequencies",
+        "feature": "γίγνομαι",
+        "score": 1.429780488854888,
+        "values": [
+          0.0004001455074572572,
+          0.0007627765064836003,
+          0.0010610705022400376,
+          0.001260239445494644,
+          0.002072127678335244,
+          0.0021804411280895416,
+          0.0022275952277141385,
+          0.002436915336844588,
+          0.0026962252846015576,
+          0.0029241167729255548,
+          0.003559986611198776,
+          0.0037593984962406013,
+          0.004041237113402062,
+          0.004287598944591029,
+          0.0044491525423728815,
+          0.004507237583427234,
+          0.004794183684379344,
+          0.004843517138599106,
+          0.004982713036404312,
+          0.005106638630219285,
+          0.00517464424320828,
+          0.006158317006449447,
+          0.006560878852609094,
+          0.015043431843548309,
+          0.01943254817987152,
+          0.032564450474898234
+        ],
+        "plato": 0.004953707928974881,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "έρα",
+        "score": 1.4291708374062537,
+        "values": [
+          0.0,
+          4.7397857616835716e-05,
+          0.0001168770453482936,
+          0.00012996859092386006,
+          0.0001392757660167131,
+          0.00015816278113434345,
+          0.00016206634591035704,
+          0.00018138666829841822,
+          0.00018627424891561777,
+          0.00019702492365284208,
+          0.00028235294117647056,
+          0.0002887497137395079,
+          0.0003306266035390272,
+          0.00041143260680168717,
+          0.000416204217536071,
+          0.0004563490743266772,
+          0.0004966595159664066,
+          0.0005160180606321221,
+          0.0005464376145190168,
+          0.0005682692649200279,
+          0.0005733712039545427,
+          0.0006033130505231586,
+          0.0006925207756232687,
+          0.0009511192635619416,
+          0.000992063492063492,
+          0.0031238177592822786
+        ],
+        "plato": 0.00018834314360548625,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "ωμα",
+        "score": 1.3981505734048232,
+        "values": [
+          0.0,
+          9.956886680672688e-06,
+          3.1632556226868694e-05,
+          3.39685451272122e-05,
+          3.764705882352941e-05,
+          6.485434794357671e-05,
+          7.648835410174263e-05,
+          7.935038484936652e-05,
+          0.00011838943019167248,
+          0.00015027048687637747,
+          0.00015193719929095973,
+          0.00016954240504877337,
+          0.00017296894542164507,
+          0.00022408770448003034,
+          0.0002707678977580418,
+          0.0002785515320334262,
+          0.00028434212294203484,
+          0.00034401204042141474,
+          0.0003561655402163859,
+          0.00039404984730568416,
+          0.000416204217536071,
+          0.0004946576968737634,
+          0.0005428719530865925,
+          0.0008151070950913918,
+          0.000992063492063492,
+          0.0010580144595309468
+        ],
+        "plato": 0.00013318969968363045,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_2grams",
+        "feature": "φά",
+        "score": 1.395572729324987,
+        "values": [
+          0.0,
+          4.300058050783686e-05,
+          0.00011913658467903521,
+          0.00013022760233225798,
+          0.00013926606782257503,
+          0.00017294305849798955,
+          0.00021705374584676007,
+          0.00023804800634794683,
+          0.00025322610052063284,
+          0.00025728536218182425,
+          0.0002817394443699234,
+          0.00029327552210174255,
+          0.00031471499870276015,
+          0.0003218372846932,
+          0.00033176927816484195,
+          0.0003526093088857546,
+          0.0003795786676788764,
+          0.00039528667695666906,
+          0.00040866545596793616,
+          0.000518899932143855,
+          0.000591016548463357,
+          0.000603302651084221,
+          0.0006612663250123987,
+          0.0011097239561659038,
+          0.0012645120178425633,
+          0.002717391304347826
+        ],
+        "plato": 0.00022882798413694004,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "τρο",
+        "score": 1.3896706322128436,
+        "values": [
+          0.0,
+          0.00010830715910321672,
+          0.00015982573075875786,
+          0.00019786307874950534,
+          0.00021500752526338422,
+          0.0002430995188655356,
+          0.00028438714570101434,
+          0.000304972042381133,
+          0.0003102752831261959,
+          0.00032,
+          0.00039133134220856175,
+          0.000462751034956652,
+          0.0004744883434030304,
+          0.00047899092578301713,
+          0.0004966360011206933,
+          0.0005290072297654734,
+          0.0005342950644493422,
+          0.0006348030787949321,
+          0.0006483625330821124,
+          0.000832408435072142,
+          0.0009850878086891538,
+          0.0011142061281337048,
+          0.0013791744655698946,
+          0.002130747007119973,
+          0.0024593510101261536,
+          0.0030265362373669133
+        ],
+        "plato": 0.0002833948235559186,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_3grams",
+        "feature": "δύο",
+        "score": 1.3658922516334775,
+        "values": [
+          0.0,
+          3.1632556226868694e-05,
+          4.300150505267684e-05,
+          7.090402633578121e-05,
+          8.618757864616551e-05,
+          9.747644319289505e-05,
+          9.893153937475267e-05,
+          0.00013225064141561085,
+          0.00014219357285050717,
+          0.0001547039996806111,
+          0.00015982573075875786,
+          0.00016534391534391533,
+          0.00017633574325515782,
+          0.0001785181794337084,
+          0.00018898005591848541,
+          0.0002003606491685033,
+          0.00022106826634120505,
+          0.00024997109709189874,
+          0.00029271667686739936,
+          0.0002955373854792631,
+          0.00035764705882352943,
+          0.0004431713776144409,
+          0.00044800321688163536,
+          0.0005571030640668524,
+          0.0010530248989435783,
+          0.0012246970617227405
+        ],
+        "plato": 0.00018012880089372048,
+        "distinct_with_plato": true
+      },
+      {
+        "group": "char_2grams",
+        "feature": "ῦς",
+        "score": 1.3512101384718984,
+        "values": [
+          0.0,
+          1.7237218602406316e-05,
+          1.9913575084134854e-05,
+          3.3967391304347826e-05,
+          5.404470578062173e-05,
+          9.479122233281199e-05,
+          9.747538746466517e-05,
+          9.925448239341926e-05,
+          0.00011582496880374661,
+          0.00011902400317397342,
+          0.00013663116417231684,
+          0.00013871549452073797,
+          0.00014842010701870875,
+          0.00016940857583857245,
+          0.0001763046544428773,
+          0.00018422341387478643,
+          0.00018808855672786527,
+          0.00019700551615445234,
+          0.00020035730385854775,
+          0.0002214208894793446,
+          0.00029597182348240446,
+          0.0005165812450620911,
+          0.0005570642712903001,
+          0.0006235084173636344,
+          0.0007051717026570338,
+          0.0008902957760411514
+        ],
+        "plato": 0.00013318962153611639,
+        "distinct_with_plato": true
+      }
+    ],
+    "roster": {
+      "Aelius Theon": [
+        "Progymnasmata.txt"
+      ],
+      "Aristonicus of Alexandria": [
+        "On the critical signs of the Odyssey.txt"
+      ],
+      "Arius Didymus": [
+        "Epitome of On Sects.txt"
+      ],
+      "Asclepiodotus Tacticus": [
+        "Tactics.txt"
+      ],
+      "Bion of Phlossa": [
+        "Fragments.txt",
+        "Lament for Adonis.txt"
+      ],
+      "Cebes": [
+        "Tabula.txt"
+      ],
+      "Chariton": [
+        "Chaereas and Callirhoë.txt"
+      ],
+      "Clement of Rome": [
+        "First Epistle of Clement.txt"
+      ],
+      "Comarius": [
+        "The Philosopher's Stone.txt"
+      ],
+      "Didymus Chalcenterus": [
+        "On all types of marble and wood.txt"
+      ],
+      "Dionysius of Halicarnassus": [
+        "Dinarchus.txt",
+        "Isaeus.txt",
+        "Isocrates.txt",
+        "Letter 1 to Ammaeus.txt",
+        "Letter to Gn. Pompeius.txt",
+        "Lysias.txt",
+        "On Imitation.txt",
+        "On the Characteristics of Thycidides' Style.txt",
+        "On the Style of Demosthenes.txt",
+        "Roman Antiquities.txt",
+        "The Ancient Orators.txt",
+        "The Arrangement of Words.txt",
+        "Thucydides.txt"
+      ],
+      "Flavius Josephus": [
+        "Against Apion.txt",
+        "Jewish Antiquitites.txt",
+        "Life of Josephus.txt",
+        "The Jewish War.txt"
+      ],
+      "Geminus": [
+        "Introduction to the Phenomena.txt"
+      ],
+      "Heron of Alexandria": [
+        "Automata.txt",
+        "Belopoeica.txt",
+        "Catoptrica.txt",
+        "Fragmenta Heroniana.txt",
+        "Geodaesia.txt",
+        "Liber geeponicus.txt",
+        "Mechanics.txt",
+        "Mensuration.txt",
+        "Metrica.txt",
+        "On the Dioptra.txt",
+        "Stereometrica.txt",
+        "The Pneumatics.txt"
+      ],
+      "Isidorus of Charax": [
+        "The Parthian Stations.txt"
+      ],
+      "Lesbonax": [
+        "Protrepticus A.txt",
+        "Protrepticus B.txt"
+      ],
+      "Longinus": [
+        "On the sublime.txt"
+      ],
+      "Musonius Rufus": [
+        "Discourses.txt",
+        "Minor Fragments.txt"
+      ],
+      "Onasander": [
+        "The General.txt"
+      ],
+      "Parthenius of Nicaea": [
+        "Of the Sorrows of Love.txt"
+      ],
+      "Pedianus Discorides": [
+        "On Medical Material.txt",
+        "On Simples.txt"
+      ],
+      "Philo of Alexandria": [
+        "Allegorical Interpretation of Genesis.txt",
+        "Concerning Noah's Work as a Planter.txt",
+        "Every Good Man Is Free.txt",
+        "Flaccus.txt",
+        "Moses 1 and 2.txt",
+        "On Abraham.txt",
+        "On Cherubim.txt",
+        "On Dreams.txt",
+        "On Drunkenness.txt",
+        "On Flight and Finding.txt",
+        "On Husbandry.txt",
+        "On Joseph.txt",
+        "On Rewards and Punishments and Curses.txt",
+        "On Sobriety.txt",
+        "On the Birth of Abel and the Sacrifices Offered by Him and Cain.txt",
+        "On the Change of Names.txt",
+        "On the Completative Life or Suppliants.txt",
+        "On the Confusion of Tongues.txt",
+        "On the Creation of the World.txt",
+        "On the Decalogue.txt",
+        "On the Embassy to Gaius.txt",
+        "On the Eternity of the World.txt",
+        "On the Giants.txt",
+        "On the Mating with the Preliminary Studies.txt",
+        "On the Migration af Abraham.txt",
+        "On the Posteriority of Cain and His Exile.txt",
+        "On the Special Laws.txt",
+        "On the Unchangeableness of God.txt",
+        "On the Virtues.txt",
+        "That the Worse is Wont to Attack the Better.txt",
+        "Who is the Heir of Divine Things.txt"
+      ],
+      "Philodemus": [
+        "On Music.txt",
+        "On rhetoric.txt"
+      ],
+      "Strabo": [
+        "Geography.txt"
+      ],
+      "Theodosius of Bithynia": [
+        "Spherics.txt"
+      ],
+      "Tryphon": [
+        "On Tropes.txt"
+      ]
+    },
+    "model_rows": [
+      {
+        "fixed_passing": 10,
+        "fixed_best": 47,
+        "fixed_embeddings": 8,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "bowphs/GreBerta",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.34975335456477985,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 12,
+        "fixed_best": 53,
+        "fixed_embeddings": 10,
+        "lemma_inside": 1,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 2,
+        "comparison_pairs": 18,
+        "surface_higher": 16,
+        "lemma_higher": 15,
+        "paul_inside": 1,
+        "paul_above": 1,
+        "paul_below": 0,
+        "model": "bowphs/PhilBerta",
+        "best": 49,
+        "top": "embedding_dim_75",
+        "passing": 2,
+        "embedding": 1,
+        "heldout": 28,
+        "majority": 31,
+        "macro": 0.18566767760316147,
+        "floor": 0.3387287997471353,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 7,
+        "fixed_best": 51,
+        "fixed_embeddings": 5,
+        "lemma_inside": 2,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 3,
+        "comparison_pairs": 27,
+        "surface_higher": 21,
+        "lemma_higher": 19,
+        "paul_inside": 3,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "nlpaueb/bert-base-greek-uncased-v1",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 3,
+        "embedding": 2,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.3383696069491315,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 9,
+        "fixed_best": 53,
+        "fixed_embeddings": 7,
+        "lemma_inside": 1,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 2,
+        "comparison_pairs": 18,
+        "surface_higher": 8,
+        "lemma_higher": 12,
+        "paul_inside": 2,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "pranaydeeps/Ancient-Greek-BERT",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 2,
+        "embedding": 1,
+        "heldout": 27,
+        "majority": 31,
+        "macro": 0.10244922341696536,
+        "floor": 0.34932362848546095,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 6,
+        "fixed_best": 52,
+        "fixed_embeddings": 4,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "lgessler/microbert-ancient-greek-mxp",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.32882059939850466,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 7,
+        "fixed_best": 51,
+        "fixed_embeddings": 5,
+        "lemma_inside": 2,
+        "lemma_above": 2,
+        "lemma_below": 0,
+        "distinct_plato": 4,
+        "comparison_pairs": 36,
+        "surface_higher": 28,
+        "lemma_higher": 29,
+        "paul_inside": 4,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "lgessler/microbert-ancient-greek-mx",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 4,
+        "embedding": 3,
+        "heldout": 27,
+        "majority": 31,
+        "macro": 0.10244922341696536,
+        "floor": 0.3190640082807457,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 7,
+        "fixed_best": 53,
+        "fixed_embeddings": 5,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "lgessler/microbert-ancient-greek-m",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.31688487993306613,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 6,
+        "fixed_best": 50,
+        "fixed_embeddings": 4,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "lgessler/greek_mpt",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.33301396218613977,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 10,
+        "fixed_best": 50,
+        "fixed_embeddings": 8,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "bowphs/SPhilBerta",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.3486681506747339,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 13,
+        "fixed_best": 57,
+        "fixed_embeddings": 11,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "wantuta/roberta_classifier_menander2",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 28,
+        "majority": 31,
+        "macro": 0.20997610513739545,
+        "floor": 0.3531782012859587,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 5,
+        "fixed_best": 49,
+        "fixed_embeddings": 0,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "cltk_odycy",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.3480002485144512,
+        "combos": 0
+      },
+      {
+        "fixed_passing": 4,
+        "fixed_best": 48,
+        "fixed_embeddings": 0,
+        "lemma_inside": 0,
+        "lemma_above": 1,
+        "lemma_below": 0,
+        "distinct_plato": 1,
+        "comparison_pairs": 9,
+        "surface_higher": 7,
+        "lemma_higher": 9,
+        "paul_inside": 1,
+        "paul_above": 0,
+        "paul_below": 0,
+        "model": "stanza_grc_proiel",
+        "best": 46,
+        "top": "char_2gram::ςἀ",
+        "passing": 1,
+        "embedding": 0,
+        "heldout": 29,
+        "majority": 31,
+        "macro": 0.21356033452807646,
+        "floor": 0.3486681506747339,
+        "combos": 0
+      }
+    ],
+    "passed": [
+      "char_2gram::ςἀ",
+      "embedding_dim_18",
+      "embedding_dim_38",
+      "embedding_dim_54",
+      "embedding_dim_58",
+      "embedding_dim_67",
+      "embedding_dim_75",
+      "embedding_min"
+    ],
+    "model_pass_count": 12,
+    "embedding_models": 4,
+    "distinct_embeddings": 7,
+    "best_range": [
+      46,
+      49
+    ],
+    "heldout_range": [
+      27,
+      29
+    ],
+    "floor_range": [
+      0.31688487993306613,
+      0.3531782012859587
+    ]
+  }
+}

@@ -2,22 +2,22 @@
   {
     "author": "Adamantius",
     "file": "Physiognomonica epitome Matritensis.txt",
-    "status": "excluded",
-    "reason": "The physiognomic text belongs to late antiquity.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "e6395cba260472914d00421ed7b160977e9f664702e17bfc32dc3e9c98362049"
   },
   {
     "author": "Adamantius",
     "file": "Physiognomonica.txt",
-    "status": "excluded",
-    "reason": "The physiognomic text belongs to late antiquity.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "8193e1757191a3e068ffefe46167837e26f64fa2e314ea57c9e69b30aeb19c47"
   },
   {
     "author": "Aelius Theon",
     "file": "Progymnasmata.txt",
-    "status": "expanded",
-    "reason": "Dating of the rhetorical handbook is uncertain.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "9e13133cfd04dad0650efb994f8dd3a97b40595f76c41b42b6e67c2c0a878fd3"
   },
   {
@@ -51,15 +51,15 @@
   {
     "author": "Bion of Phlossa",
     "file": "Fragments.txt",
-    "status": "expanded",
-    "reason": "Bion is dated around the lower boundary of the date window. The Fragments file collects excerpts.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "d87e53439391537e945101cee0786190e53b015556f0ae666444003378357f59"
   },
   {
     "author": "Bion of Phlossa",
     "file": "Lament for Adonis.txt",
     "status": "expanded",
-    "reason": "Bion is dated around the lower boundary of the date window. The Fragments file collects excerpts.",
+    "reason": "Authorship of the transmitted lament is disputed.",
     "sha256": "c4c4db90391f7b90b620c9d200aebdbf21dc0d08c757d7f6ea40ccfd1204a676"
   },
   {
@@ -73,7 +73,7 @@
     "author": "Brutus",
     "file": "Epistulae.txt",
     "status": "excluded",
-    "reason": "Pseudonymous correspondence with multiple speaking parties.",
+    "reason": "Correspondence with multiple speaking parties.",
     "sha256": "35a2ede00e0e099420dba00df04301a6c82b6eedecd01c3f000c1311e29384f2"
   },
   {
@@ -94,7 +94,7 @@
     "author": "Chariton",
     "file": "On the sublime.txt",
     "status": "excluded",
-    "reason": "Byte-identical to the Longinus file. No separate Chariton work.",
+    "reason": "Not attributed to this author in the screened rosters.",
     "sha256": "8d1e793f25927262b07d12ed85be52685c86dc97fc3d616e3f985f48c769bed2"
   },
   {
@@ -136,7 +136,7 @@
     "author": "Comarius",
     "file": "The Philosopher's Stone.txt",
     "status": "expanded",
-    "reason": "Date and authorial attribution of the alchemical work are uncertain.",
+    "reason": "The alchemical work is transmitted under uncertain authorship.",
     "sha256": "4c9dfaff04fd2bea47613f719e3bc55fd918a8e86ffb3c71ec59595d77ee303b"
   },
   {
@@ -695,15 +695,15 @@
   {
     "author": "Polemon of Laodicea",
     "file": "Declamations.txt",
-    "status": "excluded",
-    "reason": "The surviving declamations belong to the second-century sophist.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "25bb06e20bbf9fb13bc7c763ee3a72741c1c28e874a6428838475f90dd62ec59"
   },
   {
     "author": "Scymnus",
     "file": "Periodos to Nicomedes.txt",
-    "status": "excluded",
-    "reason": "The Periegesis addressed to Nicomedes is transmitted under a disputed historical attribution.",
+    "status": "expanded",
+    "reason": "The Periegesis is transmitted under disputed authorship.",
     "sha256": "a5e8a68f46cbaea734de793714de4a9de1cabfa285a21953b2656a10c6f38dfa"
   },
   {
@@ -716,8 +716,8 @@
   {
     "author": "Theodosius of Bithynia",
     "file": "Spherics.txt",
-    "status": "expanded",
-    "reason": "Dating lies near the early boundary of the study.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "4b7496d4af96a3c0e4fa451b50365e7a47e9cf88cb9aaf2844553ead608366c2"
   },
   {
@@ -730,8 +730,8 @@
   {
     "author": "Xenophon of Ephesus",
     "file": "The Story of Anthia and Habrocomes.txt",
-    "status": "excluded",
-    "reason": "The Ephesiaca is generally dated to the second century AD.",
+    "status": "core",
+    "reason": "Retained under the received attribution and the database date filter.",
     "sha256": "6aa1c0bd6ad720e83f59dd55903d6457fc8577926469a3cbbc89df949000cc51"
   }
 ]

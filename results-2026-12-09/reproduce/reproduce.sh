@@ -33,6 +33,7 @@ cp "$here/original-setup.sh" "$HOME/setup.sh"
 cd "$HOME/run"
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 python roster.py
+python audit_roster.py
 python -u method1.py > "$HOME/study/logs/method1.log" 2>&1 &
 m1=$!
 models=(classical cltk_odycy stanza_grc_proiel bowphs/GreBerta bowphs/PhilBerta bowphs/SPhilBerta lgessler/greek_mpt lgessler/microbert-ancient-greek-m lgessler/microbert-ancient-greek-mx lgessler/microbert-ancient-greek-mxp nlpaueb/bert-base-greek-uncased-v1 pranaydeeps/Ancient-Greek-BERT wantuta/roberta_classifier_menander2)

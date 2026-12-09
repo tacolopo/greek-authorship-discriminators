@@ -1,0 +1,4 @@
+cohort,reference_authors,reference_text_records,multi_text_authors,Pauline_letters,pooled_features,authors_with_Paul_higher_on_a_majority,mean_consistency_written,data_source
+original,32,101,12,14,231,10,0.31933099542155574,results-2026-03-28
+restricted,23,75,8,14,1236,8,0.27747482242829835,results-2026-12-09
+expanded,30,92,10,14,284,9,0.2870016105032512,results-2026-12-09

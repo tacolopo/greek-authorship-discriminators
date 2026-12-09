@@ -1,24 +1,24 @@
 attribution,file,sha256,cleaned_words,decision,included_core,included_expanded,reason
-Adamantius,Physiognomonica epitome Matritensis.txt,e6395cba260472914d00421ed7b160977e9f664702e17bfc32dc3e9c98362049,3518,excluded,False,False,The physiognomic text belongs to late antiquity.
-Adamantius,Physiognomonica.txt,8193e1757191a3e068ffefe46167837e26f64fa2e314ea57c9e69b30aeb19c47,8084,excluded,False,False,The physiognomic text belongs to late antiquity.
-Aelius Theon,Progymnasmata.txt,9e13133cfd04dad0650efb994f8dd3a97b40595f76c41b42b6e67c2c0a878fd3,11514,expanded,False,True,Dating of the rhetorical handbook is uncertain.
+Adamantius,Physiognomonica epitome Matritensis.txt,e6395cba260472914d00421ed7b160977e9f664702e17bfc32dc3e9c98362049,3518,core,True,True,Retained under the received attribution and the database date filter.
+Adamantius,Physiognomonica.txt,8193e1757191a3e068ffefe46167837e26f64fa2e314ea57c9e69b30aeb19c47,8084,core,True,True,Retained under the received attribution and the database date filter.
+Aelius Theon,Progymnasmata.txt,9e13133cfd04dad0650efb994f8dd3a97b40595f76c41b42b6e67c2c0a878fd3,11514,core,True,True,Retained under the received attribution and the database date filter.
 Anubio,Fragmenta.txt,a4c7fcb8ee17f71f7fd22c27a37c9012e2d934d97c60db267ceece9a992349f5,84,core,False,False,Retained under the received attribution and the database date filter.
 Aristonicus of Alexandria,On the critical signs of the Odyssey.txt,e1973d786ec0482b6418d1ded4f384b07af9a271a63229f33c818f12b4884523,16961,core,True,True,Retained under the received attribution and the database date filter.
 Arius Didymus,Epitome of On Sects.txt,99cbb04adc8c061d4953a4a04cd902e9c4e1a66ea51fc9eb988e31e525abe9aa,20855,core,True,True,Retained under the received attribution and the database date filter.
 Asclepiodotus Tacticus,Tactics.txt,482d593dce8fe856ceeed9fb1f6d426cebc399e4906f31c8c01797341d806136,6655,core,True,True,Retained under the received attribution and the database date filter.
-Bion of Phlossa,Fragments.txt,d87e53439391537e945101cee0786190e53b015556f0ae666444003378357f59,863,expanded,False,True,Bion is dated around the lower boundary of the date window. The Fragments file collects excerpts.
-Bion of Phlossa,Lament for Adonis.txt,c4c4db90391f7b90b620c9d200aebdbf21dc0d08c757d7f6ea40ccfd1204a676,719,expanded,False,True,Bion is dated around the lower boundary of the date window. The Fragments file collects excerpts.
+Bion of Phlossa,Fragments.txt,d87e53439391537e945101cee0786190e53b015556f0ae666444003378357f59,863,core,False,True,Retained under the received attribution and the database date filter.
+Bion of Phlossa,Lament for Adonis.txt,c4c4db90391f7b90b620c9d200aebdbf21dc0d08c757d7f6ea40ccfd1204a676,719,expanded,False,True,Authorship of the transmitted lament is disputed.
 Bion of Phlossa,Wedding Song of Achilles and Deidamia.txt,cd47142a96e004e54ed92adc7effd478956116f26d868ac3cf5296b08710454c,232,excluded,False,False,Anonymous epithalamium.
-Brutus,Epistulae.txt,35a2ede00e0e099420dba00df04301a6c82b6eedecd01c3f000c1311e29384f2,3871,excluded,False,False,Pseudonymous correspondence with multiple speaking parties.
+Brutus,Epistulae.txt,35a2ede00e0e099420dba00df04301a6c82b6eedecd01c3f000c1311e29384f2,3871,excluded,False,False,Correspondence with multiple speaking parties.
 Cebes,Tabula.txt,b43424635a0522314898c358b931af4e96d3134991689d6a878fd95cdab43225,4719,expanded,False,True,The Tablet is an anonymous work attributed to Cebes.
 Chariton,Chaereas and Callirhoë.txt,94ce2f8753079766c4dd6ea6109cbe6a1be8b517ffe611d7b65ce443d609529e,34844,core,True,True,Retained under the received attribution and the database date filter.
-Chariton,On the sublime.txt,8d1e793f25927262b07d12ed85be52685c86dc97fc3d616e3f985f48c769bed2,12682,excluded,False,False,Byte-identical to the Longinus file. No separate Chariton work.
+Chariton,On the sublime.txt,8d1e793f25927262b07d12ed85be52685c86dc97fc3d616e3f985f48c769bed2,12682,excluded,False,False,Not attributed to this author in the screened rosters.
 Chion of Heraclea,Letters.txt,42e21325f150ae5cfc2ffdd66dd4b97839acdafe8dede49d2b6ddbee0f7c328b,4797,excluded,False,False,Fictional correspondence attributed to Chion.
 Clement of Rome,Epistle of Clement to James.txt,29d5ba85b5125a77d55cf56c14688c59aa68c3c4b4684adcda6c995e1f17cab2,2508,excluded,False,False,Second Clement or a later pseudo-Clementine work.
 Clement of Rome,Epistle of Peter to James.txt,f4d53e45aad8f2e7e3831722f6a06afd7ab05f4df0d820c42663e98dac84a21f,490,excluded,False,False,Second Clement or a later pseudo-Clementine work.
 Clement of Rome,First Epistle of Clement.txt,acf400675b41b643e06ddeac11daa82cc1c1f367d4b19dd8ac4fe79c1e427429,9830,core,True,True,Retained under the received attribution and the database date filter.
 Clement of Rome,Second Epistle of Clement.txt,f5992bc73e8b694aaf2b8ca85ec278095ce2a03bbba20ffb744fbc2da771df8a,3013,excluded,False,False,Second Clement or a later pseudo-Clementine work.
-Comarius,The Philosopher's Stone.txt,4c9dfaff04fd2bea47613f719e3bc55fd918a8e86ffb3c71ec59595d77ee303b,2312,expanded,False,True,Date and authorial attribution of the alchemical work are uncertain.
+Comarius,The Philosopher's Stone.txt,4c9dfaff04fd2bea47613f719e3bc55fd918a8e86ffb3c71ec59595d77ee303b,2312,expanded,False,True,The alchemical work is transmitted under uncertain authorship.
 Crateuas,Fragmenta.txt,dbd4c6180810bb0f71ddd31f7e90e10b3fed49be421e9bf56cf820b184bfdac5,504,core,False,False,Retained under the received attribution and the database date filter.
 Didymus Chalcenterus,On all types of marble and wood.txt,cb67c7c1c9586266fa29b66921987bc657848785b4edf2c03b9be2a03375af6e,1311,expanded,False,True,The identification of the Didymus named in the mensuration text is uncertain.
 Dionysius of Halicarnassus,Dinarchus.txt,5801108843924fd936a97bb700cec1511231ecd1cca0388f496b97cfef2ca9e1,4211,core,True,True,Retained under the received attribution and the database date filter.
@@ -98,9 +98,9 @@ Philo of Alexandria,That the Worse is Wont to Attack the Better.txt,abad4b56e70d
 Philo of Alexandria,Who is the Heir of Divine Things.txt,8cf63ca537b294b6022d848b2558b60d5443c6d6f14be07e9ecc0a9c2ee5bd5d,15545,core,True,True,Retained under the received attribution and the database date filter.
 Philodemus,On Music.txt,abac6db02a056e2f0ddd395888a407f0be8080ee8d5a33e83ef63870c43d9953,12629,core,True,True,Retained under the received attribution and the database date filter.
 Philodemus,On rhetoric.txt,b30ebf6eb708b02cd4afeeec03bf8832446b8b4183bb9f12d7bd0120162c9b9c,9695,core,True,True,Retained under the received attribution and the database date filter.
-Polemon of Laodicea,Declamations.txt,25bb06e20bbf9fb13bc7c763ee3a72741c1c28e874a6428838475f90dd62ec59,6060,excluded,False,False,The surviving declamations belong to the second-century sophist.
-Scymnus,Periodos to Nicomedes.txt,a5e8a68f46cbaea734de793714de4a9de1cabfa285a21953b2656a10c6f38dfa,5610,excluded,False,False,The Periegesis addressed to Nicomedes is transmitted under a disputed historical attribution.
+Polemon of Laodicea,Declamations.txt,25bb06e20bbf9fb13bc7c763ee3a72741c1c28e874a6428838475f90dd62ec59,6060,core,True,True,Retained under the received attribution and the database date filter.
+Scymnus,Periodos to Nicomedes.txt,a5e8a68f46cbaea734de793714de4a9de1cabfa285a21953b2656a10c6f38dfa,5610,expanded,False,True,The Periegesis is transmitted under disputed authorship.
 Strabo,Geography.txt,99d8a387b54473d466332324354636f9f5716d8b22105bea0a0f8be0b6b85151,285570,core,True,True,Retained under the received attribution and the database date filter.
-Theodosius of Bithynia,Spherics.txt,4b7496d4af96a3c0e4fa451b50365e7a47e9cf88cb9aaf2844553ead608366c2,27490,expanded,False,True,Dating lies near the early boundary of the study.
+Theodosius of Bithynia,Spherics.txt,4b7496d4af96a3c0e4fa451b50365e7a47e9cf88cb9aaf2844553ead608366c2,27490,core,True,True,Retained under the received attribution and the database date filter.
 Tryphon,On Tropes.txt,425191bd1c7b3ddbd35c068f3bb0553ed045a457792403273c6bb2eb7f94af26,2945,expanded,False,True,Authorship of the transmitted treatise on tropes is disputed.
-Xenophon of Ephesus,The Story of Anthia and Habrocomes.txt,6aa1c0bd6ad720e83f59dd55903d6457fc8577926469a3cbbc89df949000cc51,16476,excluded,False,False,The Ephesiaca is generally dated to the second century AD.
+Xenophon of Ephesus,The Story of Anthia and Habrocomes.txt,6aa1c0bd6ad720e83f59dd55903d6457fc8577926469a3cbbc89df949000cc51,16476,core,True,True,Retained under the received attribution and the database date filter.

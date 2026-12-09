@@ -1,0 +1,72 @@
+{
+  "Historical attribution and dating": [
+    [
+      "Theon’s disputed date",
+      "https://eprints.whiterose.ac.uk/id/eprint/396/"
+    ],
+    [
+      "Pseudo-Dionysius, Art of Rhetoric",
+      "https://eprints.whiterose.ac.uk/id/eprint/395/1/heathm11.pdf"
+    ],
+    [
+      "The pseudo-Clementine letters",
+      "https://www.cambridge.org/core/journals/harvard-theological-review/article/death-of-jewish-christianity-in-the-afterlife-of-the-clementine-recognitions/ED9D15C9D8A07AACA7BB962E28D02793"
+    ],
+    [
+      "On Simples and Dioscorides",
+      "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/not-by-dioscorides-on-simples/BC0FABD5F0A39012DB78CC16054C3BC3"
+    ],
+    [
+      "The Heronian mensuration texts and Didymus",
+      "https://link.springer.com/chapter/10.1007/978-3-032-28419-8_3"
+    ],
+    [
+      "The pseudo-historical letters of Chion",
+      "https://www.taylorfrancis.com/chapters/oa-mono/10.4324/9780203964781-11/pseudo-historical-letter-collections-second-sophistic-patricia-rosenmeyer"
+    ],
+    [
+      "Dating Chariton and Xenophon of Ephesus",
+      "https://www.jstor.org/stable/10.3998/mpub.17476"
+    ],
+    [
+      "Bion and the attribution of the Lament",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E95E219E917A1C7B2ABD1E1D9DD3C3B0/S0066477400000526a.pdf/div-class-title-the-span-class-italic-lament-for-adonis-span-questions-of-authorship-div.pdf"
+    ],
+    [
+      "The treatise attributed to Tryphon",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0009838821000537"
+    ]
+  ],
+  "Scholarship added at the reviewer’s request": [
+    [
+      "Chance E. Bonar, The Author in Early Christian Literature",
+      "https://www.cambridge.org/core/elements/abs/author-in-early-christian-literature/04C526894D57F608ECA356B93686D44C"
+    ],
+    [
+      "Candida Moss, God’s Ghostwriters",
+      "https://www.hachettebookgroup.com/titles/candida-moss/gods-ghostwriters/9780316564670/"
+    ],
+    [
+      "Eva Mroczek, The Literary Imagination in Jewish Antiquity",
+      "https://www.ucdavis.edu/uc-davis-books/the-literary-imagination-jewish-antiquity"
+    ],
+    [
+      "Kelsie G. Rodenbiker, Looking for Gold in Mud",
+      "https://eprints.gla.ac.uk/316484/"
+    ]
+  ],
+  "Deposited texts and original results": [
+    [
+      "Published input and software revision",
+      "https://github.com/tacolopo/greek-authorship-discriminators/tree/277e65d897b772002266cf5d9323f9a54e62f0ae"
+    ],
+    [
+      "March 28 result files",
+      "https://github.com/tacolopo/greek-authorship-discriminators/tree/277e65d897b772002266cf5d9323f9a54e62f0ae/results-2026-03-28"
+    ],
+    [
+      "March 31 lemmatised archive",
+      "https://github.com/tacolopo/greek-authorship-discriminators/blob/277e65d897b772002266cf5d9323f9a54e62f0ae/results-lemmatized%200331.zip"
+    ]
+  ]
+}
